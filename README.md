@@ -93,3 +93,5 @@ Quando non trova un logo, la pagina mostra le iniziali.
 | `scripts/aggiorna.py` | lo script di aggiornamento |
 | `.github/workflows/aggiorna.yml` | l'Action quotidiana |
 | `docs/anteprima.png` | lo screenshot di questo README |
+| `assets/anteprima-social.png` | l'immagine che compare quando il link viene condiviso |
+| `sitemap.xml`, `robots.txt` | le indicazioni per i motori di ricerca |
