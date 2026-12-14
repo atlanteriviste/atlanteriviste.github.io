@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T00:20:54Z",
+ "aggiornato": "2026-12-14T11:59:59Z",
  "riviste": {
   "a4": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -196,10 +196,84 @@
    }
   },
   "antinomie": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo_tentato": "2026-12-14T11:45:35Z",
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-14T06:00:00Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "Federico Zeri, un’intelligenza intima",
+    "link": "https://antinomie.it/index.php/2026/12/14/federico-zeri-unintelligenza-intima/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-14T06:00:00Z",
+     "titolo": "Federico Zeri, un’intelligenza intima",
+     "link": "https://antinomie.it/index.php/2026/12/14/federico-zeri-unintelligenza-intima/",
+     "estratto": "Le collezioni dell’Accademia Carrara di Bergamo, com’è noto, sono il risultato d’una serie di donazioni effettuate da lungimiranti e raffinati collezionisti privati: in primis emerge la fondamentale figura del fondatore Giacomo Carrara, seguito da illustri donatori come Guglielmo Lochis e Giovanni…",
+     "autore": "Michele Savino"
+    },
+    {
+     "data": "2026-12-11T06:00:00Z",
+     "titolo": "Un ange nage",
+     "link": "https://antinomie.it/index.php/2026/12/11/un-ange-nage/",
+     "estratto": "Lo sguardo non esiste. È da millenni che l’uomo continua a immaginare un raggio in grado di partire dalle sue pupille e toccare il bersaglio. Quante ipotesi, solo nel medioevo… Mi riferisco alla teoria del fantasma, studiata da Giorgio Agamben nella poesia d’amore del Duecento. In tale prospettiva…",
+     "autore": "Rosario Morra"
+    },
+    {
+     "data": "2026-12-10T06:00:00Z",
+     "titolo": "Al di là del segno, la presenza",
+     "link": "https://antinomie.it/index.php/2026/12/10/al-di-la-del-segno-la-presenza/",
+     "estratto": "In un bilancio sulla cultura italiana del Secondo Dopoguerra stilato nel 1955, Gianfranco Contini diagnosticava la persistenza di un «desiderio facile, non dirò illegittimo della sistematicità: quasi si andasse in cerca di un nuovo Croce». A riprova di quest’attitudine, Contini allegava il caso di…",
+     "autore": "Marco Maggi"
+    },
+    {
+     "data": "2026-12-09T06:00:00Z",
+     "titolo": "Una festa mobile",
+     "link": "https://antinomie.it/index.php/2026/12/09/una-festa-mobile/",
+     "estratto": "«Il futuro dei musei è dentro le nostre case», suona l’ultima frase del libro. L’ha scritta Orhan Pamuk, prestigioso patrocinatore di un’idea squisitamente soggettiva di museo, il «micro-museo», che si contrappone a quegli istituzionali, e spesso nazionalistici, «lager di capolavori» (come…",
+     "autore": "Andrea Cortellessa"
+    },
+    {
+     "data": "2026-12-08T06:00:00Z",
+     "titolo": "Le lacrime della materia",
+     "link": "https://antinomie.it/index.php/2026/12/08/le-lacrime-della-materia/",
+     "estratto": "Che cosa rimane di un’immagine quando la sua funzione si è esaurita? In quale sterminato cimitero va a morire? La domanda attraversa gran parte della riflessione contemporanea sulla proliferazione incontrollata dei media e su quel sovraccarico della memoria che coincide con la sua potenziale…",
+     "autore": "Alberto Mugnaini"
+    },
+    {
+     "data": "2026-12-07T06:00:00Z",
+     "titolo": "L’energia nascosta delle immagini. Suzanne Santoro e le genealogie del femminile",
+     "link": "https://antinomie.it/index.php/2026/12/07/lenergia-nascosta-delle-immagini-suzanne-santoro-e-le-genealogie-del-femminile/",
+     "estratto": "Come ha potuto una tradizione artistica così ricca di nudi femminili come quella occidentale lasciare tanto spesso indistinta la forma del sesso femminile? È una delle domande da cui prende avvio il lavoro di Suzanne Santoro (Brooklyn, New York, 1946). Studiando la statuaria antica l’artista si…",
+     "autore": "Paola Ugolini"
+    },
+    {
+     "data": "2026-12-04T06:01:00Z",
+     "titolo": "Naza. Campo e controcampo – La banalizzazione del montaggio",
+     "link": "https://antinomie.it/index.php/2026/12/04/naza-campo-e-controcampo-la-banalizzazione-del-montaggio/",
+     "estratto": "Che Naza – il film che attraverso interviste a 24 ufficiali e soldati dell’intelligence israeliana racconta il processo sistematico di distruzione degli edifici a Gaza e sterminio dei suoi abitanti – esista, che stia avendo un grande e in parte inaspettato successo, è una buonissima notizia…",
+     "autore": "Luca Peretti"
+    },
+    {
+     "data": "2026-12-04T06:00:00Z",
+     "titolo": "Naza. Campo e controcampo – Palestina mon amour",
+     "link": "https://antinomie.it/index.php/2026/12/04/naza-campo-e-controcampo/",
+     "estratto": "“Non hai visto niente a Hiroshima”; “Ho visto tutto a Hiroshima, tutto”. La protagonista di Hiroshima mon amour, interpretata da Emmanuelle Riva, ha davvero visto l’ospedale, il museo, la gente che cammina per la città, la Piazza della Pace, come sostiene di aver fatto? O forse non ha visto nulla…",
+     "autore": "Pietro Bianchi"
+    }
+   ],
+   "n90": 65,
+   "segnali": {
+    "wordpress": "2026-12-14T06:00:00Z",
+    "feed": "2026-12-14T06:00:00Z",
+    "sitemap": "2026-12-14T06:00:00Z",
+    "homepage": "2026-12-11T12:00:00Z"
+   },
+   "feed": "https://antinomie.it/index.php/feed/"
   },
   "apolide": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -662,10 +736,89 @@
    }
   },
   "bookish-explorer": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/bookish-explorer.png",
+    "w": 256,
+    "h": 256,
+    "lato": 256
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-10T10:50:08Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "Mitzi Plavier – Non serve un reato. Le misure preventive come strumento di repressione politica",
+    "link": "https://thebookishexplorer.com/2026/12/10/mitzi-plavier-non-serve-un-reato/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-10T10:50:08Z",
+     "titolo": "Mitzi Plavier – Non serve un reato. Le misure preventive come strumento di repressione politica",
+     "link": "https://thebookishexplorer.com/2026/12/10/mitzi-plavier-non-serve-un-reato/",
+     "estratto": "Coercizione, sorveglianza e repressione: quali sono i metodi con cui lo Stato sorveglia e punisce i propri cittadini? Si può essere sorvegliatə, allontanatə da una città o considerate pericolosə per la società senza aver commesso alcun reato. Parte da qui Mitzi Plavier in Non serve un reato (Eris…",
+     "autore": "Stefania"
+    },
+    {
+     "data": "2026-12-09T06:59:31Z",
+     "titolo": "Toon Tellegen – Il dilemma del riccio",
+     "link": "https://thebookishexplorer.com/2026/12/09/toon-tellegen-il-dilemma-del-riccio/",
+     "estratto": "Da un semplice invito nasce una riflessione su solitudine e condivisione: Toon Tellegen con Il dilemma del riccio Il dilemma del riccio di Toon Tellegen, edito Adelphi, è un libro che, dietro una storia apparentemente semplice e delicata, nasconde una riflessione profonda su alcuni sentimenti che…",
+     "autore": "Stefania"
+    },
+    {
+     "data": "2026-11-24T07:54:19Z",
+     "titolo": "Joseph Santella – Un viaggio nel senso dell’essere. Lo spartito della realtà",
+     "link": "https://thebookishexplorer.com/2026/11/24/joseph-santella-un-viaggio-nel-senso-dellessere/",
+     "estratto": "Una zattera per lo spirito: scopriamo il saggio filosofico di Joseph Santella Fin dalle prime pagine il libro ci chiede di spostare lo sguardo: smettere di cercare l’essere come un sostantivo e viverlo come un verbo. Un viaggio nel senso dell’essere di Joseph Santella, pubblicato da Armando…",
+     "autore": "Stefania"
+    },
+    {
+     "data": "2026-11-19T07:56:48Z",
+     "titolo": "L’ultimo giorno",
+     "link": "https://thebookishexplorer.com/2026/11/19/lultimo-giorno/",
+     "estratto": "Flash fiction di Paolo Carnevali La fine del mondo era prevista per la mezzanotte avevano detto i vari notiziari. Alle sette aveva piovuto e l’uomo si era svegliato come ogni mattina: aveva preparato il caffè, aperto la finestra della cucina e annaffiato il geranio sul balcone. La radio parlava…",
+     "autore": "Stefania"
+    },
+    {
+     "data": "2026-11-12T07:45:15Z",
+     "titolo": "Giulia Provera – D’amore e crostate",
+     "link": "https://thebookishexplorer.com/2026/11/12/giulia-provera-damore-e-crostate/",
+     "estratto": "Creare versi, come si crea un amore e come si crea in cucina: le poesie di Giulia Provera ci portano nel calore dei gesti quotidiani Giulia Provera, giovane poetessa piemontese, è qui alla sua terza raccolta, pubblicata da Eretica Edizioni. E in D’amore e crostate troviamo un conforto nei versi, un…",
+     "autore": "Stefania"
+    },
+    {
+     "data": "2026-11-10T06:07:55Z",
+     "titolo": "Marisa Salabelle – La misteriosa morte di Efisia Caddozzu",
+     "link": "https://thebookishexplorer.com/2026/11/10/marisa-salabelle-la-misteriosa-morte-di-efisia-caddozzu/",
+     "estratto": "Un’Italia in cambiamento, una morte misteriosa, solitudine e segreti che verranno a galla: il giallo sociale di Marisa Salabelle Pubblicato da Il Ramo e la foglia edizioni, La misteriosa morte di Efisia Caddozzu di Marisa Salabelle ci porta nell’Italia del dopoguerra, tra Sardegna e Toscana, in un…",
+     "autore": "Stefania"
+    },
+    {
+     "data": "2026-11-06T07:01:27Z",
+     "titolo": "Michela Murgia – Dare la vita",
+     "link": "https://thebookishexplorer.com/2026/11/06/michela-murgia-dare-la-vita/",
+     "estratto": "Dare la vita di Michela Murgia: ripensare la famiglia, la maternità e la libertà di scegliere Pubblicato postumo da Rizzoli nel 2024, Dare la vita è l’ultimo saggio di Michela Murgia, scrittrice, intellettuale e voce tra le più riconoscibili del dibattito culturale italiano contemporaneo. Curato da…",
+     "autore": "Stefania"
+    },
+    {
+     "data": "2026-10-13T06:54:42Z",
+     "titolo": "Daria Bignardi – Storia della mia ansia",
+     "link": "https://thebookishexplorer.com/2026/10/13/daria-bignardi-storia-della-mia-ansia/",
+     "estratto": "Storia della mia ansia di Daria Bignardi: quando la malattia insegna a vivere Tra i romanzi italiani che hanno saputo raccontare con maggiore sensibilità il rapporto tra fragilità, paura e desiderio di vivere c’è sicuramente Storia della mia ansia di Daria Bignardi. Pubblicato nel 2018, il romanzo…",
+     "autore": "Stefania"
+    }
+   ],
+   "n90": 12,
+   "segnali": {
+    "wordpress": "2026-12-10T10:50:08Z",
+    "feed": "2026-12-10T10:50:08Z",
+    "sitemap": "2026-12-10T10:50:09Z",
+    "homepage": "2026-12-10T12:00:00Z"
+   },
+   "feed": "https://thebookishexplorer.com/feed/"
   },
   "border-liber": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -975,10 +1128,14 @@
    "feed": "https://www.carmillaonline.com/feed/"
   },
   "carteggi": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "TimeoutError: The read operation timed out",
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/carteggi.webp",
+    "lato": 180
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
    "ultimo": {
     "data": "2023-02-08T19:03:26Z",
     "fonte": "wordpress",
@@ -986,11 +1143,72 @@
     "titolo": "“Salernitudine” di Ennio Abate",
     "link": "https://www.carteggiletterari.it/2023/02/08/salernitudine-di-ennio-abate/"
    },
-   "ultimo_da_controllo_precedente": true,
-   "logo": {
-    "file": "assets/loghi/carteggi.webp",
-    "lato": 180
-   }
+   "recenti": [
+    {
+     "data": "2023-02-08T19:03:26Z",
+     "titolo": "“Salernitudine” di Ennio Abate",
+     "link": "https://www.carteggiletterari.it/2023/02/08/salernitudine-di-ennio-abate/",
+     "estratto": "Salernitudine è una raccolta di poesie di Ennio Abate aventi come tema la vita di un ragazzo tra i vicoli della sua città natale. Impreziosito da una prefazione di Michele Ranchetti, il testo (pubblicato da Ripostes nel 2003) è composto …",
+     "autore": "Lorenzo Galbiati"
+    },
+    {
+     "data": "2022-12-13T23:54:39Z",
+     "titolo": "Una tragedia negata – My encounter with Demetrio Paolin",
+     "link": "https://www.carteggiletterari.it/2022/12/14/una-tragedia-negata-my-encounter-with-demetrio-paolin/",
+     "estratto": "Nel saggio Una tragedia negata – il racconto degli anni di piombo nella narrativa italiana, Edizioni Maestrale (uscito anche online, in versione ridotta, su vibrisselibri di Giulio Mozzi: https://vibrisselibri.wordpress.com/catalogo/una-tragedia-negata/), Demetrio Paolin affronta il tema, di mio…",
+     "autore": "Lorenzo Galbiati"
+    },
+    {
+     "data": "2022-11-02T00:41:33Z",
+     "titolo": "Pseudo-recensione (fuori tempo massimo) de “Le ripetizioni” – My encounters with Giulio Mozzi",
+     "link": "https://www.carteggiletterari.it/2022/11/02/pseudo-recensione-fuori-tempo-massimo-de-le-ripetizioni-my-encounters-with-giulio-mozzi/",
+     "estratto": "di Lorenzo Galbiati Il Gas: Buongiorno, Galbiati. Come mai hai voluto che fossi proprio io a intervistarti sul libro “Le ripetizioni” di Giulio Mozzi [d’ora in avanti “il Mozzi”]? Il Galbiati: Perché tu sei l’amico confidente di Mario, il …",
+     "autore": "Lorenzo Galbiati"
+    },
+    {
+     "data": "2022-02-15T21:12:28Z",
+     "titolo": "Inaugurata la mostra Impatto visivo di Ignazio Pandolfo a Messina",
+     "link": "https://www.carteggiletterari.it/2022/02/15/inaugurata-la-mostra-impatto-visivo-di-ignazio-pandolfo-a-messina/",
+     "estratto": "Inaugurata “Impatto Visivo” a Messina Nuovo appuntamento con l’arte aconcettuale di Ignazio Pandolfo. Comunicato stampa Dopo l’esposizione a Spazio Macos dello scorso anno, l’arte aconcettuale di Ignazio Pandolfo è tornata con “Impatto Visivo”, rassegna pittorica che ha portato al Teatro …",
+     "autore": "marcoolivieri70"
+    },
+    {
+     "data": "2022-02-08T14:56:30Z",
+     "titolo": "Impatto visivo: l’astratto/informale della pittura di Ignazio Pandolfo",
+     "link": "https://www.carteggiletterari.it/2022/02/08/impatto-visivo-lastratto-informale-della-pittura-di-ignazio-pandolfo/",
+     "estratto": "“Impatto Visivo” L’astratto/informale della pittura di Ignazio Pandolfo al Vittorio Emanuele di Messina dall’11 al 22 febbraio Comunicato stampa L’arte aconcettuale di Ignazio Pandolfo ritorna in “Impatto Visivo”, nuovo appuntamento con la sezione “Arti Visive” del Teatro Vittorio Emanuele…",
+     "autore": "marcoolivieri70"
+    },
+    {
+     "data": "2022-02-08T14:51:20Z",
+     "titolo": "Parabole di Cipriano Gentilino",
+     "link": "https://www.carteggiletterari.it/2022/02/08/parabole-di-cipriano-gentilino/",
+     "estratto": "Recensione di Rita Bompadre “Parabole” di Cipriano Gentilino (Nulladie Edizioni, 2021) è un libro intenso, consegnato al lettore in nome della sincera e sensibile relazione con l’osservazione esistenziale della vita, esposto alla sostanza interiore e riflessiva della poesia, congiunto al …",
+     "autore": "marcoolivieri70"
+    },
+    {
+     "data": "2021-12-22T23:59:26Z",
+     "titolo": "Festival dei Circoli del Cinema a Messina: Nino Genovese riconfermato segretario",
+     "link": "https://www.carteggiletterari.it/2021/12/23/festival-dei-circoli-del-cinema-a-messina-nino-genovese-riconfermato-segretario/",
+     "estratto": "Premiati i documentari “Fellinopolis” e “Era la più bella di tutti noi – Le molte vite di Veronica Lazar” Festival dei Circoli del Cinema: competenza e passione a difesa della sala cinematografica e del pubblico. Si sono conclusi i lavori …",
+     "autore": "marcoolivieri70"
+    },
+    {
+     "data": "2021-12-16T18:28:43Z",
+     "titolo": "Le solite notti di Elvira Morena: una riflessione di Lorenzo Marotta",
+     "link": "https://www.carteggiletterari.it/2021/12/16/le-solite-notti-di-elvira-morena-una-riflessione-di-lorenzo-marotta/",
+     "estratto": "“Stasera c’è un’aria che punge. Piccoli aghi sottili come capelli attraversano la pelle e puntellano i muscoli. Per liberarsene, bisognerebbe afferrarli uno a uno, strapparli poi con piglio deciso lasciando gemere quei piccoli fori vitali pronti a rimarginarsi, a occultare …",
+     "autore": "marcoolivieri70"
+    }
+   ],
+   "n90": 0,
+   "segnali": {
+    "wordpress": "2023-02-08T19:03:26Z",
+    "feed": "2023-02-08T19:03:26Z",
+    "sitemap": "2023-02-09T10:17:19Z",
+    "homepage": "2023-02-08T21:44:36Z"
+   },
+   "feed": "https://www.carteggiletterari.it/feed/"
   },
   "casamatta": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -2578,10 +2796,94 @@
    "esito": "senza-date"
   },
   "equivoco": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/equivoco.png",
+    "w": 256,
+    "h": 256,
+    "lato": 256
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-11-30T00:35:35Z",
+    "fonte": "sitemap",
+    "certezza": "stima",
+    "link": "http://lequivoco.it/racconti/doppelganger-5-il-bambino-uccello/"
+   },
+   "ultimo_certo": {
+    "data": "2023-06-25T10:21:24Z",
+    "fonte": "wordpress",
+    "titolo": "Se ti dicessi che",
+    "link": "https://lequivoco.it/poesie/se-ti-dicessi-che/"
+   },
+   "recenti": [
+    {
+     "data": "2023-06-25T10:21:24Z",
+     "titolo": "Se ti dicessi che",
+     "link": "https://lequivoco.it/poesie/se-ti-dicessi-che/",
+     "estratto": "Poesia di Alessandra Ghisa | Illustrazione di Anita Mastropietro",
+     "autore": "Stefano Settimi"
+    },
+    {
+     "data": "2023-06-19T10:12:55Z",
+     "titolo": "Cani",
+     "link": "https://lequivoco.it/racconti/cani/",
+     "estratto": "Racconto di Apolae | Illustrazione di Anita Mastropietro",
+     "autore": "Stefano Settimi"
+    },
+    {
+     "data": "2023-06-07T08:34:00Z",
+     "titolo": "Sono Egeo all’attesa",
+     "link": "https://lequivoco.it/poesie/sono-egeo-allattesa/",
+     "estratto": "Poesia di Giovanna Marj | Illustrazione di Anita Mastropietro",
+     "autore": "Stefano Settimi"
+    },
+    {
+     "data": "2023-06-01T07:35:52Z",
+     "titolo": "Peugeot 306",
+     "link": "https://lequivoco.it/racconti/peugeot-306/",
+     "estratto": "Racconto di Alessio Orsolini | Illustrazione di Anita Mastropietro",
+     "autore": "Stefano Settimi"
+    },
+    {
+     "data": "2023-05-24T08:57:33Z",
+     "titolo": "Caos",
+     "link": "https://lequivoco.it/poesie/caos/",
+     "estratto": "Poesia di Sergio Misuri | Illustrazione di Desperado",
+     "autore": "Stefano Settimi"
+    },
+    {
+     "data": "2023-05-16T07:56:45Z",
+     "titolo": "La scatola",
+     "link": "https://lequivoco.it/racconti/la-scatola/",
+     "estratto": "Racconto di Giorgia Grassi | Illustrazione di Desperado",
+     "autore": "Stefano Settimi"
+    },
+    {
+     "data": "2023-05-08T07:29:44Z",
+     "titolo": "Non ci sei",
+     "link": "https://lequivoco.it/poesie/non-ci-sei/",
+     "estratto": "Poesia di Alessandra De Santis | Illustrazione di Desperado",
+     "autore": "Stefano Settimi"
+    },
+    {
+     "data": "2023-05-02T07:44:08Z",
+     "titolo": "Come tante",
+     "link": "https://lequivoco.it/racconti/come-tante/",
+     "estratto": "Racconto di Pierfrancesco Venturi | Illustrazione di Desperado",
+     "autore": "Stefano Settimi"
+    }
+   ],
+   "n90": 7,
+   "segnali": {
+    "wordpress": "2023-06-25T10:21:24Z",
+    "feed": "2023-06-25T10:21:24Z",
+    "sitemap": "2026-11-30T00:35:35Z",
+    "homepage": "2023-05-02T07:46:41Z"
+   },
+   "feed": "https://lequivoco.it/feed/"
   },
   "erbacce": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -2663,10 +2965,89 @@
    "feed": "https://www.erbacce.org/feed/"
   },
   "esordi-letterari": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/esordi-letterari.png",
+    "w": 256,
+    "h": 207,
+    "lato": 207
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-02T00:00:31Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "CULT, Calendario dell’Avvento",
+    "link": "https://esordiletterari.it/cult-calendario-dellavvento/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-02T00:00:31Z",
+     "titolo": "CULT, Calendario dell’Avvento",
+     "link": "https://esordiletterari.it/cult-calendario-dellavvento/",
+     "estratto": "Qualunque cosa pensiate delle feste, sono sempre un buon motivo per leggere, e magari riscoprire qualche classico. Quest’anno abbiamo pensato a un calendario dell’avvento cult, dedicato a quelle opere prime che dalla metà del Novecento hanno lasciato il segno: dal primo dicembre, i nostri…",
+     "autore": "Barbara Ruiz"
+    },
+    {
+     "data": "2026-12-01T00:00:00Z",
+     "titolo": "Kitchen, Banana Yoshimoto",
+     "link": "https://esordiletterari.it/kitchen-banana-yoshimoto/",
+     "estratto": "Trentacinque anni fa usciva in Italia Kitchen di Banana Yoshimoto. Era il 1991 e l’autrice aveva esordito in Giappone appena tre anni prima, nel 1988. Il successo era stato clamoroso, ma c’è un dettaglio che merita attenzione: quella italiana a cura di Giorgio Amitrano per Feltrinelli è la prima…",
+     "autore": "Giulia Angeli"
+    },
+    {
+     "data": "2026-11-30T00:00:21Z",
+     "titolo": "Seimila, Laura C. Vela",
+     "link": "https://esordiletterari.it/seimila-laura-c-vela/",
+     "estratto": "La violazione del corpo femminile è un tema ampiamente trattato nella narrativa contemporanea. È lo specchio di un tempo in cui le violenze sono un po’ meno taciute e il dibattito pubblico è – almeno apparentemente – un po’ meno polarizzato: la scrittura resta uno degli strumenti fondamentali per…",
+     "autore": "Barbara Ruiz"
+    },
+    {
+     "data": "2026-11-28T00:00:31Z",
+     "titolo": "Allo specchio – Annaspare nella contemporaneità",
+     "link": "https://esordiletterari.it/allo-specchio-annaspare-nella-contemporaneita/",
+     "estratto": "Mettere a confronto A te penseranno gli avvoltoi, esordio di Matteo CM Casiraghi, e Abbiatene cura, opera prima di Autore del XXI secolo, sembrerebbe un’operazione apparentemente facile, come tirare un rigore a porta vuota. Il punto di contatto più evidente, ça va sans dire, è di tipo anagrafico…",
+     "autore": "Silvia Parodi"
+    },
+    {
+     "data": "2026-11-27T00:00:18Z",
+     "titolo": "Sono ancora tutti qui, Liadan Ni Chuinn",
+     "link": "https://esordiletterari.it/sono-ancora-tutti-qui-liadan-ni-chuinn/",
+     "estratto": "Appena inserito tra i migliori libri del 2026 secondo il New Yorker, Sono ancora tutti qui, raccolta di racconti dell’esordiente Liadan Ni Chuinn, arriva in Italia per La Nuova Frontiera nella traduzione di Daniela De Lorenzo. Il nome gaelico femminile è uno pseudonimo scelto da una persona non…",
+     "autore": "Neusa Galdi"
+    },
+    {
+     "data": "2026-11-25T00:00:20Z",
+     "titolo": "Yesteryear, Caro Claire Burke",
+     "link": "https://esordiletterari.it/yesteryear-caro-claire-burke/",
+     "estratto": "Yesteryear, esordio di Caro Claire Burke uscito ad aprile negli Usa (dove ha occupato per settimane la classifica dei libri più venduti) e portato in Italia da Neri Pozza, arriva nelle nostre librerie preceduto dalla fanfara di un dibattito piuttosto animato. Il romanzo entra a gamba tesa in alcune…",
+     "autore": "Silvia Parodi"
+    },
+    {
+     "data": "2026-11-23T00:00:26Z",
+     "titolo": "Milano siamo noi, Domenico de Musso",
+     "link": "https://esordiletterari.it/milano-siamo-noi-domenico-de-musso/",
+     "estratto": "Ricondurre ad un unico genere letterario Milano siamo noi, l’esordio di Domenico de Musso, sarebbe esercizio ampiamente riduttivo. L’editore nottetempo lo include nella sua collana noir, ma è difficile incasellare un romanzo dove l’unica gabbia è quella in cui è finito Gioele, tifoso ultras e nel…",
+     "autore": "Filippo Bocci"
+    },
+    {
+     "data": "2026-11-20T00:00:27Z",
+     "titolo": "Diaboli virtus, Diego Pellizzari",
+     "link": "https://esordiletterari.it/diaboli-virtus-diego-pellizzari/",
+     "estratto": "Andrea è un giovane italianista che insegna a Grenoble e da qualche tempo ha paura di restare solo la sera. La sua è una vera ossessione, o forse possessione: teme di ritrovarsi davanti Regan, la bambina del film L’Esorcista che ha inconsciamente segnato la sua vita da ragazzino. È questo l’innesco…",
+     "autore": "Giammarco Rossi"
+    }
+   ],
+   "n90": 34,
+   "segnali": {
+    "wordpress": "2026-12-02T00:00:31Z",
+    "feed": "2026-12-02T00:00:31Z",
+    "sitemap": "2026-12-02T00:00:31Z",
+    "homepage": "2024-09-30T08:18:42Z"
+   },
+   "feed": "https://esordiletterari.it/feed/"
   },
   "estroverso": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -3717,10 +4098,11 @@
    "feed": "https://grandecalma.com/feed/"
   },
   "grendel": {
-   "controllato": "2026-12-14T00:20:54Z",
+   "controllato": "2026-12-14T11:45:35Z",
    "http": 0,
    "esito": "irraggiungibile",
-   "errore": "timed out"
+   "errore": "_ssl.c:1063: The handshake operation timed out",
+   "ko_dal": "2026-12-14T11:45:35Z"
   },
   "il-blast": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -4338,19 +4720,98 @@
    "feed": "https://www.infugadallabocciofila.it/feed/"
   },
   "indice": {
-   "controllato": "2026-12-14T00:20:54Z",
+   "controllato": "2026-12-14T11:49:04Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/indice.png",
     "lato": 180
    },
-   "esito": "senza-date"
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-11-27T09:53:51Z",
+    "fonte": "homepage",
+    "certezza": "stima"
+   },
+   "segnali": {
+    "homepage": "2026-11-27T09:53:51Z"
+   }
   },
   "indiscreto": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/indiscreto.png",
+    "w": 28,
+    "h": 22,
+    "lato": 22
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-11T15:13:24Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "La morte degli eroi, la vita degli altri",
+    "link": "https://www.indiscreto.org/la-morte-degli-eroi-la-vita-degli-altri/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-11T15:13:24Z",
+     "titolo": "La morte degli eroi, la vita degli altri",
+     "link": "https://www.indiscreto.org/la-morte-degli-eroi-la-vita-degli-altri/",
+     "estratto": "Da Yukio Mishima a Frank Miller, il corpo, la violenza e il sacrificio raccontano due modi diversi di costruire il mito. Fino a…"
+    },
+    {
+     "data": "2026-12-09T12:17:35Z",
+     "titolo": "Abbiamo bisogno di una filosofia del popolare",
+     "link": "https://www.indiscreto.org/abbiamo-bisogno-di-una-filosofia-del-popolare/",
+     "estratto": "Dalle storie di Omero alle bandiere di One Piece nelle piazze, perché dovremmo tornare a prendere sul serio la cultura popolare come luogo…"
+    },
+    {
+     "data": "2026-12-07T11:40:50Z",
+     "titolo": "Grand Theft Code: il mondo prima di capirlo",
+     "link": "https://www.indiscreto.org/grand-theft-code-il-mondo-prima-di-capirlo/",
+     "estratto": "Possiamo modificare il mondo senza comprenderlo fino in fondo? L’intelligenza artificiale rende sempre più sottile il confine tra la capacità di fare qualcosa…"
+    },
+    {
+     "data": "2026-12-04T07:10:50Z",
+     "titolo": "Letteratura, storia e colonialismo su Gaza tra Tasso e Naza",
+     "link": "https://www.indiscreto.org/letteratura-storia-e-colonialismo-su-gaza-tra-tasso-e-naza/",
+     "estratto": "Dalle immagini del documentario Naza alle ottave della Gerusalemme liberata e della Gerusalemme conquistata, Gaza emerge come crocevia di eserciti, commerci e immaginari…"
+    },
+    {
+     "data": "2026-12-02T11:04:13Z",
+     "titolo": "Educazione e IA",
+     "link": "https://www.indiscreto.org/educazione-e-ia/",
+     "estratto": "Che cosa diventa l’educazione quando l’intelligenza artificiale mette in crisi le nostre categorie del sapere? In questo estratto da Educene, Francesco Monico attraversa…"
+    },
+    {
+     "data": "2026-11-30T11:40:07Z",
+     "titolo": "Raccontando la guerra, anch’io scelgo cosa tacere",
+     "link": "https://www.indiscreto.org/raccontando-la-guerra-anchio-scelgo-cosa-tacere/",
+     "estratto": "Mia nonna non mangiava pesce perché da bambina aveva visto i corpi dei soldati galleggiare nel fiume. Dopo aver vissuto la guerra in…"
+    },
+    {
+     "data": "2026-11-27T09:15:15Z",
+     "titolo": "Che cosa racconta davvero GTA VI dell’America",
+     "link": "https://www.indiscreto.org/che-cosa-racconta-davvero-gta-vi-dellamerica/",
+     "estratto": "Dalla frontiera di Red Dead Redemption 2 alle paludi della Florida immaginaria di GTA VI, Rockstar torna a interrogare il sogno americano e…",
+     "autore": "Indiscreto E"
+    },
+    {
+     "data": "2026-11-25T12:56:01Z",
+     "titolo": "Quando il Nome della rosa sfidò la censura sovietica",
+     "link": "https://www.indiscreto.org/quando-il-nome-della-rosa-sfido-la-censura-sovietica/",
+     "estratto": "La traduzione russa del Nome della rosa rimase per anni bloccata dalla censura sovietica. Il riferimento all’invasione di Praga rendeva il romanzo politicamente…"
+    }
+   ],
+   "n90": 38,
+   "segnali": {
+    "wordpress": "2026-12-11T15:13:24Z",
+    "feed": "2026-12-11T15:13:24Z",
+    "sitemap": "2026-12-11T15:13:24Z"
+   },
+   "feed": "https://www.indiscreto.org/feed/"
   },
   "inkroci": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -4510,10 +4971,80 @@
    "feed": "https://www.linquieto.it/feed/"
   },
   "interno-poesia": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/interno-poesia.png",
+    "w": 29,
+    "h": 26,
+    "lato": 26
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-01T09:10:30Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "Interno Poesia a Più Libri Più Liberi 2026",
+    "link": "https://internopoesia.com/blog/2026/12/01/interno-poesia-a-piu-libri-piu-liberi-2026/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-01T09:10:30Z",
+     "titolo": "Interno Poesia a Più Libri Più Liberi 2026",
+     "link": "https://internopoesia.com/blog/2026/12/01/interno-poesia-a-piu-libri-piu-liberi-2026/",
+     "estratto": "Care lettrici e cari lettori, da venerdì 4 a martedì 8 dicembre vi aspettiamo a Più libri più liberi, al centro congressi “La Nuvola” di Roma, con le novità editoriali, i libri più amati, le shopper e i taccuini, gli incontri e i firmacopie con le nostri autrici e i nostri autori. Ci trovate allo …"
+    },
+    {
+     "data": "2026-11-30T07:00:04Z",
+     "titolo": "Cesarina Vighy",
+     "link": "https://internopoesia.com/blog/2026/11/30/cesarina-vighy-2/",
+     "estratto": "Nel libro mastro del dare ed avere – troppi fogli strappati o cancellati – cerchi di notte fra un risveglio e l’altro cifre di un impossibile bilancio. Quanto fu dato e mai restituito, quanto negato, quanto omesso, quanto… T’insegno un trucco semplice, infantile: ogni punto a favore segna doppio…"
+    },
+    {
+     "data": "2026-11-27T07:00:55Z",
+     "titolo": "Mauro Lamantia",
+     "link": "https://internopoesia.com/blog/2026/11/27/mauro-lamantia/",
+     "estratto": "E allora siano benedetti benedetti siano giorni sere notti e pomeriggi a sbatti sbatti a suggi e stringi a prendimi dai lombi da cui brama preme m’agita e rinfranca brama di penetrazioni e affondamenti e come rossi melograni sul fusto roventi vibrano coglioni il fusto s’erge grosso e pulsa…"
+    },
+    {
+     "data": "2026-11-26T07:00:49Z",
+     "titolo": "Nicola Vacca",
+     "link": "https://internopoesia.com/blog/2026/11/26/nicola-vacca-2/",
+     "estratto": "Quanta miseria nella demenza di una fede accecante: davanti agli altari i devoti sono ciechi. Siamo cretini che non hanno mai visto la Madonna abbiamo solo occhi per questo nostro stare malfermo nella caducità delle cose. Dalle mura incantate di Otranto si scorge l’abisso sulla notte di dio Divina…"
+    },
+    {
+     "data": "2026-11-25T07:00:19Z",
+     "titolo": "Raymond Carver",
+     "link": "https://internopoesia.com/blog/2026/11/25/raymond-carver-4/",
+     "estratto": "Vedo un posto vuoto a tavola. Di chi è? Di chi altro? Chi voglio prendere in giro? La barca attende. Non c’è bisogno di remi né di vento. La chiave l’ho lasciata nel solito posto. Tu sai dove. Ricordati di me e di tutto quello che abbiamo fatto insieme. Ora stringimi forte. Così. Dammi un …"
+    },
+    {
+     "data": "2026-11-24T07:00:29Z",
+     "titolo": "Gëzim Hajdari",
+     "link": "https://internopoesia.com/blog/2026/11/24/gezim-hajdari-3/",
+     "estratto": "È vero che io per te sono chiodo nel cuore, ricordo, pena, labbro nero, freddo sotto la pelle che ride e piange come un folle? Dimmi cosa sono: angelo maligno che nei cespugli e nelle paludi lacera il proprio destino e infanga Cristo e Maometto? o fuoco nel buio mortale nascosto nei brutti sogni…"
+    },
+    {
+     "data": "2026-11-23T07:00:00Z",
+     "titolo": "Roberto Vetrugno",
+     "link": "https://internopoesia.com/blog/2026/11/23/roberto-vetrugno/",
+     "estratto": "Quando dormi ne approfitto di te. Ti bacio le narici ed esploro il tuo territorio mi avventuro sulle scapole e giungo dalle spalle esausto alle capezzole azteche. Affronto le ascelle e scivolo rischiando la vita fino a nei dell’Eden e promontori. Mi fermo al rifugio di Pagnottelle (nome proprio…"
+    },
+    {
+     "data": "2026-11-20T07:00:59Z",
+     "titolo": "Giulio Zambon",
+     "link": "https://internopoesia.com/blog/2026/11/20/giulio-zambon/",
+     "estratto": "nel nulla uguale che c’è nel cassonetto, a questo nulla restituisco lo lancio pesa quanto un bambino, questo niente che da me – un niente di urla e ustionato – si stacca come una coda di lucertola. me ne vado, lo lascio, risalgo in macchina. lo lascio chiuso nella sua convulsione come in un…"
+    }
+   ],
+   "n90": 50,
+   "segnali": {
+    "wordpress": "2026-12-01T09:10:30Z",
+    "feed": "2026-12-01T09:10:30Z",
+    "homepage": "2026-12-01T12:00:00Z"
+   },
+   "feed": "https://internopoesia.com/blog/feed/"
   },
   "inutile": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -6430,10 +6961,26 @@
    }
   },
   "lunario": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/lunario.png",
+    "w": 256,
+    "h": 196,
+    "lato": 196
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-11-01T12:18:40Z",
+    "fonte": "sitemap",
+    "certezza": "stima",
+    "link": "https://lunario.net/sedici/"
+   },
+   "segnali": {
+    "sitemap": "2026-11-01T12:18:40Z",
+    "homepage": "2018-09-01T21:54:00Z"
+   }
   },
   "lupe": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -6643,10 +7190,86 @@
    "feed": "https://www.malgradolemosche.com/feed/"
   },
   "mangialibri": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/mangialibri.png",
+    "w": 256,
+    "h": 156,
+    "lato": 156
+   },
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-14T10:08:08Z",
+    "fonte": "feed",
+    "certezza": "alta",
+    "titolo": "Una bellezza terribile",
+    "link": "https://www.mangialibri.com/una-bellezza-terribile"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-14T10:08:08Z",
+     "titolo": "Una bellezza terribile",
+     "link": "https://www.mangialibri.com/una-bellezza-terribile",
+     "autore": "Mario Sellitri",
+     "estratto": "Mario Sellitri Lun, 12/14/2026 - 10:08 Autore Edurne Portela José Ovejero Léonie Molinier - viso e mani sciupate come una donna già adulta - ha circa venti anni, ma sembra essere la madre di quel bimbo macilento che porta a spasso con una traballante sedia a rotelle. L’età del piccolo, Raymond…"
+    },
+    {
+     "data": "2026-12-14T10:00:18Z",
+     "titolo": "La stanza dei tarocchi",
+     "link": "https://www.mangialibri.com/la-stanza-dei-tarocchi",
+     "autore": "Mario Sellitri",
+     "estratto": "Mario Sellitri Lun, 12/14/2026 - 10:00 Autore Barbara Baraldi Maia inaugura una nuova fase della propria vita realizzando un progetto in cui crede profondamente: l’apertura di un atelier creativo chiamato La Stella , uno spazio destinato a ospitare mostre, corsi e laboratori artistici rivolti a…"
+    },
+    {
+     "data": "2026-12-14T09:35:04Z",
+     "titolo": "Il rogo dell’angelo",
+     "link": "https://www.mangialibri.com/il-rogo-dellangelo",
+     "autore": "Mario Sellitri",
+     "estratto": "Mario Sellitri Lun, 12/14/2026 - 09:35 Autore Salvo Toscano A volte uno l’inferno non riesce a immaginarselo; altre volte si. Per Roberto Corsaro, di professione avvocato, l’inferno è senza dubbio un nome, anzi un brand: Ikea. Lo capisce quando la moglie Monica e la figlia Rebecca lo trascinano…"
+    },
+    {
+     "data": "2026-12-12T17:16:16Z",
+     "titolo": "Niccolò Paganini – Biografia e musica di un genio rivoluzionario",
+     "link": "https://www.mangialibri.com/niccolo-paganini-biografia-e-musica-di-un-genio-rivoluzionario",
+     "autore": "alessandra",
+     "estratto": "alessandra Sab, 12/12/2026 - 17:16 Autore Florangela D’Elia Genova, sera del 27 ottobre 1982. A duecento anni esatti dalla nascita di Niccolò Paganini, Salvatore Accardo esegue i 24 Capricci sul Cannone , il Guarneri del Gesù che il compositore lasciò alla sua città “onde sia perpetuamente…"
+    },
+    {
+     "data": "2026-12-10T13:22:09Z",
+     "titolo": "Una banda di idioti",
+     "link": "https://www.mangialibri.com/una-banda-di-idioti",
+     "autore": "Sara Cabitta",
+     "estratto": "Sara Cabitta Gio, 12/10/2026 - 13:22 Autore John Kennedy Toole New Orleans, primi anni Sessanta. Ignatius J. Reilly ha una grossa testa tonda come un pallone, con sopra un berretto verde da cacciatore, i paraorecchie abbassati contengono a fatica le enormi orecchie, i peli al loro interno e i…"
+    },
+    {
+     "data": "2026-12-10T12:58:14Z",
+     "titolo": "I gabbiani sul tetto",
+     "link": "https://www.mangialibri.com/i-gabbiani-sul-tetto",
+     "autore": "Sara Cabitta",
+     "estratto": "Sara Cabitta Gio, 12/10/2026 - 12:58 Autore Osvaldo Ramous È la prima notte di Valerio fuori dal carcere: violinista nelle orchestrine stagionali, esce di prigione dopo un anno e mezzo di detenzione. Era stato condannato per una truffa: vendeva gioielli falsi spacciandoli per veri. Ora è lì, fuori…"
+    },
+    {
+     "data": "2026-12-10T12:45:42Z",
+     "titolo": "La signora Shim è un’assassina",
+     "link": "https://www.mangialibri.com/la-signora-shim-e-unassassina",
+     "autore": "Sara Cabitta",
+     "estratto": "Sara Cabitta Gio, 12/10/2026 - 12:45 Autore Kang Jiyoung Si chiama Shim Eunok ed è un’ ajumma di 58 anni. È vedova, ha due figli ed è appena diventata una disoccupata; infatti il supermercato dove lavorava al banco della carne ha chiuso i battenti. Cosa fare? Il figlio, Jinseop, ha appena finito il…"
+    },
+    {
+     "data": "2026-12-10T12:35:58Z",
+     "titolo": "La signora Morgenstern e il baratro",
+     "link": "https://www.mangialibri.com/la-signora-morgenstern-e-il-baratro",
+     "autore": "Sara Cabitta",
+     "estratto": "Sara Cabitta Gio, 12/10/2026 - 12:35 Autore Marcel Huwyler Violetta Morgenstern e Miguel Schlunegger stanno preparando l’eliminazione di Joachim G. Kellermann, un uomo di cinquantasette anni che pranza ogni giorno feriale al Traube, una trattoria tradizionale del centro storico. Dopo avere studiato…"
+    }
+   ],
+   "n90": 20,
+   "n90_min": true,
+   "segnali": {
+    "feed": "2026-12-14T10:08:08Z"
+   },
+   "feed": "https://www.mangialibri.com/rss.xml"
   },
   "maremosso": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -6830,7 +7453,7 @@
    "esito": "irraggiungibile"
   },
   "menabo": {
-   "controllato": "2026-12-14T00:20:54Z",
+   "controllato": "2026-12-14T11:49:04Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/menabo.png",
@@ -7557,10 +8180,84 @@
    "feed": "https://multiperso.wordpress.com/feed/"
   },
   "muse-inquiete": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo_tentato": "2026-12-14T11:45:35Z",
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-12T14:18:57Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "Le poesie di James Joyce",
+    "link": "https://lemuseinquiete.it/le-poesie-di-james-joyce/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-12T14:18:57Z",
+     "titolo": "Le poesie di James Joyce",
+     "link": "https://lemuseinquiete.it/le-poesie-di-james-joyce/",
+     "estratto": "L’esordio di James Joyce avviene attraverso un esile libro di poesie ma i versi accompagneranno le tappe della sua vita. Musica da camera, Poesie un soldo l’una sono le sue raccolte a cui si aggiunge nell’edizione Passigli curata da Alessandro Gentili, il volume di limerick e poesie d’occasione…",
+     "autore": "Museblo"
+    },
+    {
+     "data": "2026-11-27T21:35:08Z",
+     "titolo": "Beat generation, il ritorno… E la caricatura di Trump",
+     "link": "https://lemuseinquiete.it/beat-generation-il-ritorno-e-la-caricatura-di-trump/",
+     "estratto": "La beat generation parla ancora al mondo occidentale? E’ paradossale ma a giudicare dalle riedizioni e persino nuove edizioni degli autori di quella stagione, si direbbe che quanto più è distante da noi, tanto più vivo sia l’interesse per l’avventura di Kerouac, Ginsberg, Burroughs, autori…",
+     "autore": "Museblo"
+    },
+    {
+     "data": "2026-11-26T17:20:44Z",
+     "titolo": "Giacomo Leronni, la poesia tra luce e buio",
+     "link": "https://lemuseinquiete.it/giacomo-leronni-la-poesia-tra-luce-e-buio/",
+     "estratto": "Con Regesto delle forme, Giacomo Leronni si inoltra nella dimensione metafisica, tralasciando i vincoli dello spazio e del tempo, «fedele ai principi e ai fondamenti della poesia simbolista». La prima epigrafe che accompagna le sillogi circoscrive questa poetica con le parole di Cioran: «Si può…",
+     "autore": "Museblo"
+    },
+    {
+     "data": "2026-11-06T18:28:53Z",
+     "titolo": "Emmanuel Carrère, la letteratura che non mente",
+     "link": "https://lemuseinquiete.it/emmanuel-carrere-la-letteratura-che-non-mente/",
+     "estratto": "«La letteratura è il luogo in cui non si mente». Per Emmanuel Carrère questa è l’unica convinzione fondante della letteratura. Un percorso nel romanzo innovativo dello scrittore francese di Limonov e Kolchoz",
+     "autore": "Museblo"
+    },
+    {
+     "data": "2026-10-31T16:01:58Z",
+     "titolo": "Benzoni, Caffè degli addii",
+     "link": "https://lemuseinquiete.it/benzoni-caffe-degli-addii/",
+     "estratto": "Caffè degli addii raccoglie le poesie inedite di Ferruccio Benzoni",
+     "autore": "Museblo"
+    },
+    {
+     "data": "2026-10-14T16:49:08Z",
+     "titolo": "“Assente come un procreatore”: dieci studi sulla poesia di Augusto Blotto",
+     "link": "https://lemuseinquiete.it/assente-come-un-procreatore-dieci-studi-sulla-poesia-di-augusto-blotto/",
+     "estratto": "Cinquantasette libri di poesia, un arco temporale che va dal 1950 al 2021: la scrittura di Augusto Blotto (1933 – 2024) pertiene agli itinerari più affascinanti e misconosciuti. Ora un nuovo gruppo di critici se ne occupa con un saggio-antologia, “Assente come un procreatore”, e con un nuovo…",
+     "autore": "Museblo"
+    },
+    {
+     "data": "2026-10-02T17:39:54Z",
+     "titolo": "Esenin, Anna e la rivoluzione",
+     "link": "https://lemuseinquiete.it/esenin-anna-e-la-rivoluzione/",
+     "estratto": "Poema autobiografico, eppure poema sulla rivoluzione d’ottobre; poema lirico eppure poema fitto di contesti, realismo, dialogo. Anna Snegina, scritto tra la fine del 1924 e l’inizio del 1925, è l’ultima opera di Sergei Esenin.",
+     "autore": "Museblo"
+    },
+    {
+     "data": "2026-09-16T15:25:39Z",
+     "titolo": "Ferrari, “L’idiota di famiglia” e altre sciagure",
+     "link": "https://lemuseinquiete.it/ferrari-lidiota-di-famiglia-e-altre-sciagure/",
+     "estratto": "Dario Ferrari racconta la storia di una famiglia insolita se non stramba: un padre intellettuale e bolscevico, un figlio sempre sotto le aspettative del genitore, una sorella svitata…",
+     "autore": "Museblo"
+    }
+   ],
+   "n90": 8,
+   "segnali": {
+    "wordpress": "2026-12-12T14:18:57Z",
+    "feed": "2026-12-12T14:18:57Z",
+    "sitemap": "2026-12-12T14:41:09Z",
+    "homepage": "2026-12-12T14:41:09Z"
+   },
+   "feed": "https://lemuseinquiete.it/feed/"
   },
   "nabu": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -7644,7 +8341,7 @@
    "feed": "https://nabustorie.art/feed/"
   },
   "nadja": {
-   "controllato": "2026-12-14T00:20:54Z",
+   "controllato": "2026-12-14T11:49:04Z",
    "http": 200,
    "logo_tentato": "2026-12-10T13:50:06Z",
    "piattaforma": "wix",
@@ -8250,6 +8947,25 @@
    },
    "feed": "http://www.nuoviargomenti.net/feed/"
   },
+  "oblique": {
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/oblique.png",
+    "w": 15,
+    "h": 15,
+    "lato": 15
+   },
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-02T12:00:00Z",
+    "fonte": "homepage",
+    "certezza": "stima"
+   },
+   "segnali": {
+    "homepage": "2026-12-02T12:00:00Z"
+   }
+  },
   "offline": {
    "controllato": "2026-12-14T00:20:54Z",
    "http": 399,
@@ -8257,16 +8973,20 @@
    "redirect_verso": "https://www.powned.it/"
   },
   "ombra-parole": {
-   "controllato": "2026-12-14T00:20:54Z",
+   "controllato": "2026-12-14T11:49:04Z",
    "http": 200,
    "logo_tentato": "2026-12-10T14:03:24Z",
-   "sospetto": "la sitemap contiene 5 pagine commerciali estranee: dominio forse compromesso",
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
+    "data": "2026-08-03T01:20:03Z",
+    "fonte": "sitemap",
+    "certezza": "stima",
+    "link": "https://lombradelleparole.wordpress.com/2026/07/07/questa-e-una-prova/"
+   },
+   "ultimo_certo": {
     "data": "2026-07-07T15:48:10Z",
     "fonte": "feed",
-    "certezza": "alta",
     "titolo": "Questa è una prova.",
     "link": "https://lombradelleparole.wordpress.com/2026/07/07/questa-e-una-prova/"
    },
@@ -8330,6 +9050,7 @@
    "n90": 0,
    "segnali": {
     "feed": "2026-07-07T15:48:10Z",
+    "sitemap": "2026-08-03T01:20:03Z",
     "homepage": "2026-07-07T12:00:00Z"
    },
    "feed": "https://lombradelleparole.wordpress.com/feed/"
@@ -8906,7 +9627,7 @@
    "feed": "https://perigeion.wordpress.com/feed/"
   },
   "pickwick": {
-   "controllato": "2026-12-14T00:20:54Z",
+   "controllato": "2026-12-14T11:49:04Z",
    "http": 200,
    "url_finale": "https://www.ilpickwick.it/",
    "logo": {
@@ -9682,9 +10403,89 @@
    "feed": "https://potlatch.it/feed/"
   },
   "primo-amore": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 404,
-   "esito": "irraggiungibile"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/primo-amore.png",
+    "w": 236,
+    "h": 256,
+    "lato": 236
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-10T18:43:34Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "Domani inizia Ultracinema Art Festival 2026: il cinema dei Sublimi invade Ferrara – 11-12-13 dicembre 2026 – online il programma!",
+    "link": "https://www.ilprimoamore.com/ultracinema-art-festival-2026-il-cinema-dei-sublimi-invade-ferrara-online-il-programma/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-10T18:43:34Z",
+     "titolo": "Domani inizia Ultracinema Art Festival 2026: il cinema dei Sublimi invade Ferrara – 11-12-13 dicembre 2026 – online il programma!",
+     "link": "https://www.ilprimoamore.com/ultracinema-art-festival-2026-il-cinema-dei-sublimi-invade-ferrara-online-il-programma/",
+     "estratto": "Il festival sregolato, ideato da Jonny Costantino, porta nella città estense, tra gli altri, Aleksandr Sokurov, Carlos Reygadas, Arnaud des Pallières, Natalia López Gallardo e Hilal Baydarov.",
+     "autore": "Jonny Costantino"
+    },
+    {
+     "data": "2026-11-29T00:00:00Z",
+     "titolo": "“La mia vita, senza di me”: su Alessandra Saugo #3 / Il trauma, la malattia e la morte precoce",
+     "link": "https://www.ilprimoamore.com/la-mia-vita-senza-di-me-su-alessandra-saugo-3-il-trauma-la-malattia-e-la-morte-precoce/",
+     "estratto": "«Alessandra è morta, sotto il profilo medico, per le conseguenze di un melanoma trascurato, venutole molto probabilmente a causa dello stress dovuto al trauma: una sorta di gigantesca somatizzazione sfuggitale di mano; ma in verità si è trattato – come mi è capitato di ripetere – di un suicidio…",
+     "autore": "Tiziano Scarpa"
+    },
+    {
+     "data": "2026-11-28T00:05:51Z",
+     "titolo": "“La mia vita, senza di me”: su Alessandra Saugo #2 / La nostra amicizia e altra vita privata",
+     "link": "https://www.ilprimoamore.com/la-mia-vita-senza-di-me-su-alessandra-saugo-2/",
+     "estratto": "«Alessandra arrivò a notte fonda nell’appartamento che, da sconosciute, l’organizzazione ci aveva posto a condividere; io ero già a letto; ricordo la fugace visione, nel sonno, di questa trafelata e graziosa figurina, forse una ballerina. Ancor prima di conoscerci, dormimmo insieme nello stesso…",
+     "autore": "Tiziano Scarpa"
+    },
+    {
+     "data": "2026-11-26T23:30:51Z",
+     "titolo": "“La mia vita, senza di me”: su Alessandra Saugo #1 / Le edizioni dei libri e l’impresa dei postumi",
+     "link": "https://www.ilprimoamore.com/la-mia-vita-senza-di-me-su-alessandra-saugo-1/",
+     "estratto": "«A nove anni di distanza dalla morte dell’autrice, i libri scritti da Alessandra Saugo sono stati tutti pubblicati; è venuto il momento di fornire alcune informazioni che possano costituire la base per futuri studi critici su quella che si sta pian piano accreditando come la voce linguisticamente…",
+     "autore": "Tiziano Scarpa"
+    },
+    {
+     "data": "2026-11-24T18:21:45Z",
+     "titolo": "DON CHISCIOTTE, il nostro leader per un movimento politico-poetico",
+     "link": "https://www.ilprimoamore.com/don-chisciotte-il-nostro-leader-per-un-movimento-politico-poetico/",
+     "estratto": "Certe volte fantastico o farnetico addirittura la nascita di una sorta di movimento poetico-politico vocazionale.",
+     "autore": "Tiziano Scarpa"
+    },
+    {
+     "data": "2026-11-13T11:28:46Z",
+     "titolo": "“Il finimondo” a Bologna (giovedì 19 novembre)",
+     "link": "https://www.ilprimoamore.com/il-finimondo-a-bologna-giovedi-19-novembre/",
+     "estratto": "Un giornale incarica Antonio Moresco di recarsi nella città dei morti per raccontare l’impossibile. In questa metropoli ultraterrena, incontra, fra gli altri Maradona, Freud, Dante, Pinocchio e Superman, ma anche Trump e Musk. Fino a trasformare il reportage in una esperienza letteraria senza…",
+     "autore": "Jonny Costantino"
+    },
+    {
+     "data": "2026-11-13T10:59:04Z",
+     "titolo": "Su “In profonda risonanza” di Giovanni Peli",
+     "link": "https://www.ilprimoamore.com/su-in-profonda-risonanza-di-giovanni-peli/",
+     "estratto": "«La somma (di tutto) è un’abbreviazione. Il canestro è senza fondo. I bambini muoiono.»",
+     "autore": "Jonny Costantino"
+    },
+    {
+     "data": "2026-11-10T18:10:28Z",
+     "titolo": "Il tempo pieno non è un riempitivo",
+     "link": "https://www.ilprimoamore.com/il-tempo-pieno-non-e-un-riempitivo/",
+     "estratto": "di Serena Gaudino Ieri mattina, grazie al Sole 24 Ore che ne ha dato notizia, è apparso il Rapporto sul Benessere equo e sostenibile. Un rapporto ISTAT che si concentra fondamentalmente sulla scuola analizzando i dati su apprendimento e dispersione scolastica. Due dati tra tutti che meritano una…",
+     "autore": "Serena Gaudino"
+    }
+   ],
+   "n90": 22,
+   "segnali": {
+    "wordpress": "2026-12-10T18:43:34Z",
+    "feed": "2026-12-10T18:43:34Z",
+    "sitemap": "2021-09-20T09:02:21Z",
+    "homepage": "2026-12-13T12:00:00Z"
+   },
+   "feed": "https://www.ilprimoamore.com/feed/"
   },
   "proeliolab": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -11205,7 +12006,7 @@
    }
   },
   "spore": {
-   "controllato": "2026-12-14T00:20:54Z",
+   "controllato": "2026-12-14T11:45:35Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/spore.webp",
@@ -11458,6 +12259,91 @@
     "sitemap": "2026-12-13T00:00:00Z",
     "homepage": "2025-12-28T12:00:00Z"
    }
+  },
+  "studio": {
+   "controllato": "2026-12-14T11:59:59Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/studio.png",
+    "w": 256,
+    "h": 256,
+    "lato": 256
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-14T11:56:33Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "Itamar Ben-Gvir è sceso in piazza per protestare contro il nuovo governo israeliano ed è stato “abbattuto” con gli idranti dagli stessi poliziotti che fino a ie",
+    "link": "https://www.rivistastudio.com/ben-gvir-idranti-polizia-protesta-netanyahu-eisenkot/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-14T11:56:33Z",
+     "titolo": "Itamar Ben-Gvir è sceso in piazza per protestare contro il nuovo governo israeliano ed è stato “abbattuto” con gli idranti dagli stessi poliziotti che fino a ie",
+     "link": "https://www.rivistastudio.com/ben-gvir-idranti-polizia-protesta-netanyahu-eisenkot/",
+     "estratto": "Fino alla settimana scorsa Itamar Ben-Gvir era il ministro della Sicurezza nazionale, da cui dipende la polizia israeliana, e sabato sera la polizia israeliana lo ha preso a getti d’acqua. Il leader dell’estrema destra, che ha perso il posto con la fine del governo di Benjamin Netanyahu, era tra le…",
+     "autore": "studioadmin"
+    },
+    {
+     "data": "2026-12-12T15:39:43Z",
+     "titolo": "Una nuova, grande ricerca dimostra che l’insonnia non è affatto un problema moderno e che è dalla notte dei tempi che gli esseri umani si lamentano di non dormi",
+     "link": "https://www.rivistastudio.com/storia-del-sonno-insonnia-cultural-history-sleep-dreaming/",
+     "estratto": "Non riuscite a dormire? Provate ad avvolgere un cuculo in una pelliccia di lepre e a legarvelo sulla fronte. Era uno dei rimedi contro l’insonnia suggeriti da Plinio il Vecchio, il naturalista romano, e oggi lo ritroviamo in una nuova opera che racconta come gli esseri umani hanno dormito, o…",
+     "autore": "studioadmin"
+    },
+    {
+     "data": "2026-12-12T15:04:29Z",
+     "titolo": "C’è un videogioco in cui la missione è prendere il taxi e sopravvivere alle imbarazzanti conversazioni con i tassisti",
+     "link": "https://www.rivistastudio.com/moul-taxi-videogioco-marocco-tassista-global-game-jam/",
+     "estratto": "In Moul Taxi non si guida: si sta seduti sul sedile posteriore e si sopravvive alla conversazione con il tassista. Il gioco l’hanno creato quattro sviluppatori marocchini durante la Global Game Jam Morocco 2026, la tappa marocchina della più grande maratona di sviluppo di videogiochi al mondo, e…",
+     "autore": "studioadmin"
+    },
+    {
+     "data": "2026-12-12T14:45:21Z",
+     "titolo": "Le luminarie più spettacolari di questo Natale le hanno disegnate i bambini dell’asilo di un quartiere di Praga",
+     "link": "https://www.rivistastudio.com/luminarie-praga-disegni-bambini-asilo/",
+     "estratto": "Pupazzi di neve, renne e alberi di Natale con il tratto inconfondibile dei disegni infantili: a Praga le luminarie natalizie di quest’anno le hanno progettate i bambini dell’asilo, e da qualche giorno fanno il giro del mondo. Come racconta Expats.cz, le decorazioni si trovano a Žižkov, nel…",
+     "autore": "studioadmin"
+    },
+    {
+     "data": "2026-12-12T14:34:03Z",
+     "titolo": "Il Dunesday, la sfida tra Avengers: Doomsday e Dune – Parte 3, non è ancora iniziato ufficialmente ma gli Avengers sono già in vantaggio",
+     "link": "https://www.rivistastudio.com/dune-parte-tre-avengers-doomsday-dunesday-box-office/",
+     "estratto": "A una settimana da quello che a Hollywood chiamano già Dunesday, Dune – Parte Tre rischia di perdere una battaglia prima ancora di uscire. Il 18 dicembre il capitolo finale della trilogia di Denis Villeneuve arriverà nelle sale americane lo stesso giorno di Avengers: Doomsday, il nuovo kolossal…",
+     "autore": "studioadmin"
+    },
+    {
+     "data": "2026-12-12T12:29:54Z",
+     "titolo": "Una storia violenta, in una via signorile di Milano",
+     "link": "https://www.rivistastudio.com/via-dezza-milano-riccardo-argint-austoni/",
+     "estratto": "Ci sono luoghi che, senza magari essere mai stati particolarmente centrali nella nostra esistenza, ricorrono nella nostra geografia personale in maniera tanto casuale quanto ostinata. Per quanto mi riguarda, uno di questi è via Dezza, a Milano, dove la notte dell’Immacolata è stato accoltellato a…",
+     "autore": "studioadmin"
+    },
+    {
+     "data": "2026-12-12T12:06:47Z",
+     "titolo": "Le foto della nuova capsule natalizia di Valentino sembrano scattate sul set di un film della Nouvelle Vague, e in parte è proprio così",
+     "link": "https://www.rivistastudio.com/valentino-campagna-borsa-devain/",
+     "estratto": "Una coppia di amanti che sceglie di suicidarsi (senza riuscirci) sul letto di un motel di periferia in Ascensore per il patibolo; la frangia e l’espressione imbronciata di una Anna Karina in un qualunque film di Jean-Luc Godard; i colori accesi e dalla qualità pittorica così simili a quelli di Les…",
+     "autore": "studioadmin"
+    },
+    {
+     "data": "2026-12-12T11:09:43Z",
+     "titolo": "Un principe nigeriano ha letto il tuo manoscritto",
+     "link": "https://www.rivistastudio.com/truffa-falsi-editor-agenti-letterari-scrittori/",
+     "estratto": "Il 25 novembre mi ha scritto [OMISSIS], editor della britannica [OMISSIS]. Conosceva i miei libri, diceva di apprezzare il mio lavoro e voleva sapere se avessi in mente un nuovo progetto. Non avevo un agente? Ma ci mancherebbe! Poteva lui presentarmene uno. Come sa qualunque adulto, se è troppo…",
+     "autore": "studioadmin"
+    }
+   ],
+   "n90": 530,
+   "segnali": {
+    "wordpress": "2026-12-14T11:56:33Z",
+    "feed": "2026-12-14T11:56:33Z",
+    "sitemap": "2015-06-18T15:32:33Z",
+    "homepage": "2011-03-21T11:50:43Z"
+   },
+   "feed": "https://www.rivistastudio.com/feed/"
   },
   "sugarpulp": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -12025,10 +12911,88 @@
    "feed": "https://topsykretts.it/feed/"
   },
   "tre-racconti": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo_tentato": "2026-12-14T11:45:35Z",
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2025-08-13T08:37:56Z",
+    "fonte": "sitemap",
+    "certezza": "stima",
+    "link": "https://treracconti.it/sguardo-olga-tokarczuk/"
+   },
+   "ultimo_certo": {
+    "data": "2022-02-09T06:30:00Z",
+    "fonte": "wordpress",
+    "titolo": "Amore e amicizia, un racconto di Jane Austen",
+    "link": "https://treracconti.it/amore-amicizia-austen/"
+   },
+   "recenti": [
+    {
+     "data": "2022-02-09T06:30:00Z",
+     "titolo": "Amore e amicizia, un racconto di Jane Austen",
+     "link": "https://treracconti.it/amore-amicizia-austen/",
+     "estratto": "Ogni tanto è bene approfondire vita e opere di un autore o di un’autrice poiché, a costo di sembrare banali, è sempre importante conoscere il contesto storico in cui sono cresciuti, la letteratura in voga a quel tempo, gli scrittori loro contemporanei, e magari affiancare a tutto ciò la lettura di…",
+     "autore": "Paola Sabatini"
+    },
+    {
+     "data": "2022-01-26T06:23:00Z",
+     "titolo": "Leggere antologie di racconti come gustare cuneesi al rum",
+     "link": "https://treracconti.it/antologie-racconti/",
+     "estratto": "C’è un amico di famiglia che ogni anno, in occasione del Natale, regala a me e alla mia compagna un sacchetto di cuneesi. Avete presente quei deliziosi cioccolatini il cui cuore di crema pasticcera al cioccolato fondente e rum (ma che ormai sono disponibili anche in altri gusti con o senza liquore)…",
+     "autore": "Andrea Siviero"
+    },
+    {
+     "data": "2021-11-10T06:49:04Z",
+     "titolo": "Se lo dicono loro – Flaiano, O’Connor, Dostoevskij – è senz’altro vero!",
+     "link": "https://treracconti.it/flaiano-oconnor-dostoevskij/",
+     "estratto": "Quante volte siamo stati sollecitati in questo senso dalle nostre maestre o dai nostri insegnanti, nel corso delle nostre vite! Un metodo come un altro di cui disponevano, per educare i propri allievi ad assimilare in modo semplice e corretto nozioni generali molto complesse.",
+     "autore": "Paola Sabatini"
+    },
+    {
+     "data": "2021-10-27T05:30:00Z",
+     "titolo": "Obabakoak di Bernardo Atxaga",
+     "link": "https://treracconti.it/obabakoak-bernardo-atxaga/",
+     "estratto": "Obabakoak, Obaba Koak ovvero Storie di Obaba come traduce lo stesso Bernardo Atxaga (al secolo Joseba Irazu Garmendia) nel prologo a questa raccolta di racconti. Atxaga è considerato il più importante scrittore in lingua basca, e proprio nel prologo di questo libro parla dell’euskera, la sua…",
+     "autore": "Simone Giulitti"
+    },
+    {
+     "data": "2021-10-20T05:30:00Z",
+     "titolo": "Una storia d’amore e malattia",
+     "link": "https://treracconti.it/una-storia-damore-e-malattia/",
+     "estratto": "Nel 2015, in seguito alla pubblicazione de Il libro delle cose nuove e strane, ho avuto il piacere di incontrare Michel Faber. Faber era, ed è, uno dei miei autori contemporanei preferiti e parte di questo fascino nei suoi confronti deriva dal suo eclettismo. Non ci sono, nella sua bibliografia…",
+     "autore": "Andrea Storti"
+    },
+    {
+     "data": "2021-10-13T05:29:00Z",
+     "titolo": "«Nel profondo Veneto». Di ritorni, canzoni e letteratura",
+     "link": "https://treracconti.it/veneto-ritorni/",
+     "estratto": "Disseminati per l’Italia, per l’Europa e per il mondo – per motivazioni che spesso coincidono con il lavoro o con lo studio – molti italiani nati tra gli anni Ottanta e i Novanta vivono, una o più volte all’anno, questa esperienza del ritorno a casa dei genitori.",
+     "autore": "Andrea Siviero"
+    },
+    {
+     "data": "2021-09-22T07:55:16Z",
+     "titolo": "Le vite ribelli di Pino Cacucci",
+     "link": "https://treracconti.it/vite-ribelli-cacucci/",
+     "estratto": "Sono abbastanza sicuro che, chiedendo di Renato Rinino al di fuori di Savona o forse della Liguria, nessuno, oggi, saprebbe dirmi di chi sto parlando. Pensando a quella che è stata la sua storia, e al clamore che per un brevissimo lasso di tempo ha destato, fa davvero strano rendersi conto che…",
+     "autore": "Andrea Boschi"
+    },
+    {
+     "data": "2021-06-30T05:30:00Z",
+     "titolo": "Guida alla notte per principianti di Mary Robison",
+     "link": "https://treracconti.it/guida-mary-robison/",
+     "estratto": "Guida alla notte per principianti è una raccolta di racconti di Mary Robison, edita per la prima volta nel 1983 ma arrivata in Italia solo il mese scorso, per i tipi di Racconti Edizioni e la traduzione di Sara Reggiani. L’autrice si inserisce nel filone, o nella scuola se vogliamo, del minimalismo…",
+     "autore": "Simone Giulitti"
+    }
+   ],
+   "n90": 0,
+   "segnali": {
+    "wordpress": "2022-02-09T06:30:00Z",
+    "feed": "2022-02-09T06:30:00Z",
+    "sitemap": "2025-08-13T08:37:56Z"
+   },
+   "feed": "https://treracconti.it/feed/"
   },
   "tremila-battute": {
    "controllato": "2026-12-14T00:20:54Z",
@@ -12117,7 +13081,7 @@
    "esito": "senza-date"
   },
   "ttivillus": {
-   "controllato": "2026-12-14T00:20:54Z",
+   "controllato": "2026-12-14T11:45:35Z",
    "http": 200,
    "logo_tentato": "2026-12-10T13:50:06Z",
    "piattaforma": "wix",
@@ -12499,10 +13463,88 @@
    "feed": "https://www.rivistawaste.com/feed/"
   },
   "weltlit": {
-   "controllato": "2026-12-14T00:20:54Z",
-   "http": 0,
-   "esito": "irraggiungibile",
-   "errore": "RemoteDisconnected: Remote end closed connection without response"
+   "controllato": "2026-12-14T11:45:35Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/weltlit.png",
+    "w": 256,
+    "h": 256,
+    "lato": 256
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-11-26T10:02:01Z",
+    "fonte": "feed",
+    "certezza": "alta",
+    "titolo": "Ekphrasis: tra arte e letteratura – “Otranto” di Roberto Cotroneo",
+    "link": "https://weltlit.com/ekphrasis-tra-arte-e-letteratura-otranto-di-roberto-cotroneo/"
+   },
+   "recenti": [
+    {
+     "data": "2026-11-26T10:02:01Z",
+     "titolo": "Ekphrasis: tra arte e letteratura – “Otranto” di Roberto Cotroneo",
+     "link": "https://weltlit.com/ekphrasis-tra-arte-e-letteratura-otranto-di-roberto-cotroneo/",
+     "autore": "Monica Andrisani",
+     "estratto": "Può un artista riuscire a riprodurre una luce che non gli appartiene? La seconda puntata della rubrica parte da un romanzo che pone questa e altre domande riflessioni e ritratti DI La luce plasma modi di vivere e di fare arte lontani tra loro, influisce"
+    },
+    {
+     "data": "2026-11-17T05:55:24Z",
+     "titolo": "WeltMix, cose che ci piacciono – novembre 2026",
+     "link": "https://weltlit.com/weltmix-cose-che-ci-piacciono-novembre-2026/",
+     "autore": "Redazione WeltLit.",
+     "estratto": "riflessioni e ritratti DI Uno spazio di consigli in libertà: libri, mostre, spettacoli, film, podcast e qualsiasi altra esperienza della costellazione culturale, suggerita dalla redazione per chi legge WeltLit. Piccolo Corpo – film di Laura Samani (Fran) Fine Ottocento. Agata vive in un villaggio…"
+    },
+    {
+     "data": "2026-10-09T04:45:22Z",
+     "titolo": "“Quello che non si può dire” di Dorothee Elmiger",
+     "link": "https://weltlit.com/quello-che-non-si-puo-dire-di-dorothee-elmiger/",
+     "autore": "Francesca Serotti",
+     "estratto": "RECENSIONI DI Un evento realmente accaduto: è questo l’innesco perfetto di Quello che non si può dire, il nuovo romanzo di Dorothee Elmiger, vincitrice dell’ultimo Deutscher Buchpreis (Gramma/Feltrinelli, con la traduzione di Nicoletta Giacon). La scrittrice svizzera parte dalla sparizione di due…"
+    },
+    {
+     "data": "2026-09-29T20:08:02Z",
+     "titolo": "WeltMix, cose che ci piacciono – settembre 2026",
+     "link": "https://weltlit.com/weltmix-cose-che-ci-piacciono-settembre-2026/",
+     "autore": "Redazione WeltLit.",
+     "estratto": "riflessioni e ritratti DI Uno spazio di consigli in libertà: libri, mostre, spettacoli, film, podcast e qualsiasi altra esperienza della costellazione culturale, suggerita dalla redazione per chi legge WeltLit. La lucina – romanzo di Antonio Moresco (Fran) Una lucina: è questo ciò che un uomo vede…"
+    },
+    {
+     "data": "2026-09-28T20:31:21Z",
+     "titolo": "Patologizzare il dissenso femminile",
+     "link": "https://weltlit.com/patologizzare-il-dissenso-femminile/",
+     "autore": "Valentina Botrugno",
+     "estratto": "La letteratura come restituzione da Adèle Yon a Victoria Mas riflessioni e ritratti DI Negli anni Settanta l’avvocata Gisèle Halimi, figura centrale del femminismo giuridico francese, portò in tribunale storie di donne che i giudici all’epoca non incontravano di frequente. La cofondatrice…"
+    },
+    {
+     "data": "2026-08-05T15:52:21Z",
+     "titolo": "Ekphrasis: tra arte e letteratura – “L’aneddoto dei calchi” di Maria Teresa Rovitto",
+     "link": "https://weltlit.com/ekphrasis-tra-arte-e-letteratura-laneddoto-dei-calchi-di-maria-teresa-rovitto/",
+     "autore": "Monica Andrisani",
+     "estratto": "riflessioni e ritratti DI Nel romanzo d’esordio di Maria Teresa Rovitto L’aneddoto dei calchi (TerraRossa Edizioni, 2026) la riflessione sull’arte si traduce in una più ampio discorso sul corpo femminile. La storia prende avvio dalla performance VB66 di Vanessa Beecroft tenutasi nel"
+    },
+    {
+     "data": "2026-07-14T15:50:29Z",
+     "titolo": "“Il buon male” di Samanta Schweblin",
+     "link": "https://weltlit.com/il-buon-male-samanta-schweblin/",
+     "autore": "Anna Ditta",
+     "estratto": "RECENSIONI DI La protagonista del racconto William alla finestra, contenuto nella raccolta Il buon male di Samanta Schweblin, è una scrittrice di Buenos Aires che si trova a Shanghai per una residenza di scrittura e che si trova a sostenere emotivamente Denyse, una collega il cui gatto – amatissimo"
+    },
+    {
+     "data": "2026-06-30T09:04:17Z",
+     "titolo": "WeltMix, cose che ci piacciono – giugno 2026",
+     "link": "https://weltlit.com/weltmix-cose-che-ci-piacciono-giugno-2026/",
+     "autore": "Redazione WeltLit.",
+     "estratto": "riflessioni e ritratti DI Uno spazio di consigli in libertà: libri, mostre, spettacoli, film, podcast e qualsiasi altra esperienza della costellazione culturale, suggerita dalla redazione per chi legge WeltLit. L’ultimo Samurai – Helen DeWitt (Fran) In questo capolavoro del 2000, riscoperto nel…"
+    }
+   ],
+   "n90": 5,
+   "segnali": {
+    "feed": "2026-11-26T10:02:01Z",
+    "sitemap": "2026-11-26T10:02:46Z",
+    "homepage": "2026-11-26T12:00:00Z"
+   },
+   "feed": "https://weltlit.com/feed/"
   },
   "wertheimer": {
    "controllato": "2026-12-14T00:20:54Z",

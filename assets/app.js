@@ -14,8 +14,18 @@
     reportage: ["reportage", "reportage"], traduzioni: ["traduzioni", "traduzioni"], audio: ["podcast", "podcast"],
   };
   const FORMATO = { web: "sito", numeri: "a numeri", cartaceo: "anche su carta", newsletter: "newsletter", social: "social" };
-  const VITA = { viva: "Viva", attiva: "Attiva", dormiente: "Ferma da mesi", silente: "Ferma da tempo", chiusa: "Chiusa", ignota: "Da verificare" };
-  const FERME = new Set(["dormiente", "silente", "chiusa"]);
+  const VITA = { viva: "Viva", attiva: "Attiva", dormiente: "Ferma da mesi", silente: "Ferma da tempo", chiusa: "Chiusa",
+                 offline: "Non più online", ignota: "Da verificare" };
+  const FERME = new Set(["dormiente", "silente", "chiusa", "offline"]);
+  // Esiti del controllo che dicono che all'indirizzo la rivista non c'è più (se durano almeno una settimana).
+  const KO_DEFINITIVI = new Set(["dominio-inesistente", "non-trovata", "dominio-scaduto", "redirect-esterno"]);
+  const NOTA_KO = {
+    "dominio-inesistente": "Il dominio del sito non esiste più.",
+    "non-trovata": "All'indirizzo della rivista non c'è più nessuna pagina.",
+    "dominio-scaduto": "All'indirizzo della rivista c'è una pagina di dominio scaduto o sospeso.",
+    "redirect-esterno": "L'indirizzo della rivista ora rimanda a un altro sito.",
+    "irraggiungibile": "Il sito non ha risposto all'ultimo controllo.",
+  };
   const GIORNI_USCITE = 45;
   const NON_AUTORI = new Set(["admin", "administrator", "amministratore", "editor", "redazione", "staff",
     "webmaster", "author", "autore", "autrice", "guest", "ospite", "user"]);
@@ -39,6 +49,18 @@
     const oggi = new Date(); oggi.setHours(0, 0, 0, 0);
     const g = new Date(t); g.setHours(0, 0, 0, 0);
     return Math.max(0, Math.round((oggi - g) / DAY));
+  }
+  // Le uscite segnate a mano possono avere solo mese ("2026-07") o anno ("2021").
+  const precisione = (r) => (r.ultimo?.fonte === "manuale" ? r.ultimo.data.length : 10);
+  function faDi(r) {
+    const p = precisione(r);
+    if (p === 4) return `nel ${r.ultimo.data}`;
+    if (p === 7) return `a ${fmtMese.format(r.t)}`;
+    return fa(r.t);
+  }
+  function dataDi(r) {
+    const p = precisione(r);
+    return p === 4 ? r.ultimo.data : p === 7 ? fmtMese.format(r.t) : fmtData.format(r.t);
   }
   function fa(t) {
     const n = giorniDiCalendario(t);
@@ -97,14 +119,25 @@
       }
       const t = ultimo ? new Date(ultimo.data).getTime() : null;
       const giorni = t ? Math.max(0, (ora - t) / DAY) : null;
+      // da quanti giorni il sito non risponde (o risponde con una pagina che non è la rivista)
+      const giorniKo = s.ko_dal ? (ora - new Date(s.ko_dal).getTime()) / DAY : 0;
+      // riviste solo a numeri: escono due o tre volte l'anno, quindi si aspetta di più prima di dirle ferme
+      const lenta = r.formato?.includes("numeri") && !r.formato.some((f) => f === "web" || f === "newsletter");
+      const [sogliaAttiva, sogliaFerma] = lenta ? [365, 730] : [180, 540];
       let vita;
-      if (r.stato === "chiusa" && (giorni == null || giorni > 180)) vita = "chiusa";
+      if (r.stato === "offline") vita = "offline";
+      else if (r.stato === "chiusa" && (giorni == null || giorni > 180)) vita = "chiusa";
+      else if ((KO_DEFINITIVI.has(s.esito) && giorniKo >= 7) || (s.esito === "irraggiungibile" && giorniKo > 30)) vita = "offline";
       else if (giorni == null) vita = "ignota";
       else if (giorni <= 30) vita = "viva";
-      else if (giorni <= 180) vita = "attiva";
-      else if (giorni <= 540) vita = "dormiente";
+      else if (giorni <= sogliaAttiva) vita = "attiva";
+      else if (giorni <= sogliaFerma) vita = "dormiente";
       else vita = "silente";
-      return { ...r, s, ultimo, t, giorni, vita };
+      // verifica a mano più recente dell'ultima data nota: la rivista è attiva, per sei mesi
+      const tVer = r.verificata ? new Date(r.verificata).getTime() : null;
+      const verificata = tVer && (!t || tVer > t) && (ora - tVer) / DAY <= 180 && ["ignota", "dormiente", "silente"].includes(vita);
+      if (verificata) vita = "attiva";
+      return { ...r, s, ultimo, t, giorni: verificata && giorni == null ? 90 : giorni, vita, aMano: verificata, giorniKo };
     });
     perId = new Map(R.map((r) => [r.id, r]));
   }
@@ -126,7 +159,8 @@
       : l.sort((a, b) => (b.t || 0) - (a.t || 0) || a.nome.localeCompare(b.nome, "it"));
   }
   const filtriAttivi = () => Object.keys(DEFAULT).some((k) => st[k] !== DEFAULT[k]);
-  const quando = (r) => (r.t ? `Ultima uscita ${fa(r.t)}` : r.vita === "chiusa" ? "Chiusa" : "Data da verificare");
+  const quando = (r) => (r.vita === "offline" ? VITA.offline : r.t ? `Ultima uscita ${faDi(r)}` : r.vita === "chiusa" ? "Chiusa"
+    : r.aMano ? "Attiva, verificata a mano" : "Data da verificare");
 
   // ------------------------------------------------------------ manifesto
   // Il manifesto mostra sempre tutte le riviste, così la sua altezza non cambia e la pagina non salta:
@@ -135,7 +169,7 @@
     const el = $("#forme");
     if (!el.childElementCount) {
       el.innerHTML = [...R].sort((a, b) => (b.t || 0) - (a.t || 0)).map((r) =>
-        `<button type="button" data-scheda="${esc(r.id)}" title="${esc(r.nome)}, ${r.t ? fa(r.t) : "data sconosciuta"}" aria-label="${esc(r.nome)}">${forma(r.tipo, latoManifesto(r), coloreDi(r))}</button>`).join("");
+        `<button type="button" data-scheda="${esc(r.id)}" title="${esc(r.nome)}, ${r.t ? faDi(r) : "data sconosciuta"}" aria-label="${esc(r.nome)}">${forma(r.tipo, latoManifesto(r), coloreDi(r))}</button>`).join("");
     }
     $$("button", el).forEach((b) => {
       const dentro = passa(perId.get(b.dataset.scheda), true);
@@ -155,7 +189,7 @@
           <td><span class="nm">${forma(r.tipo, 12, coloreDi(r))}${esc(r.nome)}</span></td>
           <td>${GENERE[r.tipo]}</td>
           <td class="c-pub grigio">${esc(elenco(r.funzioni.map((f) => FUNZ[f]?.[0] || f)))}</td>
-          <td>${r.t ? `${fmtData.format(r.t)}<br><span class="grigio">${fa(r.t)}</span>` : `<span class="grigio">${VITA[r.vita]}</span>`}</td></tr>`).join("")}
+          <td>${r.t && r.vita !== "offline" ? `${dataDi(r)}<br><span class="grigio">${faDi(r)}</span>` : `<span class="grigio">${VITA[r.vita]}</span>`}</td></tr>`).join("")}
         </tbody></table>`;
       return;
     }
@@ -275,16 +309,19 @@
   function righeStato(r) {
     const s = r.s, u = r.ultimo;
     let v = VITA[r.vita];
-    if (r.t) v += `, ultima uscita ${fa(r.t)} (${fmtData.format(r.t)})`;
+    if (r.t) v += `, ultima uscita ${faDi(r)}${precisione(r) === 10 ? ` (${dataDi(r)})` : ""}`;
     const note = [];
+    if (r.aMano) note.push(`Attività verificata a mano il ${fmtData.format(new Date(r.verificata))}.`);
     if (u && u.certezza === "stima") {
       note.push(s.ultimo_certo ? `Data stimata. L'ultimo articolo sicuro è del ${fmtData.format(new Date(s.ultimo_certo.data))}.` : "Data stimata.");
     }
-    if (!u) {
-      note.push(r.sito_perso ? `Il vecchio indirizzo ${esc(r.sito_perso)} ora porta a un sito estraneo.`
-        : s.esito === "irraggiungibile" ? "Il sito non ha risposto all'ultimo controllo."
-        : s.esito === "redirect-esterno" ? "Il sito rimanda a un altro indirizzo."
-        : s.esito === "social" ? "Pubblica sui social, dove le date non si leggono in automatico."
+    if (r.sito_perso) note.push(`Il vecchio indirizzo ${esc(r.sito_perso)} ora porta a un sito estraneo.`);
+    else if (r.stato === "offline") note.push("Il sito non è più online.");
+    else if (NOTA_KO[s.esito]) {
+      note.push(r.giorniKo > 1 && s.esito === "irraggiungibile"
+        ? `Il sito non risponde dal ${fmtData.format(new Date(s.ko_dal))}.` : NOTA_KO[s.esito]);
+    } else if (!u && !r.aMano) {
+      note.push(s.esito === "social" ? "Pubblica sui social, dove le date non si leggono in automatico."
         : s.esito === "senza-date" ? "Il sito risponde, ma non mostra date leggibili."
         : "Non ancora controllata.");
     }
@@ -320,8 +357,8 @@
       ${s.sospetto ? `<p class="avviso">Attenzione: ${esc(s.sospetto)}. Per prudenza il link al sito è nascosto.</p>` : ""}
       <dl>${righe.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
       <div class="azioni">
-        ${r.url && !s.sospetto ? `<a class="vai" href="${esc(r.url)}" target="_blank" rel="noopener">Vai alla rivista</a>` : ""}
-        ${s.feed && !s.sospetto ? `<a class="feed" href="${esc(s.feed)}" target="_blank" rel="noopener">Feed RSS</a>` : ""}
+        ${r.url && !s.sospetto && r.vita !== "offline" ? `<a class="vai" href="${esc(r.url)}" target="_blank" rel="noopener">Vai alla rivista</a>` : ""}
+        ${s.feed && !s.sospetto && r.vita !== "offline" ? `<a class="feed" href="${esc(s.feed)}" target="_blank" rel="noopener">Feed RSS</a>` : ""}
       </div>
       ${arts.length ? `<h3>Ultimi articoli</h3><ol>${arts.map((a) => {
         const chi = [a.autore ? `di ${esc(a.autore)}` : "", fa(a.t)].filter(Boolean).join(", ");
@@ -377,6 +414,16 @@
     // la barra dei filtri può andare a capo: le etichette "Oggi", "Ieri"... si fermano sempre sotto di lei
     const barra = $("#barra");
     new ResizeObserver(() => document.documentElement.style.setProperty("--barra", barra.offsetHeight + "px")).observe(barra);
+    // freccia "torna all'inizio": visibile solo quando si è scesi parecchio
+    const su = $("#su");
+    su.hidden = false;
+    const aggiornaSu = () => su.classList.toggle("nascosta", scrollY < innerHeight * 1.5);
+    aggiornaSu();
+    addEventListener("scroll", aggiornaSu, { passive: true });
+    su.addEventListener("click", () => {
+      const piano = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      scrollTo({ top: 0, behavior: piano ? "auto" : "smooth" });
+    });
   }
 
   // ------------------------------------------------------------ avvio

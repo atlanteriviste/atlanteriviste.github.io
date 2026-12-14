@@ -39,6 +39,11 @@ RIVISTE = ROOT / "data" / "riviste.json"
 STATO = ROOT / "data" / "stato.json"
 
 UA = "Mozilla/5.0 (compatible; litgraph-bot/1.0; navigatore di riviste letterarie)"
+# Alcuni hosting (SiteGround, per esempio) chiudono la connessione a chi si presenta come
+# "Mozilla compatibile" senza essere un browser, ma accettano un'identificazione semplice e onesta.
+# Se il primo tentativo cade così, si riprova con questa e la si ricorda per quel dominio.
+UA_SEMPLICE = "litgraph/1.0 (+https://haimirich99.github.io/atlante-riviste/)"
+_UA_PER_HOST = {}
 TIMEOUT = 20
 MAX_BYTES = 4_000_000
 NOW = dt.datetime.now(dt.timezone.utc)
@@ -91,12 +96,34 @@ _OPENERS = {None: _opener(None), "lax": _opener(_ssl_lax)}
 
 
 # ---------------------------------------------------------------- HTTP
+def _ua(url):
+    return _UA_PER_HOST.get(_host(url), UA)
+
+
+def _rifiutato(st, hdr):
+    """Connessione chiusa o rifiutata dal server (non un dominio inesistente né un timeout)."""
+    e = hdr.get("errore", "")
+    return st in (403, 406) or (st == 0 and any(x in e for x in (
+        "RemoteDisconnected", "reset by peer", "ConnectionReset", "EOF occurred", "Connection aborted")))
+
+
 def fetch(url, accept="*/*"):
     """GET -> (status, final_url, text, headers). Non solleva eccezioni."""
+    ua = _ua(url)
+    res = _fetch(url, accept, ua)
+    if ua != UA_SEMPLICE and _rifiutato(res[0], res[3]):
+        alt = _fetch(url, accept, UA_SEMPLICE)
+        if 200 <= alt[0] < 400 or alt[0] == 404:
+            _UA_PER_HOST[_host(url)] = UA_SEMPLICE
+            return alt
+    return res
+
+
+def _fetch(url, accept, ua):
     if bloccato(url):
         return 451, url, "", {"errore": "dominio bloccato"}
     req = urllib.request.Request(url, headers={
-        "User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip, deflate",
+        "User-Agent": ua, "Accept": accept, "Accept-Encoding": "gzip, deflate",
         "Accept-Language": "it,en;q=0.8"})
     for ctx in (None, "lax"):
         try:
@@ -396,7 +423,8 @@ NON_ARTICOLO = re.compile(
     r"newsletter|privacy|cookie|redazione|/shop|/product|/prodott|/negozio|/cart|/carrello|"
     r"tank-top|apparel|jersey|sneaker|casino|/libri/?$|/numeri|tutti-i-numeri", re.I)
 # se compaiono nella sitemap, il dominio è probabilmente compromesso o rivenduto
-SPAM = re.compile(r"tank-top|apparel|ncaa|jersey|casino|slot|betting|viagra|replica|outlet", re.I)
+SPAM = re.compile(r"tank-top|apparel|ncaa|jersey|online-?casino|casino-?(online|bonus)|slot-?machine|betting|viagra"
+                  r"|replica-(watch|bag|handbag|rolex)|outlet-(online|store|sale)", re.I)
 
 
 def _sitemap_urls(txt, base=None):
@@ -452,6 +480,8 @@ def from_homepage(page, host, sezione=None):
     for pat in (r'property="article:published_time"\s+content="([^"]+)"',
                 r'content="([^"]+)"\s+property="article:published_time"',
                 r'"datePublished"\s*:\s*"([^"]+)"',
+                # siti fatti con framework JavaScript: le date stanno nei dati della pagina
+                r'\\?"(?:date_published|published_at|publishedAt|date_created)\\?"\s*:\s*\\?"(20\d\d-\d\d-\d\d[^"\\]*)',
                 r'<time[^>]+datetime="([^"]+)"'):
         for m in re.finditer(pat, page):
             d = parse_date(m.group(1))
@@ -590,7 +620,7 @@ def fetch_bin(url):
     Scarta anche le icone generiche riconoscibili dall'indirizzo, pure dopo un redirect."""
     if bloccato(url) or GENERICI_URL.search(url):
         return None
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "image/avif,image/webp,image/png,image/*;q=0.8"})
+    req = urllib.request.Request(url, headers={"User-Agent": _ua(url), "Accept": "image/avif,image/webp,image/png,image/*;q=0.8"})
     for ctx in (None, "lax"):
         try:
             with _OPENERS[ctx].open(req, timeout=TIMEOUT) as r:
@@ -807,6 +837,13 @@ def logo(r, page, final, origin, wp_root, prev):
 
 
 # ---------------------------------------------------------------- per rivista
+# Pagine che non sono la rivista: account di hosting sospeso, dominio scaduto, parcheggiato o in vendita.
+PARCHEGGIO = re.compile(r"suspendedpage\.cgi|account (has been )?suspended|this domain (is|may be) for sale"
+                        r"|domain (is )?(for sale|parked|expired)|questo dominio è in vendita|dominio scaduto"
+                        r"|sedoparking|parkingcrew|bodis\.com|dan\.com/buy-domain|afternic|hugedomains"
+                        r"|godaddy\.com/domainsearch|domain has expired", re.I)
+OK_ESITI = {"ok", "non-monitorata", "social", "senza-date"}   # il sito risponde
+
 def analizza(r, prev=None):
     prev = prev or {}
     url = r.get("url")
@@ -831,10 +868,17 @@ def analizza(r, prev=None):
         st, final, page, hdr = fetch(url, "text/html,application/xhtml+xml")
         out["http"] = st
         if st == 0 or st >= 400 or not page:
-            out["esito"] = "irraggiungibile"
-            if hdr.get("errore"):
-                out["errore"] = hdr["errore"]
+            e = hdr.get("errore", "")
+            # il dominio non esiste più, o la pagina è stata tolta: non è un guasto passeggero
+            out["esito"] = ("dominio-inesistente" if "Name or service not known" in e
+                            or "No address associated" in e
+                            else "non-trovata" if st in (404, 410) else "irraggiungibile")
+            if e:
+                out["errore"] = e
             return out
+    if PARCHEGGIO.search(final or "") or PARCHEGGIO.search(page[:30000]):
+        out["esito"] = "dominio-scaduto"   # pagina di hosting sospeso o dominio in vendita
+        return out
     p = urllib.parse.urlparse(final or url)
     origin = f"{p.scheme}://{p.netloc}"
     host = p.netloc.replace("www.", "")
@@ -987,6 +1031,9 @@ def main():
                 o = {"esito": "errore", "errore": f"{type(e).__name__}: {e}"[:120], "controllato": iso(NOW)}
             # non perdere una data nota se oggi il sito non risponde
             prev = res.get(r["id"], {})
+            if o.get("esito") not in OK_ESITI:
+                o["ko_dal"] = prev.get("ko_dal") if prev.get("esito") not in OK_ESITI and prev.get("ko_dal") \
+                    else o["controllato"]
             if o.get("esito") != "ok" and prev.get("ultimo"):
                 o["ultimo"] = prev["ultimo"]
                 o["ultimo_da_controllo_precedente"] = True

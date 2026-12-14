@@ -27,7 +27,7 @@ button, input, select { font: inherit; color: inherit; }
 [hidden] { display: none !important; }
 
 /* ---------------------------------------------------------------- testata e manifesto */
-.manifesto { display: grid; grid-template-columns: minmax(260px, 5fr) 7fr; gap: 32px; align-items: end; padding: 40px var(--margine) 28px; max-width: var(--larghezza); margin: 0 auto; }
+.manifesto { position: relative; display: grid; grid-template-columns: minmax(260px, 5fr) 7fr; gap: 32px; align-items: end; padding: 40px var(--margine) 28px; max-width: var(--larghezza); margin: 0 auto; }
 .manifesto h1 { margin: 0; font-weight: 650; font-size: clamp(52px, 8vw, 116px); line-height: .9; letter-spacing: -.015em; font-variation-settings: "opsz" 96, "wdth" 82; }
 .manifesto p { margin: 18px 0 0; max-width: 26em; font-size: 17px; line-height: 1.4; color: var(--grigio); }
 .forme { display: flex; flex-wrap: wrap; align-items: center; gap: 7px 6px; align-content: flex-end; min-height: 220px; }
@@ -35,6 +35,10 @@ button, input, select { font: inherit; color: inherit; }
 .forme button:hover { transform: scale(1.35); }
 .forme button { transition: transform .2s ease, opacity .3s ease; }
 .forme button.fuori { opacity: .12; }   /* esclusa dai filtri: resta al suo posto, attenuata */
+
+/* link discreto alla pagina del progetto: in alto a sinistra sopra il titolo (a destra su telefono) */
+.al-progetto { position: absolute; top: 14px; left: var(--margine); font-size: 14px; font-weight: 600; color: var(--grigio); text-underline-offset: 3px; }
+.al-progetto:hover { color: var(--nero); }
 
 /* ---------------------------------------------------------------- barra dei filtri */
 .barra { position: sticky; top: 0; z-index: 3; background: var(--fondo); border-bottom: 2px solid var(--nero); }
@@ -198,10 +202,18 @@ main { max-width: var(--larghezza); margin: 0 auto; padding: 22px var(--margine)
 .modulo .esito { margin: -6px 0 0; font-weight: 600; }
 .modulo .esito:empty { display: none; }
 
+/* freccia per tornare all'inizio: compare dopo uno schermo e mezzo di scorrimento */
+.su { position: fixed; right: 18px; bottom: 18px; z-index: 4; width: 46px; height: 46px; display: grid; place-items: center;
+  background: var(--nero); color: var(--fondo); border: 0; cursor: pointer; transition: opacity .2s, transform .2s; }
+.su:hover { transform: translateY(-2px); }
+.su.nascosta { opacity: 0; pointer-events: none; transform: translateY(8px); }
+
 /* ---------------------------------------------------------------- schermi stretti */
 @media (max-width: 760px) {
   :root { --margine: 18px; }
-  .manifesto { grid-template-columns: 1fr; padding-top: 24px; padding-bottom: 20px; }
+  .manifesto { grid-template-columns: 1fr; padding-top: 44px; padding-bottom: 20px; }
+  .su { right: 14px; bottom: 14px; }
+  .al-progetto { left: auto; right: var(--margine); }
   .forme { min-height: 0; zoom: .5; gap: 8px 7px; }   /* il manifesto non deve riempire lo schermo */
   .barra-in { grid-template-columns: 1fr; gap: 12px; }
   .barra-in .attive { justify-self: start; }

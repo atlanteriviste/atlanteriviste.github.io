@@ -14,7 +14,7 @@ Le riviste letterarie italiane online in un colpo d'occhio: che cosa pubblicano,
 
 - **Riviste.** Più di duecento riviste, ciascuna disegnata come una forma che dice il genere: cerchio verde per i racconti, piramide blu per la poesia, quadrato viola per la critica, esagono rosso per le miste. Si filtrano per genere, per che cosa pubblicano e per nome.
 - **Anagrafica.** Ogni rivista ha una scheda con descrizione, formato, ultimi articoli, riviste affini e link al sito.
-- **Stato.** Dalla data dell'ultima uscita il sito ricava se una rivista è viva (entro 30 giorni), attiva (entro sei mesi), ferma o chiusa.
+- **Stato.** Dalla data dell'ultima uscita il sito ricava se una rivista è viva (entro 30 giorni), attiva (entro sei mesi, un anno per le riviste solo a numeri), ferma o chiusa. Un sito sparito (dominio scaduto o inesistente, pagina tolta, oppure nessuna risposta per più di un mese) diventa *non più online* e il link viene nascosto.
 - **Ultime uscite.** Gli articoli recenti, raggruppati per periodo e per rivista, con autore e prime righe del testo.
 - **Il progetto.** Una pagina con il manifesto, i limiti, un modulo per le segnalazioni e i crediti.
 
@@ -78,7 +78,7 @@ Quando non trova un logo, la pagina mostra le iniziali.
 | `tipo` | il genere, cioè la forma: `racconti`, `poesia`, `critica`, `mista` |
 | `funzioni` | che cosa pubblica: `racconti`, `poesia`, `critica`, `recensioni`, `interviste`, `traduzioni`, `reportage`, `genere`, `immagini`, `cultura`, `audio` |
 | `formato` | `web`, `numeri`, `cartaceo`, `newsletter`, `social` |
-| facoltativi | `stato` (`chiusa`, `pausa`) con `dal`; `tag`; `ultimo_manuale` e `nota_manuale` per le riviste a numeri; `monitor: false` per escluderla dal controllo automatico |
+| facoltativi | `stato` (`chiusa`, `pausa`, `offline`) con `dal`; `tag`; `ultimo_manuale` (anche solo `2026-07` o `2021`) e `nota_manuale` per le uscite controllate a mano; `verificata` con la data di una verifica a mano; `monitor: false` per escluderla dal controllo automatico |
 
 ## Struttura
 
