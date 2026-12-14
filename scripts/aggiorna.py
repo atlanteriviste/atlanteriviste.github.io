@@ -42,7 +42,7 @@ UA = "Mozilla/5.0 (compatible; litgraph-bot/1.0; navigatore di riviste letterari
 # Alcuni hosting (SiteGround, per esempio) chiudono la connessione a chi si presenta come
 # "Mozilla compatibile" senza essere un browser, ma accettano un'identificazione semplice e onesta.
 # Se il primo tentativo cade così, si riprova con questa e la si ricorda per quel dominio.
-UA_SEMPLICE = "litgraph/1.0 (+https://haimirich99.github.io/atlante-riviste/)"
+UA_SEMPLICE = "litgraph/1.0 (+https://atlanteriviste.github.io/)"
 _UA_PER_HOST = {}
 TIMEOUT = 20
 MAX_BYTES = 4_000_000
