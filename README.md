@@ -1,4 +1,4 @@
-# Atlante delle riviste
+# L'atlante delle riviste
 
 [![Aggiorna le riviste](https://github.com/atlanteriviste/atlanteriviste.github.io/actions/workflows/aggiorna.yml/badge.svg)](https://github.com/atlanteriviste/atlanteriviste.github.io/actions/workflows/aggiorna.yml)
 
@@ -91,6 +91,7 @@ Quando non trova un logo, la pagina mostra le iniziali.
 | `data/riviste.json` | il catalogo |
 | `data/stato.json` | lo stato generato dall'Action |
 | `scripts/aggiorna.py` | lo script di aggiornamento |
+| `scripts/elenco.py` | scrive nella pagina l'elenco delle riviste per i motori di ricerca (lo lancia l'aggiornamento) |
 | `.github/workflows/aggiorna.yml` | l'Action quotidiana |
 | `docs/anteprima.png` | lo screenshot di questo README |
 | `assets/anteprima-social.png` | l'immagine che compare quando il link viene condiviso |

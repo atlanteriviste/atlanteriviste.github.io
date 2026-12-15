@@ -227,4 +227,12 @@ main { max-width: var(--larghezza); margin: 0 auto; padding: 22px var(--margine)
   .tabella .c-pub { display: none; }
   .pagina .dichiarazione p { font-size: 19px; }
 }
+/* Elenco scritto da scripts/elenco.py per chi legge la pagina senza JavaScript (motori di ricerca).
+   Con il JavaScript attivo non si vede mai: app.js disegna le schede al suo posto. */
+.js .elenco-statico { display: none; }
+.elenco-statico h2 { font-size: 20px; margin: 0 0 12px; }
+.elenco-statico ul { margin: 0; padding: 0 0 0 1.1em; font-size: 15px; line-height: 1.5; max-width: 52em; }
+.elenco-statico li { margin: 0 0 6px; }
+.elenco-statico a { color: inherit; font-weight: 600; }
+
 @media (prefers-reduced-motion: reduce) { *, *::after { transition: none !important; animation: none !important; } }

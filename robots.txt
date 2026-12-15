@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /STUDIO.html
 
 Sitemap: https://atlanteriviste.github.io/sitemap.xml

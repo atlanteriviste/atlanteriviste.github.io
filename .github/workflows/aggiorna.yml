@@ -51,7 +51,7 @@ jobs:
       - name: Salva le novità
         if: steps.orario.outputs.salta != '1'
         run: |
-          git add data/stato.json assets/loghi
+          git add data/stato.json assets/loghi index.html
           if git diff --cached --quiet; then
             echo "Nessun cambiamento."
             exit 0

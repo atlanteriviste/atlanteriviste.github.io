@@ -1088,3 +1088,11 @@ def salva(res, riviste):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     main()
+    # L'elenco per i motori di ricerca nell'index.html segue il catalogo.
+    # Se qualcosa va storto le date restano comunque salvate.
+    try:
+        import elenco
+        if elenco.scrivi():
+            print("index.html: elenco delle riviste aggiornato", flush=True)
+    except Exception as e:
+        print(f"index.html: elenco non aggiornato ({e})", flush=True)
