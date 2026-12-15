@@ -92,6 +92,7 @@ Quando non trova un logo, la pagina mostra le iniziali.
 | `data/stato.json` | lo stato generato dall'Action |
 | `scripts/aggiorna.py` | lo script di aggiornamento |
 | `scripts/elenco.py` | scrive nella pagina l'elenco delle riviste per i motori di ricerca (lo lancia l'aggiornamento) |
+| `scripts/telegram.py` | pubblica le nuove uscite sul canale Telegram [@atlanteriviste](https://t.me/atlanteriviste) (lo lancia l'Action; il token sta nei Secrets) |
 | `.github/workflows/aggiorna.yml` | l'Action quotidiana |
 | `docs/anteprima.png` | lo screenshot di questo README |
 | `assets/anteprima-social.png` | l'immagine che compare quando il link viene condiviso |

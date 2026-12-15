@@ -48,6 +48,14 @@ jobs:
         if: steps.orario.outputs.salta != '1'
         run: python scripts/aggiorna.py --workers 8
 
+      # Confronta il nuovo stato.json con quello dell'ultimo commit: va prima di "Salva le novità".
+      # Se Telegram non risponde l'aggiornamento prosegue lo stesso.
+      - name: Nuove uscite sul canale Telegram
+        if: steps.orario.outputs.salta != '1'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: python scripts/telegram.py || echo "Telegram non raggiunto, si riprova domani."
+
       - name: Salva le novità
         if: steps.orario.outputs.salta != '1'
         run: |
