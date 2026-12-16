@@ -2,11 +2,11 @@ name: Aggiorna le riviste
 
 on:
   schedule:
-    # GitHub ragiona in UTC: le 10:00 italiane sono le 9:00 UTC d'inverno e le 8:00 UTC d'estate.
-    # Si programmano entrambe e il primo passo lascia proseguire solo quella giusta.
-    # Ogni due giorni invece che ogni giorno: sostituire "* * *" con "*/2 * *" in entrambe le righe.
-    - cron: "0 8 * * *"
-    - cron: "0 9 * * *"
+    # Una volta al giorno, la mattina. GitHub ragiona in UTC: 7:17 UTC sono le 8:17 italiane d'inverno
+    # e le 9:17 d'estate. Il minuto "strano" evita l'ora piena, quando GitHub è più carico e ritarda.
+    # È comunque indicativo: con le Action gratuite GitHub può anticipare o rimandare anche di ore.
+    # Ogni due giorni invece che ogni giorno: "17 7 */2 * *".
+    - cron: "17 7 * * *"
   workflow_dispatch: {}     # avvio manuale dalla scheda Actions
 
 permissions:
@@ -21,43 +21,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Solo alle 10 italiane (ora legale o solare)
-        id: orario
-        if: github.event_name == 'schedule'
-        run: |
-          off=$(TZ=Europe/Rome date +%z)          # +0100 d'inverno, +0200 d'estate
-          utc=$((10 - 10#${off:1:2}))             # ora UTC che corrisponde alle 10 italiane
-          if [ "${{ github.event.schedule }}" != "0 $utc * * *" ] && [ "${{ github.event.schedule }}" != "0 $utc */2 * *" ]; then
-            echo "Questo orario non corrisponde alle 10 in Italia: salto."
-            echo "salta=1" >> "$GITHUB_OUTPUT"
-          fi
-
       - uses: actions/checkout@v4
-        if: steps.orario.outputs.salta != '1'
 
       - uses: actions/setup-python@v5
-        if: steps.orario.outputs.salta != '1'
         with:
           python-version: "3.12"
 
       - name: Pillow, per controllare i loghi
-        if: steps.orario.outputs.salta != '1'
         run: pip install --quiet pillow
 
       - name: Controlla le riviste
-        if: steps.orario.outputs.salta != '1'
         run: python scripts/aggiorna.py --workers 8
 
       # Confronta il nuovo stato.json con quello dell'ultimo commit: va prima di "Salva le novità".
       # Se Telegram non risponde l'aggiornamento prosegue lo stesso.
       - name: Nuove uscite sul canale Telegram
-        if: steps.orario.outputs.salta != '1'
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
         run: python scripts/telegram.py || echo "Telegram non raggiunto, si riprova domani."
 
       - name: Salva le novità
-        if: steps.orario.outputs.salta != '1'
         run: |
           git add data/stato.json assets/loghi index.html
           if git diff --cached --quiet; then

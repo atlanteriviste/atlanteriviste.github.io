@@ -1,4 +1,4 @@
-# L'atlante delle riviste
+<a href="https://atlanteriviste.github.io/"><img src="assets/atlas-logo.png" alt="L'atlante delle riviste" width="440"></a>
 
 [![Aggiorna le riviste](https://github.com/atlanteriviste/atlanteriviste.github.io/actions/workflows/aggiorna.yml/badge.svg)](https://github.com/atlanteriviste/atlanteriviste.github.io/actions/workflows/aggiorna.yml)
 
@@ -27,7 +27,7 @@ Le scelte di metodo e di design sono raccontate in [STUDIO.md](STUDIO.md).
 | **Sito** | HTML, CSS e JavaScript senza framework, librerie o passaggi di build. Un solo carattere: Bricolage Grotesque. |
 | **Dati** | Due file JSON: il catalogo curato a mano e lo stato generato in automatico. |
 | **Aggiornamento** | Uno script Python ([`scripts/aggiorna.py`](scripts/aggiorna.py)) che usa solo la libreria standard, più Pillow per i loghi. |
-| **Automazione** | Una [GitHub Action](https://github.com/atlanteriviste/atlanteriviste.github.io/actions/workflows/aggiorna.yml) che esegue lo script ogni giorno alle 10, ora italiana. |
+| **Automazione** | Una [GitHub Action](https://github.com/atlanteriviste/atlanteriviste.github.io/actions/workflows/aggiorna.yml) che esegue lo script ogni mattina. |
 | **Pubblicazione** | GitHub Pages, dal branch `main`. |
 | **Segnalazioni** | Un modulo nella pagina che invia le risposte a un Google Form. |
 | **Visite** | [GoatCounter](https://www.goatcounter.com): conteggio anonimo, senza cookie. |
@@ -35,7 +35,7 @@ Le scelte di metodo e di design sono raccontate in [STUDIO.md](STUDIO.md).
 ## Come si aggiorna
 
 ```
-ogni giorno alle 10 (ora italiana)
+ogni mattina
   GitHub Action ──► scripts/aggiorna.py ──► data/stato.json   ultime uscite, articoli, estratti
                                             assets/loghi/      loghi, scaricati una volta sola
                           │
