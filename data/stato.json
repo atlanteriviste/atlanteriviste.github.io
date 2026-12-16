@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T04:00:09Z",
+ "aggiornato": "2026-12-16T16:05:04Z",
  "riviste": {
   "a4": {
    "controllato": "2026-12-16T04:00:09Z",
@@ -10,7 +10,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/alkalina.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wix",
    "esito": "ok",
@@ -29,7 +31,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/alma-poesia.jpg",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wix",
    "esito": "ok",
@@ -110,7 +114,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/altri-animali.webp",
-    "lato": 3000
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "esito": "ok",
    "ultimo": {
@@ -181,7 +187,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/ammatula.webp",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -276,10 +284,16 @@
    "feed": "https://antinomie.it/index.php/feed/"
   },
   "apolide": {
-   "controllato": "2026-12-16T04:00:09Z",
-   "http": 403,
-   "esito": "irraggiungibile",
-   "ko_dal": "2026-12-16T04:00:09Z",
+   "controllato": "2026-12-16T16:05:04Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/apolide.png",
+    "w": 180,
+    "h": 180,
+    "lato": 180
+   },
+   "piattaforma": "substack",
+   "esito": "ok",
    "ultimo": {
     "data": "2026-12-12T07:07:27Z",
     "fonte": "feed",
@@ -287,22 +301,71 @@
     "titolo": "Giù il gettone",
     "link": "https://rivistapolide.substack.com/p/giu-il-gettone"
    },
-   "ultimo_da_controllo_precedente": true,
-   "logo": {
-    "file": "assets/loghi/apolide.png",
-    "w": 134,
-    "h": 256,
-    "lato": 134
-   }
+   "recenti": [
+    {
+     "data": "2026-12-12T07:07:27Z",
+     "titolo": "Giù il gettone",
+     "link": "https://rivistapolide.substack.com/p/giu-il-gettone",
+     "estratto": "Il dritto, lingua giostraia in movimento"
+    },
+    {
+     "data": "2026-12-07T09:00:30Z",
+     "titolo": "Ode To The Mets",
+     "link": "https://rivistapolide.substack.com/p/ode-to-the-mets",
+     "estratto": "Benvenute e benvenuti su Consigli Apolidi : la rubrica in cui troverete i consigli letterari, cinematografici o musicali della nostra redazione. In questa quindicesima uscita, la parola a Pietro Cesaro . Julian degli Strokes butta giù melodia e testo di questa canzone circa dieci anni fa. Il 5…"
+    },
+    {
+     "data": "2026-11-28T07:35:31Z",
+     "titolo": "All inclusive",
+     "link": "https://rivistapolide.substack.com/p/all-inclusive",
+     "estratto": "di Catherine Hannequart Giuseppe si svegliò su una scialuppa in mezzo al mare. Non ricordava come ci fosse arrivato. L’ultima immagine che gli restava della serata precedente era quella di una piccola perdita nell’impianto idraulico della sala macchine della Royal Caribbean , che stava riparando…"
+    },
+    {
+     "data": "2026-11-21T07:31:15Z",
+     "titolo": "Buba",
+     "link": "https://rivistapolide.substack.com/p/buba",
+     "estratto": "Abbiamo lasciato la Punto scassata da quattrocentoventi euro più passaggio di proprietà allo svincolo, nei dintorni della statale dove si susseguono le ville a schiera con le luminarie. Qualche sera d’estate ospitano feste di neolaureati bianchi che fanno contenti mamma e papà e lasciano l’isola…"
+    },
+    {
+     "data": "2026-11-14T10:43:25Z",
+     "titolo": "La lingua che non doveva esistere",
+     "link": "https://rivistapolide.substack.com/p/la-lingua-che-non-doveva-esistere",
+     "estratto": "Alla scoperta del Rohingya nel più grande campo profughi del mondo"
+    },
+    {
+     "data": "2026-11-07T09:21:27Z",
+     "titolo": "L’esilio della lingua secondo l’assioma dell’appartenenza.",
+     "link": "https://rivistapolide.substack.com/p/lesilio-della-lingua-secondo-lassioma",
+     "estratto": "Koinè d’obbligo e di desiderio da Agota Krisof a Jhumpa Lahiri"
+    },
+    {
+     "data": "2026-10-31T07:07:37Z",
+     "titolo": "5AM in Paris",
+     "link": "https://rivistapolide.substack.com/p/5am-in-paris",
+     "estratto": "Benvenute e benvenuti su Consigli Apolidi : la rubrica in cui troverete i consigli letterari, cinematografici o musicali della nostra redazione. In questa quattordicesima uscita, la parola a Federico Mascolo . Siamo in macchina da qualche parte in Marocco . Il dove, onestamente, non sono in grado…"
+    },
+    {
+     "data": "2026-10-24T06:30:41Z",
+     "titolo": "Sally Rooney, proteste e spaesamento. Un bislacco tentativo di dissertation à la française",
+     "link": "https://rivistapolide.substack.com/p/sally-rooney-proteste-e-spaesamento",
+     "estratto": "In che misura l'appartenenza a una comunità politica garantisce il diritto di contestarne le decisioni? Ce ne parla Camilla Fabbri"
+    }
+   ],
+   "n90": 13,
+   "segnali": {
+    "feed": "2026-12-12T07:07:27Z",
+    "sitemap": "2026-12-12T00:00:00Z"
+   },
+   "feed": "https://rivistapolide.substack.com/feed"
   },
   "appeso": {
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/appeso.png",
-    "w": 170,
-    "h": 256,
-    "lato": 170
+    "w": 96,
+    "h": 144,
+    "lato": 96
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -463,7 +526,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/avamposto.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "esito": "ok",
    "ultimo": {
@@ -485,7 +550,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/balena-bianca.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -569,7 +636,9 @@
    "url_finale": "https://www.biroconlaccento.com/",
    "logo": {
     "file": "assets/loghi/biro.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -727,7 +796,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/bomarsce.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -746,9 +817,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/bookish-explorer.png",
-    "w": 256,
-    "h": 256,
-    "lato": 256
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -831,7 +902,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/border-liber.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -1134,7 +1207,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/carteggi.webp",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -1217,9 +1292,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/casamatta.png",
-    "w": 150,
-    "h": 150,
-    "lato": 150
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -1327,7 +1402,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/charta-sporca.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -1400,7 +1477,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/cipresso-bianco.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -1554,7 +1633,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/clean.webp"
+    "file": "assets/loghi/clean.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -1711,7 +1793,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/coven.webp",
-    "lato": 1557
+    "lato": 112,
+    "w": 144,
+    "h": 112
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -1794,7 +1878,9 @@
    "esito": "non-monitorata",
    "logo": {
     "file": "assets/loghi/crack.ico",
-    "lato": 256
+    "lato": 144,
+    "w": 144,
+    "h": 144
    }
   },
   "crapula": {
@@ -2041,7 +2127,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/ctrl.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -2279,7 +2367,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/degrado.webp",
-    "lato": 177
+    "lato": 142,
+    "w": 142,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -2357,13 +2447,13 @@
    "feed": "https://degradorivista.wordpress.com/feed/"
   },
   "distruttori": {
-   "controllato": "2026-12-16T04:00:09Z",
+   "controllato": "2026-12-16T16:05:04Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/distruttori.png",
-    "w": 16,
-    "h": 15,
-    "lato": 15
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "esito": "ok",
    "ultimo": {
@@ -2385,7 +2475,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/doppiozero.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "esito": "ok",
    "ultimo": {
@@ -2467,9 +2559,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/downtobaker.png",
-    "w": 207,
-    "h": 256,
-    "lato": 207
+    "w": 116,
+    "h": 144,
+    "lato": 116
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -2796,9 +2888,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/equivoco.png",
-    "w": 256,
-    "h": 256,
-    "lato": 256
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -2886,7 +2978,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/erbacce.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -2965,9 +3059,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/esordi-letterari.png",
-    "w": 256,
-    "h": 207,
-    "lato": 207
+    "w": 144,
+    "h": 116,
+    "lato": 116
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -3132,7 +3226,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/exlibris20.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -3219,9 +3315,9 @@
    "ultimo_da_controllo_precedente": true,
    "logo": {
     "file": "assets/loghi/fantastico.png",
-    "w": 116,
-    "h": 256,
-    "lato": 116
+    "w": 65,
+    "h": 144,
+    "lato": 65
    }
   },
   "fillide": {
@@ -3230,7 +3326,9 @@
    "url_finale": "https://fillide.it/",
    "logo": {
     "file": "assets/loghi/fillide.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -3381,9 +3479,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/fissando.png",
-    "w": 256,
-    "h": 256,
-    "lato": 256
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -3550,7 +3648,9 @@
    "url_finale": "https://www.cooperativaletteraria.it/",
    "logo": {
     "file": "assets/loghi/fuori-asse.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -3626,7 +3726,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/fuoripunto.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -3791,7 +3893,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/gazzetta-racconti.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -4122,7 +4226,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/il-fuco.webp"
+    "file": "assets/loghi/il-fuco.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -4196,7 +4303,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/il-libraio.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -4354,7 +4463,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/il-randagio.webp",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -4429,12 +4540,8 @@
    "esito": "non-monitorata"
   },
   "imperfetta-ellisse": {
-   "controllato": "2026-12-16T04:00:09Z",
+   "controllato": "2026-12-16T16:05:04Z",
    "http": 200,
-   "logo": {
-    "file": "assets/loghi/imperfetta-ellisse.ico",
-    "lato": 256
-   },
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
@@ -4582,7 +4689,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/in-fuga-bocciofila.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -4659,7 +4768,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/indice.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "esito": "ok",
    "ultimo": {
@@ -4754,7 +4865,9 @@
    "url_finale": "https://www.inkroci.it/racconti-brevi/",
    "logo": {
     "file": "assets/loghi/inkroci.png",
-    "lato": 152
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -4836,7 +4949,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/inquieto.jpg",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -4986,7 +5101,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/inutile.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -5058,7 +5175,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/inverso.webp",
-    "lato": 1080
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -5138,7 +5257,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/ircocervo.webp"
+    "file": "assets/loghi/ircocervo.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -5219,7 +5341,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/irde.jpg",
-    "lato": 300
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -5459,7 +5583,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/kairos.png",
-    "lato": 186
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -5541,7 +5667,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/krill.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -5623,7 +5751,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/la-seppia.webp"
+    "file": "assets/loghi/la-seppia.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -5707,7 +5838,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/laboratori-poesia.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -5793,7 +5926,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/laltrove.webp"
+    "file": "assets/loghi/laltrove.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -5948,7 +6084,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/larosainpiu.webp"
+    "file": "assets/loghi/larosainpiu.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6030,7 +6169,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/lavoro-culturale.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6117,7 +6258,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/layout.webp"
+    "file": "assets/loghi/layout.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6203,9 +6347,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/leggendaria.png",
-    "w": 256,
-    "h": 85,
-    "lato": 85
+    "w": 144,
+    "h": 48,
+    "lato": 48
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6285,7 +6429,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/letterate.png",
-    "lato": 560
+    "lato": 102,
+    "w": 144,
+    "h": 102
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6359,7 +6505,9 @@
    "url_finale": "https://laletteraturaenoi.it/",
    "logo": {
     "file": "assets/loghi/letteratura-e-noi.png",
-    "lato": 500
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6439,7 +6587,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/lettore-di-fantasia.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6503,7 +6653,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/libri-degli-altri.webp"
+    "file": "assets/loghi/libri-degli-altri.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6568,7 +6721,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/limina.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6737,7 +6892,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/lucialibri.webp"
+    "file": "assets/loghi/lucialibri.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6820,7 +6978,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/lucy.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6893,9 +7053,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/lunario.png",
-    "w": 256,
-    "h": 196,
-    "lato": 196
+    "w": 144,
+    "h": 110,
+    "lato": 110
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -6975,7 +7135,9 @@
    "ultimo_da_controllo_precedente": true,
    "logo": {
     "file": "assets/loghi/magma.webp",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    }
   },
   "malgrado-le-mosche": {
@@ -6984,7 +7146,9 @@
    "url_finale": "https://www.malgradolemosche.com/",
    "logo": {
     "file": "assets/loghi/malgrado-le-mosche.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -7058,9 +7222,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/mangialibri.png",
-    "w": 256,
-    "h": 156,
-    "lato": 156
+    "w": 144,
+    "h": 88,
+    "lato": 88
    },
    "esito": "ok",
    "ultimo": {
@@ -7230,7 +7394,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/marvin.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -7320,7 +7486,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/menabo.png",
-    "lato": 493
+    "lato": 36,
+    "w": 144,
+    "h": 36
    },
    "esito": "senza-date"
   },
@@ -7328,7 +7496,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/metamorphosis.webp"
+    "file": "assets/loghi/metamorphosis.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -7483,7 +7654,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/micorrize.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -7566,7 +7739,9 @@
    "url_finale": "https://minimaetmoralia.it/",
    "logo": {
     "file": "assets/loghi/minima-moralia.webp",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -7719,7 +7894,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/mondo-o-niente.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -7801,9 +7978,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/morel.png",
-    "w": 170,
-    "h": 196,
-    "lato": 170
+    "w": 125,
+    "h": 144,
+    "lato": 125
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -7885,7 +8062,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/morte-per-acqua.webp"
+    "file": "assets/loghi/morte-per-acqua.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -7966,7 +8146,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/multiperso.webp"
+    "file": "assets/loghi/multiperso.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -8126,7 +8309,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/nabu.webp"
+    "file": "assets/loghi/nabu.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -8380,7 +8566,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/neobar.webp",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -8463,7 +8651,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/neutopia.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -8482,7 +8672,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/nido-di-gazza.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -8501,7 +8693,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/niederngasse.gif",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -8651,7 +8845,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/nuova-carne.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -8920,7 +9116,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/ospite-ingrato.jpg",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -9008,7 +9206,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/pane-scorpioni.png",
-    "lato": 500
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "esito": "ok",
    "ultimo": {
@@ -9157,7 +9357,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/parole-e-cose.webp",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -9241,7 +9443,9 @@
    "url_finale": "https://www.pastrengolit.com/",
    "logo": {
     "file": "assets/loghi/pastrengo.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -9324,7 +9528,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/pelagos.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -9491,7 +9697,9 @@
    "url_finale": "https://www.ilpickwick.it/",
    "logo": {
     "file": "assets/loghi/pickwick.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "esito": "ok",
    "ultimo": {
@@ -9509,9 +9717,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/piegami.png",
-    "w": 256,
-    "h": 159,
-    "lato": 159
+    "w": 144,
+    "h": 89,
+    "lato": 89
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -9594,7 +9802,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/poesia-crocetti.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -9689,9 +9899,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/poesia-nostro-tempo.png",
-    "w": 201,
-    "h": 238,
-    "lato": 201
+    "w": 122,
+    "h": 144,
+    "lato": 122
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -9772,7 +9982,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/poesia-ultracontemporanea.webp",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -9853,7 +10065,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/poetarum-silva.webp"
+    "file": "assets/loghi/poetarum-silva.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -10102,7 +10317,9 @@
    "url_finale": "https://polisemie.warwick.ac.uk/index.php/polisemie",
    "logo": {
     "file": "assets/loghi/polisemie.png",
-    "lato": 272
+    "lato": 131,
+    "w": 144,
+    "h": 131
    },
    "esito": "ok",
    "ultimo": {
@@ -10264,9 +10481,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/primo-amore.png",
-    "w": 236,
-    "h": 256,
-    "lato": 236
+    "w": 133,
+    "h": 144,
+    "lato": 133
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -10349,9 +10566,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/proeliolab.png",
-    "w": 256,
-    "h": 254,
-    "lato": 254
+    "w": 144,
+    "h": 143,
+    "lato": 143
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -10453,7 +10670,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/pulp-libri.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -10614,7 +10833,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/quaerere.webp"
+    "file": "assets/loghi/quaerere.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -10782,7 +11004,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/radura-poetica.webp",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -11074,7 +11298,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/salmuria.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -11153,7 +11379,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/satisfiction.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -11235,7 +11463,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/scomoda.webp"
+    "file": "assets/loghi/scomoda.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -11397,7 +11628,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/smezziamo.png",
-    "lato": 206
+    "lato": 99,
+    "w": 144,
+    "h": 99
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -11575,9 +11808,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/spaghetti-writers.png",
-    "w": 256,
-    "h": 256,
-    "lato": 256
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -11728,7 +11961,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/spazio-letterario.webp"
+    "file": "assets/loghi/spazio-letterario.webp",
+    "w": 144,
+    "h": 88,
+    "lato": 88
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -11802,7 +12038,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/specularia.webp"
+    "file": "assets/loghi/specularia.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -11857,7 +12096,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/split.webp"
+    "file": "assets/loghi/split.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -11875,7 +12117,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/spore.webp",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -12031,7 +12275,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/stanca.png",
-    "lato": 500
+    "lato": 129,
+    "w": 144,
+    "h": 129
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -12215,9 +12461,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/sugarpulp.png",
-    "w": 256,
-    "h": 159,
-    "lato": 159
+    "w": 144,
+    "h": 89,
+    "lato": 89
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -12378,7 +12624,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/sussurri.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -12612,7 +12860,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/tigre-di-carta.webp",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -12695,7 +12945,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/topsy-kretts.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -13015,7 +13267,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/utsanga.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -13089,7 +13343,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/verde.webp",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -13171,7 +13427,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/versante-ripido.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -13202,7 +13460,10 @@
    "controllato": "2026-12-16T04:00:09Z",
    "http": 200,
    "logo": {
-    "file": "assets/loghi/voce-del-verbo.webp"
+    "file": "assets/loghi/voce-del-verbo.webp",
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -13284,7 +13545,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/waste.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -13328,9 +13591,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/weltlit.png",
-    "w": 256,
-    "h": 256,
-    "lato": 256
+    "w": 144,
+    "h": 144,
+    "lato": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -13420,7 +13683,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/white.png",
-    "lato": 180
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wix",
    "esito": "ok",
@@ -13501,7 +13766,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/yanez.jpg",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -13548,6 +13815,82 @@
    },
    "feed": "https://www.yanezmagazine.com/feed/"
   },
+  "yawp": {
+   "controllato": "2026-12-16T16:05:04Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/yawp.png",
+    "w": 144,
+    "h": 144,
+    "lato": 144
+   },
+   "piattaforma": "substack",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-16T15:22:25Z",
+    "fonte": "feed",
+    "certezza": "alta",
+    "titolo": "“Lasciarsi tardi”, incontro con Donatella DiPietrantonio",
+    "link": "https://lasettadeipoetiestinti.substack.com/p/lasciarsi-tardi-incontro-con-donatella"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-16T15:22:25Z",
+     "titolo": "“Lasciarsi tardi”, incontro con Donatella DiPietrantonio",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/lasciarsi-tardi-incontro-con-donatella",
+     "estratto": "Lasciarsi tardi, di Donatella DiPietrantonio, in libreria per i tipi Einaudi, è un romanzo breve, denso e davvero ben scritto che racconta un intreccio di abbandoni e tentativi di riscatto, di ossessioni e speranze legate all’assenza della persona amata quando, dopo trent’anni, la protagonista del…"
+    },
+    {
+     "data": "2026-12-14T16:16:57Z",
+     "titolo": "Tre idee regalo per chi ama viaggi e letteratura",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/tre-idee-regalo-per-chi-ama-viaggi",
+     "estratto": "Libri per andare alla scoperta di luoghi, poeti, scrittori e nuove mete"
+    },
+    {
+     "data": "2026-12-14T12:53:18Z",
+     "titolo": "La guerra comincia quando accendi lo schermo",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/la-guerra-comincia-quando-accendi",
+     "autore": "Terza Fila",
+     "estratto": "Una storia di cinema, videogiochi e droni militari: come le immagini hanno cambiato il nostro rapporto con la guerra, fino a rendere sempre più sottile il confine tra guardare, giocare e uccidere"
+    },
+    {
+     "data": "2026-12-10T12:36:24Z",
+     "titolo": "Come si diventa poeti? Ecco la risposta che ci diede Alda Merini",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/come-si-diventa-poeti-ecco-la-risposta",
+     "estratto": "Vi racconto un ricordo indelebile dei tempi dell’università, che dà una risposta alla fatidica domanda “Come si diventa poeti?” - l’interrogativo più banale, profondo e difficile che ci sia."
+    },
+    {
+     "data": "2026-11-26T18:53:25Z",
+     "titolo": "Fenomenologia dello zombie contemporaneo",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/fenomenologia-dello-zombie-contemporaneo",
+     "estratto": "Viaggiare non è più ciò che una volta veniva definito un tempo buono, in cui aprire un libro e leggere guardando fuori dal finestrino."
+    },
+    {
+     "data": "2026-11-15T17:06:37Z",
+     "titolo": "Bonus track letteraria - A Comiso nella vera dimora di Gesualdo Bufalino: la sua biblioteca",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/bonus-track-letteraria-a-comiso-nella",
+     "estratto": "Un capitolo aggiuntivo dal libro di Emilio Fabio Torsello e Mara Sabia “Andare per dimore di scrittori” (il Mulino)"
+    },
+    {
+     "data": "2026-11-09T20:15:58Z",
+     "titolo": "“Lettere da Endenich”, Schumann, la musica, i demoni",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/lettere-da-endenich-schumann-la-musica",
+     "estratto": "\"Dice che un demone cattivo mette confusione fra le sue cose, fa le pieghe ai fogli di musica e si arrabbia se viene contraddetto\"."
+    },
+    {
+     "data": "2026-11-01T14:15:43Z",
+     "titolo": "Una splendida rovina, di Vincenzo Latronico, è un bel libro?",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/una-splendida-rovina-di-vincenzo",
+     "estratto": "L’ossimorico titolo ha il sapore di una metafora, ma dalle prime pagine si avverte immediatamente che si tratta di una storia reale, o quantomeno verosimile."
+    }
+   ],
+   "n90": 13,
+   "segnali": {
+    "feed": "2026-12-16T15:22:25Z",
+    "sitemap": "2026-12-16T00:00:00Z"
+   },
+   "feed": "https://lasettadeipoetiestinti.substack.com/feed"
+  },
   "yume": {
    "controllato": "2026-12-16T04:00:09Z",
    "http": 399,
@@ -13568,7 +13911,9 @@
    "http": 200,
    "logo": {
     "file": "assets/loghi/zest.png",
-    "lato": 512
+    "lato": 144,
+    "w": 144,
+    "h": 144
    },
    "piattaforma": "wordpress",
    "esito": "ok",

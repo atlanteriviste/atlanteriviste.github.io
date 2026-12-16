@@ -96,7 +96,7 @@ main { max-width: var(--larghezza); margin: 0 auto; padding: 22px var(--margine)
 .sch[aria-expanded="true"] { outline: 3px solid var(--nero); outline-offset: -3px; }
 
 /* Tassello del logo (o monogramma se manca) */
-.logo { width: 46px; height: 46px; background: #fff; display: grid; place-items: center; position: relative; flex: none; }
+.logo { width: 46px; height: 46px; background: #fff; display: flex; align-items: center; justify-content: center; position: relative; flex: none; }
 .logo img { width: 82%; height: 82%; object-fit: contain; }
 .logo.piccolo img { width: 48%; height: 48%; }
 .logo .mono { font-weight: 800; font-size: 18px; letter-spacing: -.02em; }

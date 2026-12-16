@@ -103,11 +103,17 @@
   const DEFAULT = { tipo: "", funzione: "", q: "", soloAttive: true };
   const st = { tab: "riviste", ordine: "recenti", compatta: false, ...DEFAULT };
   let R = [], perId = new Map(), aggiornato = null;
+  let articoli = false;   // gli estratti (stato.json) arrivano dopo le riviste
+
+  // I file partono già dall'<head> (window.atlanteDati), così non aspettano app.js.
+  const scarica = (nome) => window.atlanteDati?.[nome] || fetch(`data/${nome}.json`, { cache: "no-cache" });
+  const json = (p) => p.then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
 
   async function carica() {
     const [riviste, stato] = await Promise.all([
-      fetch("data/riviste.json", { cache: "no-cache" }).then((r) => r.json()),
-      fetch("data/stato.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : { riviste: {} })).catch(() => ({ riviste: {} })),
+      json(scarica("riviste")),
+      json(scarica("indice")).catch(() => json(scarica("stato")).then((s) => { articoli = true; return s; }))
+        .catch(() => ({ riviste: {} })),
     ]);
     aggiornato = stato.aggiornato ? new Date(stato.aggiornato) : null;
     const ora = Date.now();
@@ -140,6 +146,20 @@
       return { ...r, s, ultimo, t, giorni: verificata && giorni == null ? 90 : giorni, vita, aMano: verificata, giorniKo };
     });
     perId = new Map(R.map((r) => [r.id, r]));
+  }
+
+  // Seconda tappa: gli articoli recenti, per "Ultime uscite" e per le schede.
+  async function caricaArticoli() {
+    if (!articoli) {
+      try {
+        const stato = await json(scarica("stato"));
+        R.forEach((r) => { r.s.recenti = stato.riviste?.[r.id]?.recenti || []; });
+      } catch (e) { /* senza articoli il resto funziona lo stesso */ }
+      articoli = true;
+    }
+    if (st.tab === "uscite") disegna();
+    const aperta = !$("#scheda").hidden && decodeURIComponent(location.hash.slice(1));
+    if (aperta && perId.has(aperta)) apriScheda(aperta, origineScheda);
   }
 
   function passa(r, ignoraAttive = false) {
@@ -284,6 +304,9 @@
       disegnaRiviste();
       const n = $$("#riviste [data-scheda]").length;
       testo = `${n} ${n === 1 ? "rivista" : "riviste"}`;
+    } else if (!articoli) {
+      $("#uscite").innerHTML = `<p class="vuoto">Carico gli articoli…</p>`;
+      testo = "Carico gli articoli…";
     } else {
       const u = uscite();
       disegnaUscite(u);
@@ -440,5 +463,6 @@
     disegna();
     const h = decodeURIComponent(location.hash.slice(1));
     if (h && perId.has(h)) apriScheda(h);
+    caricaArticoli();
   })();
 })();

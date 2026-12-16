@@ -522,13 +522,13 @@ def from_homepage(page, host, sezione=None):
 # ai giri successivi si riusa il file. Se non si trova, si riprova dopo RIPROVA_LOGO.
 LOGHI = ROOT / "assets" / "loghi"
 LOGO_MAX = 600_000
-LOGO_LATO = 256          # i loghi nuovi si salvano in PNG, al massimo 256 px di lato
+LOGO_LATO = 144          # i loghi nuovi si salvano in PNG, al massimo 144 px di lato (il doppio del riquadro più grande)
 RIPROVA_LOGO = dt.timedelta(days=14)
 # Icone di piattaforma (WordPress, Wix, Blogger, Drupal...): non sono il logo della rivista.
 GENERICI_DIR = ROOT / "scripts" / "loghi_generici"
 GENERICI_URL = re.compile(r"wp-includes/images/w-logo|//s\d\.wp\.com/i/|wordpress\.com/i/|/misc/favicon\.ico"
                           r"|wix\.com/favicon|parastorage\.com/client/pfavico|blogger\.com/favicon"
-                          r"|squarespace\.com/universal/default-favicon", re.I)
+                          r"|squarespace\.com/universal/default-favicon|cdn-website\.com/runtime/favicon", re.I)
 GENERICI_SHA = set()     # impronte di icone trovate identiche su riviste diverse (da stato.json)
 
 try:  # Pillow serve a riconoscere icone generiche o vuote e a normalizzare i file; senza, si fa a meno
@@ -606,6 +606,12 @@ def normalizza(b):
         if box and (box[2] - box[0]) * (box[3] - box[1]) < im.width * im.height:
             m = max(1, round(max(box[2] - box[0], box[3] - box[1]) * .04))  # un filo di respiro
             box = (max(0, box[0] - m), max(0, box[1] - m), min(im.width, box[2] + m), min(im.height, box[3] + m))
+            if max(im.size) / min(im.size) < 1.15:   # icona quadrata: il ritaglio resta quadrato
+                lato = min(max(box[2] - box[0], box[3] - box[1]), im.width, im.height)
+                cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
+                x0 = round(min(max(0, cx - lato / 2), im.width - lato))
+                y0 = round(min(max(0, cy - lato / 2), im.height - lato))
+                box = (x0, y0, x0 + lato, y0 + lato)
             im = im.crop(box)
         im.thumbnail((LOGO_LATO, LOGO_LATO), Image.LANCZOS)
         out = io.BytesIO()
@@ -795,6 +801,10 @@ def _info_logo(f, w, h):
 
 def logo(r, page, final, origin, wp_root, prev):
     """Restituisce (campo 'logo' per stato.json o None, data dell'ultimo tentativo o None)."""
+    if r.get("logo") is False:   # nel catalogo: nessun logo adatto, meglio le iniziali
+        for f in LOGHI.glob(f"{r['id']}.*"):
+            f.unlink()
+        return None, None
     esistente = next(iter(sorted(LOGHI.glob(f"{r['id']}.*"))), None)
     if esistente:
         if not generico(esistente.read_bytes()):  # già scaricato e valido: si riusa
@@ -1083,6 +1093,19 @@ def salva(res, riviste):
                               ensure_ascii=False, indent=1),
                    encoding="utf-8")
     tmp.replace(STATO)
+    scrivi_indice(out)
+
+
+# La pagina carica prima questo file leggero (date, loghi, esiti) e mostra subito le riviste;
+# stato.json, con gli estratti degli articoli, arriva dopo.
+INDICE = ROOT / "data" / "indice.json"
+CAMPI_INDICE = ("esito", "sospetto", "ko_dal", "ultimo", "ultimo_certo", "feed", "logo")
+
+
+def scrivi_indice(riviste):
+    leggero = {k: {c: v[c] for c in CAMPI_INDICE if c in v} for k, v in riviste.items()}
+    INDICE.write_text(json.dumps({"aggiornato": iso(NOW), "riviste": leggero}, ensure_ascii=False,
+                                 separators=(",", ":")), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -37,6 +37,7 @@ Le scelte di metodo e di design sono raccontate in [STUDIO.md](STUDIO.md).
 ```
 ogni mattina
   GitHub Action ──► scripts/aggiorna.py ──► data/stato.json   ultime uscite, articoli, estratti
+                                            data/indice.json   date ed esiti, letto per primo dalla pagina
                                             assets/loghi/      loghi, scaricati una volta sola
                           │
                 commit automatico nel repository
@@ -90,6 +91,7 @@ Quando non trova un logo, la pagina mostra le iniziali.
 | `assets/loghi/` | i loghi scaricati, in PNG |
 | `data/riviste.json` | il catalogo |
 | `data/stato.json` | lo stato generato dall'Action |
+| `data/indice.json` | versione leggera dello stato, senza estratti: la pagina la carica per prima e mostra subito le riviste |
 | `scripts/aggiorna.py` | lo script di aggiornamento |
 | `scripts/elenco.py` | scrive nella pagina l'elenco delle riviste per i motori di ricerca (lo lancia l'aggiornamento) |
 | `scripts/telegram.py` | pubblica le nuove uscite sul canale Telegram [@atlanteriviste](https://t.me/atlanteriviste) (lo lancia l'Action; il token sta nei Secrets) |

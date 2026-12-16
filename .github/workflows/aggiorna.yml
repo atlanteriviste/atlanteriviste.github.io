@@ -42,7 +42,7 @@ jobs:
 
       - name: Salva le novità
         run: |
-          git add data/stato.json assets/loghi index.html
+          git add data/stato.json data/indice.json assets/loghi index.html
           if git diff --cached --quiet; then
             echo "Nessun cambiamento."
             exit 0
