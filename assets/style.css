@@ -58,6 +58,11 @@ button, input, select { font: inherit; color: inherit; }
   background-image: linear-gradient(45deg, transparent 50%, var(--nero) 50%), linear-gradient(-45deg, transparent 50%, var(--nero) 50%);
   background-position: right 6px top 55%, right 1px top 55%; background-size: 5px 5px; background-repeat: no-repeat; }
 .pubblica select.attivo { font-weight: 700; }
+/* filtro Preferite: stesso linguaggio dei generi (grigio spento, nero e grassetto se acceso) */
+.preferite { background: none; border: 0; padding: 4px 0; cursor: pointer; display: flex; align-items: center; gap: 6px; font-size: 15px; color: var(--grigio); }
+.preferite[aria-pressed="true"] { color: var(--nero); font-weight: 700; }
+.preferite[aria-pressed="false"] svg { opacity: .55; }
+.preferite .n { font-weight: 400; font-variant-numeric: tabular-nums; }
 #q { border: 0; border-bottom: 1px solid var(--nero); background: transparent; padding: 5px 0; width: 190px; }
 #q:focus { outline: none; border-bottom-width: 2px; padding-bottom: 4px; }
 
@@ -160,6 +165,14 @@ main { max-width: var(--larghezza); margin: 0 auto; padding: 22px var(--margine)
 .scheda .azioni { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-top: 22px; }
 .scheda .vai { display: inline-block; background: var(--nero); color: var(--fondo); text-decoration: none; font-weight: 700; padding: 10px 16px; }
 .scheda .feed { font-size: 14px; text-underline-offset: 3px; }
+/* segnalibro: contorno nero finché non è salvata, poi pieno nel colore del genere */
+.scheda .segna { display: inline-flex; align-items: center; gap: 9px; background: none; border: 2px solid var(--nero); padding: 8px 14px; cursor: pointer; font-weight: 700; transition: background .15s; }
+.scheda .segna:hover { background: var(--scheda); }
+.scheda .segna svg { flex: none; }
+/* le due etichette stanno una sopra l'altra: il bottone ha sempre la larghezza della più lunga */
+.scheda .segna .etichette { display: grid; justify-items: center; }
+.scheda .segna .etichette > span { grid-area: 1 / 1; }
+.scheda .segna .etichette .nascosta { visibility: hidden; }
 .scheda .affini { display: flex; flex-wrap: wrap; gap: 6px; }
 .scheda .affini button { display: inline-flex; align-items: center; gap: 6px; background: var(--scheda); border: 0; padding: 5px 10px; cursor: pointer; font-size: 14px; }
 .scheda .affini button:hover { background: var(--filo); }

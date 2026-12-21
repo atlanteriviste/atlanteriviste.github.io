@@ -43,7 +43,7 @@
     // i dati partono subito, in parallelo con stile, caratteri e app.js
     window.atlanteDati = { riviste: fetch("data/riviste.json", { cache: "no-cache" }), indice: fetch("data/indice.json", { cache: "no-cache" }) };
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=20261216a">
+  <link rel="stylesheet" href="assets/style.css?v=20261221b">
 </head>
 <body>
   <header class="manifesto">
@@ -66,6 +66,7 @@
         <select id="funzione"><option value="">Che pubblicano…</option></select>
       </label>
       <input id="q" type="search" placeholder="Cerca" aria-label="Cerca una rivista o un tema" autocomplete="off">
+      <button type="button" class="preferite" id="solo-preferite" aria-pressed="false">Preferite</button>
     </div>
     <label class="interr attive"><input type="checkbox" id="solo-attive" checked><span class="binario" aria-hidden="true"></span><span class="testo">Nascondi le riviste ferme o chiuse</span></label>
   </div></div>
@@ -313,7 +314,7 @@
     <span id="aggiornato"></span>
   </footer>
 
-  <script src="assets/app.js?v=20261216a"></script>
+  <script src="assets/app.js?v=20261221b"></script>
   <!-- conteggio visite anonimo, senza cookie (GoatCounter); da localhost non conta -->
   <script data-goatcounter="https://haimirich.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

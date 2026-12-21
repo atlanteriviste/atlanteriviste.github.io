@@ -99,8 +99,26 @@
     return `<span class="logo ${cls}" aria-hidden="true">${mono}</span>`;
   }
 
+  // ------------------------------------------------------------ preferite
+  // Restano solo in questo browser (localStorage): nessun dato lascia il dispositivo.
+  // Se il browser non lo permette (alcune navigazioni private), valgono finché la pagina resta aperta.
+  const CHIAVE_PREF = "atlante.preferite";
+  function leggiPref() {
+    try {
+      const v = JSON.parse(localStorage.getItem(CHIAVE_PREF));
+      return new Set(Array.isArray(v) ? v.filter((x) => typeof x === "string") : []);
+    } catch (e) { return new Set(); }
+  }
+  let pref = leggiPref();
+  function salvaPref() {
+    try { localStorage.setItem(CHIAVE_PREF, JSON.stringify([...pref])); } catch (e) { /* vedi sopra */ }
+  }
+  // segnalibro: piena se salvata, solo contorno se no
+  const segnalibro = (pieno, lato, colore = "var(--nero)") =>
+    `<svg width="${Math.round(lato * .75)}" height="${lato}" viewBox="0 0 12 16" aria-hidden="true"><path d="M1 1h10v13.5L6 10.4 1 14.5z" fill="${pieno ? colore : "none"}" stroke="${pieno ? colore : "var(--nero)"}" stroke-width="2" stroke-linejoin="miter"/></svg>`;
+
   // ------------------------------------------------------------ dati
-  const DEFAULT = { tipo: "", funzione: "", q: "", soloAttive: true };
+  const DEFAULT = { tipo: "", funzione: "", q: "", soloAttive: true, soloPreferite: false };
   const st = { tab: "riviste", ordine: "recenti", compatta: false, ...DEFAULT };
   let R = [], perId = new Map(), aggiornato = null;
   let articoli = false;   // gli estratti (stato.json) arrivano dopo le riviste
@@ -163,7 +181,9 @@
   }
 
   function passa(r, ignoraAttive = false) {
-    if (!ignoraAttive && st.soloAttive && FERME.has(r.vita)) return false;
+    if (st.soloPreferite && !pref.has(r.id)) return false;
+    // le preferite le ha scelte chi legge: si vedono anche se ferme
+    if (!ignoraAttive && st.soloAttive && !st.soloPreferite && FERME.has(r.vita)) return false;
     if (st.tipo && r.tipo !== st.tipo) return false;
     if (st.funzione && !r.funzioni.includes(st.funzione)) return false;
     if (st.q) {
@@ -199,9 +219,13 @@
   }
 
   // ------------------------------------------------------------ vista Riviste
+  const NESSUNA_PREF = `<p class="vuoto">Non hai ancora riviste preferite. Apri la scheda di una rivista e premi «Aggiungi alle preferite»: resteranno salvate in questo browser.</p>`;
+  const contaPref = () => R.filter((r) => pref.has(r.id)).length;
+
   function disegnaRiviste() {
     const l = ordinate();
     const el = $("#riviste");
+    if (st.soloPreferite && !contaPref()) { el.innerHTML = NESSUNA_PREF; return; }
     if (!l.length) { el.innerHTML = `<p class="vuoto">Nessuna rivista con questi filtri. Prova a toglierne uno o a cercare un'altra parola.</p>`; return; }
     if (st.compatta) {
       el.innerHTML = `<table class="tabella"><thead><tr><th>Rivista</th><th>Genere</th><th class="c-pub">Pubblica</th><th>Ultima uscita</th></tr></thead><tbody>
@@ -275,6 +299,7 @@
   }
   function disegnaUscite(u) {
     const el = $("#uscite");
+    if (st.soloPreferite && !contaPref()) { el.innerHTML = NESSUNA_PREF; return; }
     if (!u.n) { el.innerHTML = `<p class="vuoto">Nessun articolo negli ultimi ${GIORNI_USCITE} giorni con questi filtri.</p>`; return; }
     requestAnimationFrame(() => sfuma(el));
     el.innerHTML = u.gruppi.map((g) => `<section class="periodo"><h2>${esc(g.nome)}</h2><div class="blocchi">
@@ -296,6 +321,7 @@
     $("#funzione").value = st.funzione;
     $("#funzione").classList.toggle("attivo", !!st.funzione);
     $("#solo-attive").checked = st.soloAttive;
+    aggiornaFiltroPref();
     $("#riviste").hidden = st.tab !== "riviste";
     $("#uscite").hidden = st.tab !== "uscite";
     $("#strumenti").hidden = st.tab !== "riviste";
@@ -314,6 +340,39 @@
     }
     $("#conteggio").innerHTML = esc(testo) + (filtriAttivi() ? ` <button type="button" class="azzera" data-azzera>Togli i filtri</button>` : "");
     disegnaManifesto();
+  }
+
+  function aggiornaFiltroPref() {
+    const b = $("#solo-preferite"), n = contaPref();
+    b.setAttribute("aria-pressed", st.soloPreferite);
+    b.innerHTML = `${segnalibro(st.soloPreferite, 14)}Preferite${n ? ` <span class="n">${n}</span>` : ""}`;
+  }
+  function bottonePref(r) {
+    const si = pref.has(r.id);
+    return `<button type="button" class="segna" data-preferita="${esc(r.id)}" aria-pressed="${si}">`
+      + `${segnalibro(si, 17, `var(--${r.tipo})`)}<span class="etichette">`
+      + `<span${si ? ` class="nascosta"` : ""}>Aggiungi alle preferite</span><span${si ? "" : ` class="nascosta"`}>Tra le preferite</span></span></button>`;
+  }
+  // Ridisegna il bottone nella scheda senza riaprirla (così non perde scorrimento e fuoco).
+  // L'elenco dietro cambia solo se il filtro è acceso.
+  function dopoCambioPref() {
+    const b = $("#scheda [data-preferita]");
+    if (b && !$("#scheda").hidden) {
+      const r = perId.get(b.dataset.preferita);
+      const fuoco = document.activeElement === b;
+      b.outerHTML = bottonePref(r);
+      if (fuoco) $("#scheda [data-preferita]").focus({ preventScroll: true });
+    }
+    if (st.soloPreferite) {
+      disegna();
+      const aperta = !$("#scheda").hidden && decodeURIComponent(location.hash.slice(1));
+      if (aperta) $(`.sch[data-scheda="${CSS.escape(aperta)}"]`)?.setAttribute("aria-expanded", "true");
+    } else aggiornaFiltroPref();
+  }
+  function cambiaPref(id) {
+    if (pref.has(id)) pref.delete(id); else pref.add(id);
+    salvaPref();
+    dopoCambioPref();
   }
 
   // ------------------------------------------------------------ scheda (anagrafica)
@@ -381,6 +440,7 @@
       <dl>${righe.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
       <div class="azioni">
         ${r.url && !s.sospetto && r.vita !== "offline" ? `<a class="vai" href="${esc(r.url)}" target="_blank" rel="noopener">Vai alla rivista</a>` : ""}
+        ${bottonePref(r)}
         ${s.feed && !s.sospetto && r.vita !== "offline" ? `<a class="feed" href="${esc(s.feed)}" target="_blank" rel="noopener">Feed RSS</a>` : ""}
       </div>
       ${arts.length ? `<h3>Ultimi articoli</h3><ol>${arts.map((a) => {
@@ -410,6 +470,9 @@
     document.addEventListener("click", (e) => {
       const t = e.target;
       if (t.closest("[data-chiudi]") || t === $("#velo")) return chiudiScheda();
+      const segna = t.closest("[data-preferita]");
+      if (segna) return cambiaPref(segna.dataset.preferita);
+      if (t.closest("#solo-preferite")) { st.soloPreferite = !st.soloPreferite; return disegna(); }
       const scheda = t.closest("[data-scheda]");
       if (scheda) return apriScheda(scheda.dataset.scheda, scheda);
       const tab = t.closest("[data-tab]");
@@ -434,6 +497,12 @@
     $("#funzione").addEventListener("change", (e) => { st.funzione = e.target.value; disegna(); });
     $("#solo-attive").addEventListener("change", (e) => { st.soloAttive = e.target.checked; disegna(); });
     $("#compatta").addEventListener("change", (e) => { st.compatta = e.target.checked; disegna(); });
+    // preferite cambiate in un'altra scheda del browser: si allinea anche questa
+    addEventListener("storage", (e) => {
+      if (e.key !== CHIAVE_PREF && e.key !== null) return;
+      pref = leggiPref();
+      dopoCambioPref();
+    });
     // la barra dei filtri può andare a capo: le etichette "Oggi", "Ieri"... si fermano sempre sotto di lei
     const barra = $("#barra");
     new ResizeObserver(() => document.documentElement.style.setProperty("--barra", barra.offsetHeight + "px")).observe(barra);
