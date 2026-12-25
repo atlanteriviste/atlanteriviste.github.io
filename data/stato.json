@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-24T14:51:43Z",
+ "aggiornato": "2026-12-25T14:47:22Z",
  "riviste": {
   "a4": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "alkalina": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/alkalina.png",
@@ -17,17 +17,17 @@
    "piattaforma": "wix",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-22T00:00:00Z",
+    "data": "2026-12-24T00:00:00Z",
     "fonte": "sitemap",
     "certezza": "stima",
     "link": "https://www.alkalina.net/formattazione"
    },
    "segnali": {
-    "sitemap": "2026-12-22T00:00:00Z"
+    "sitemap": "2026-12-24T00:00:00Z"
    }
   },
   "alma-poesia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/alma-poesia.jpg",
@@ -110,7 +110,7 @@
    "feed": "https://www.almapoesia.it/blog-feed.xml"
   },
   "altri-animali": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/altri-animali.webp",
@@ -182,7 +182,7 @@
    "feed": "https://www.altrianimali.it/rss.xml"
   },
   "ammatula": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/ammatula.webp",
@@ -203,7 +203,7 @@
    }
   },
   "antinomie": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-14T11:45:35Z",
    "piattaforma": "wordpress",
@@ -283,7 +283,7 @@
    "feed": "https://antinomie.it/index.php/feed/"
   },
   "apolide": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 403,
    "esito": "irraggiungibile",
    "ko_dal": "2026-12-23T11:43:05Z",
@@ -303,7 +303,7 @@
    }
   },
   "appeso": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/appeso.png",
@@ -315,7 +315,7 @@
    "esito": "ok",
    "ultimo": {
     "data": "2026-12-22T12:36:57Z",
-    "fonte": "feed",
+    "fonte": "wordpress",
     "certezza": "alta",
     "titolo": "I bambini tonti",
     "link": "https://appesorivista.com/2026/12/22/valentina-presti-danisi-ana-maria-matute-bambini-tonti/"
@@ -325,7 +325,7 @@
      "data": "2026-12-22T12:36:57Z",
      "titolo": "I bambini tonti",
      "link": "https://appesorivista.com/2026/12/22/valentina-presti-danisi-ana-maria-matute-bambini-tonti/",
-     "estratto": "CORRISPONDENZE #4 ~ \"I bambini tonti\" di Ana María Matute. A cura di Valentina Presti Danisi"
+     "estratto": "CORRISPONDENZE #4 ~ “I bambini tonti” di Ana María Matute. A cura di Valentina Presti Danisi"
     },
     {
      "data": "2026-12-16T12:39:03Z",
@@ -368,15 +368,15 @@
    ],
    "n90": 22,
    "segnali": {
-    "wordpress": "2026-12-16T12:39:03Z",
+    "wordpress": "2026-12-22T12:36:57Z",
     "feed": "2026-12-22T12:36:57Z",
-    "sitemap": "2026-12-19T14:23:52Z",
+    "sitemap": "2026-12-23T12:30:41Z",
     "homepage": "2026-12-22T12:00:00Z"
    },
    "feed": "https://appesorivista.com/feed/"
   },
   "arcipelago-itaca": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/arcipelago-itaca.png",
@@ -385,7 +385,7 @@
    "esito": "senza-date"
   },
   "atelier": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://atelierpoesia.it/",
    "logo": {
@@ -466,11 +466,11 @@
    "feed": "https://atelierpoesia.it/feed/"
   },
   "atomi": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "social"
   },
   "avamposto": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/avamposto.png",
@@ -490,11 +490,11 @@
    }
   },
   "axolotl": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "balena-bianca": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/balena-bianca.png",
@@ -579,7 +579,7 @@
    "feed": "https://www.labalenabianca.com/feed/"
   },
   "biro": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://www.biroconlaccento.com/",
    "logo": {
@@ -657,7 +657,7 @@
    "feed": "https://www.biroconlaccento.com/feed/"
   },
   "blam": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/blam.png",
@@ -740,7 +740,7 @@
    "feed": "https://www.rivistablam.it/feed/"
   },
   "bomarsce": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/bomarsce.png",
@@ -761,7 +761,7 @@
    }
   },
   "bookish-explorer": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/bookish-explorer.png",
@@ -846,7 +846,7 @@
    "feed": "https://thebookishexplorer.com/feed/"
   },
   "border-liber": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/border-liber.png",
@@ -857,13 +857,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T09:56:11Z",
+    "data": "2026-12-25T10:56:09Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Natale 2026 a Praia a Mare: l’Istituto Filosofico del Mediterraneo dona 100 panettoni alla scuola dell’infanzia",
-    "link": "https://www.borderliber.it/natale-2026-praia-a-mare-panettoni/"
+    "titolo": "Il venditore di pentole all’epoca della nonna sognatrice",
+    "link": "https://www.borderliber.it/venditore-pentole-muro-berlino-articolo/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T10:56:09Z",
+     "titolo": "Il venditore di pentole all’epoca della nonna sognatrice",
+     "link": "https://www.borderliber.it/venditore-pentole-muro-berlino-articolo/",
+     "estratto": "«Il venditore di pentole» è un articolo di Martino Ciano. In copertina un’immagine creata con l’intelligenza artificiale Ora che anche la politica internazionale è diventata una cosa di uso quotidiano, non può che ritornarci in mente il venditore di pentole porta a porta. Era un uomo dal linguaggio…",
+     "autore": "Martino Ciano"
+    },
     {
      "data": "2026-12-24T09:56:11Z",
      "titolo": "Natale 2026 a Praia a Mare: l’Istituto Filosofico del Mediterraneo dona 100 panettoni alla scuola dell’infanzia",
@@ -896,8 +903,7 @@
      "data": "2026-12-21T21:50:37Z",
      "titolo": "Pastorale Americana: Philip Roth e la morale borghese",
      "link": "https://www.borderliber.it/pastorale-americana-roth-recensione/",
-     "estratto": "Articolo di Martino Ciano. In copertina: “Pastorale Americana” di Philip Roth, Adelphi, 2026 “Pastorale americana” non racconta solo ma imprime con precisione, nella nostra coscienza, le linee guida di quella morale borghese che ormai è universale. Con questo romanzo, Philip Roth non ha fatto altro…",
-     "autore": "Martino Ciano"
+     "estratto": "Articolo di Martino Ciano. In copertina: “Pastorale Americana” di Philip Roth, Adelphi, 2026 “Pastorale americana” non racconta solo ma imprime con precisione, nella nostra coscienza, le linee guida di quella morale borghese che ormai è universale. Con questo romanzo, Philip Roth non ha fatto altro…"
     },
     {
      "data": "2026-12-21T13:02:48Z",
@@ -910,29 +916,23 @@
      "titolo": "Davanti alla porta",
      "link": "https://www.borderliber.it/davanti-alla-porta-ricard-racconto/",
      "estratto": ", racconto di Jean Paul Ricard tra Fairytale di Sokurov e la Stanza di Stalker: che cosa succede se la porta si apre davvero?"
-    },
-    {
-     "data": "2026-12-20T20:17:29Z",
-     "titolo": "Nella gioia e nel dolore",
-     "link": "https://www.borderliber.it/nella-gioia-nel-dolore-divagazione/",
-     "estratto": "Articolo di Adriana Sabato. In copertina la locandina di “Nella gioia e nel dolore” Immensa Vanessa Scalera nei panni di un’attrice (Adriana Parigi) che, in età precoce, manifesta i sintomi dell’Alzheimer. Memoria, tempo e verità si confondono in un vortice che costringe lei e chi le sta accanto a…"
     }
    ],
-   "n90": 127,
+   "n90": 128,
    "segnali": {
-    "wordpress": "2026-12-24T09:56:11Z",
-    "feed": "2026-12-24T09:56:11Z",
-    "sitemap": "2026-12-24T10:01:13Z",
+    "wordpress": "2026-12-25T10:56:09Z",
+    "feed": "2026-12-25T10:56:09Z",
+    "sitemap": "2026-12-25T12:32:55Z",
     "homepage": "2020-04-13T08:59:13Z"
    },
    "feed": "https://www.borderliber.it/feed/"
   },
   "breccia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "calvario": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/calvario.png",
@@ -1007,11 +1007,11 @@
    "feed": "https://calvariorivista.it/feed/"
   },
   "caratteri": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "carie": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wix",
@@ -1068,7 +1068,7 @@
    "feed": "https://www.carieletterarie.org/blog-feed.xml"
   },
   "carmilla": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/carmilla.jpg",
@@ -1077,13 +1077,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-23T23:01:47Z",
+    "data": "2026-12-24T23:01:48Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "I fantasmi del futuro",
-    "link": "https://www.carmillaonline.com/2026/12/24/i-fantasmi-del-futuro/"
+    "titolo": "Il mostro di Natale",
+    "link": "https://www.carmillaonline.com/2026/12/25/il-mostro-di-natale/"
    },
    "recenti": [
+    {
+     "data": "2026-12-24T23:01:48Z",
+     "titolo": "Il mostro di Natale",
+     "link": "https://www.carmillaonline.com/2026/12/25/il-mostro-di-natale/",
+     "estratto": "di Alessandro Villari 1 Una cameriera in livrea natalizia leggermente ammiccante gli offrì un calice di champagne e il professor Paul Walter pensò che il Natale del 2028 sarebbe stato davvero memorabile. L’invito ai festeggiamenti per la ripopolazione di Abu Dhabi era stato, a sua memoria, il…",
+     "autore": "Luca Cangianti"
+    },
     {
      "data": "2026-12-23T23:01:47Z",
      "titolo": "I fantasmi del futuro",
@@ -1132,26 +1139,19 @@
      "link": "https://www.carmillaonline.com/2026/12/17/critiche-radicali-le-edizioni-colibri-intervista-a-renato-varani/",
      "estratto": "di Marc Tibaldi Colibrì è una casa editrice che possiede un catalogo ragguardevole per chi è interessato agli autori delle culture radicali e antagoniste. Il nome è perfetto per descrivere il lavorìo di questa avventura editoriale se lo colleghiamo a ciò che il Colibrì rappresenta nelle culture…",
      "autore": "Sandro Moiso"
-    },
-    {
-     "data": "2026-12-16T21:00:19Z",
-     "titolo": "Alle origini dell’era del progresso",
-     "link": "https://www.carmillaonline.com/2026/12/16/alle-radici-del-progresso-occidentale/",
-     "estratto": "di Sandro Moiso Giulio Talini, Piantagioni e schiavi alle origini del capitalismo. Sguardi atlantici (secoli XVII-XIX) , Carocci Editore, Roma 2025, pp. 196, 23 euro Il recensore, dentro di sé, avrebbe preferito un titolo più audace, tipo Alle radici di un capitalismo che se la canta e se la suona…",
-     "autore": "Sandro Moiso"
     }
    ],
    "n90": 91,
    "segnali": {
-    "wordpress": "2026-12-23T23:01:47Z",
-    "feed": "2026-12-23T23:01:47Z",
-    "sitemap": "2026-12-23T17:04:35Z",
-    "homepage": "2026-12-24T12:00:00Z"
+    "wordpress": "2026-12-24T23:01:48Z",
+    "feed": "2026-12-24T23:01:48Z",
+    "sitemap": "2026-12-24T07:58:24Z",
+    "homepage": "2026-12-25T12:00:00Z"
    },
    "feed": "https://www.carmillaonline.com/feed/"
   },
   "carteggi": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/carteggi.webp",
@@ -1236,7 +1236,7 @@
    "feed": "https://www.carteggiletterari.it/feed/"
   },
   "casamatta": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/casamatta.png",
@@ -1326,7 +1326,7 @@
    "feed": "https://www.casamattablog.it/feed/"
   },
   "cattedrale": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/cattedrale.webp",
@@ -1346,7 +1346,7 @@
    }
   },
   "charta-sporca": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/charta-sporca.png",
@@ -1419,7 +1419,7 @@
    "feed": "https://www.chartasporca.it/feed/"
   },
   "cipresso-bianco": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/cipresso-bianco.png",
@@ -1504,7 +1504,7 @@
    "feed": "https://ilcipressobianco.it/feed/"
   },
   "clandestino": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/clandestino.png",
@@ -1581,7 +1581,7 @@
    "feed": "https://www.rivistaclandestino.com/feed/"
   },
   "clean": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/clean.webp",
@@ -1670,7 +1670,7 @@
    "feed": "https://cleanrivista.wordpress.com/feed/"
   },
   "colla": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://www.collacolla.org/",
    "logo_tentato": "2026-12-24T14:51:43Z",
@@ -1740,7 +1740,7 @@
    "feed": "https://www.collacolla.org/?feed=rss2"
   },
   "coven": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/coven.webp",
@@ -1825,7 +1825,7 @@
    "feed": "https://www.covenriunito.com/feed/"
   },
   "crack": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata",
    "logo": {
     "file": "assets/loghi/crack.ico",
@@ -1835,7 +1835,7 @@
    }
   },
   "crapula": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://www.crapula.it/",
    "logo_tentato": "2026-12-24T14:51:43Z",
@@ -1915,14 +1915,11 @@
    "feed": "https://www.crapula.it/feed/"
   },
   "criticaletteraria": {
-   "controllato": "2026-12-24T14:51:43Z",
-   "http": 200,
-   "logo": {
-    "file": "assets/loghi/criticaletteraria.ico",
-    "lato": 16
-   },
-   "piattaforma": "blogger",
-   "esito": "ok",
+   "controllato": "2026-12-25T14:47:22Z",
+   "http": 399,
+   "esito": "redirect-esterno",
+   "redirect_verso": "https://www.google.com/sorry/index?continue=https://www.criticaletteraria.org/&q=EgSGiirQGIyEutkGIi29w3r2VyFMjJlOf3QYvjQ5ChuiCHGzCFHkFsFyOAWKgIcJYydUDaouW4mtDPgyAnJSWgFDYPvmzJb25r_58wE",
+   "ko_dal": "2026-12-25T14:47:22Z",
    "ultimo": {
     "data": "2026-12-24T13:00:00Z",
     "fonte": "feed",
@@ -1930,78 +1927,18 @@
     "titolo": "La letteratura per l'infanzia parla anche a noi grandi. \"Un anno a Verdemuschio\" di Lucia Vaccarino: quando la vera grandezza è nelle piccole cose.",
     "link": "https://www.criticaletteraria.org/2026/12/un-anno-a-verdemuschio-lucia-vaccarino.html"
    },
-   "recenti": [
-    {
-     "data": "2026-12-24T13:00:00Z",
-     "titolo": "La letteratura per l'infanzia parla anche a noi grandi. \"Un anno a Verdemuschio\" di Lucia Vaccarino: quando la vera grandezza è nelle piccole cose.",
-     "link": "https://www.criticaletteraria.org/2026/12/un-anno-a-verdemuschio-lucia-vaccarino.html",
-     "autore": "Carlotta Lini",
-     "estratto": "Un anno a Verdemuschiodi Lucia VaccarinoGiunti, settembre 2026pp. 128€16.90 (cartaceo)Quando un adulto si accinge a leggere un libro per bambini, tende spesso a farlo assumendo il punto di vista del suo potenziale destinatario, valutandone la capacità di incuriosirlo, di intrattenerlo e di…"
-    },
-    {
-     "data": "2026-12-24T06:00:00Z",
-     "titolo": "«Noi siamo la resistenza»: con Guido Maria Brera per parlare del romanzo \"Il fiume\"",
-     "link": "https://www.criticaletteraria.org/2026/12/incontro-guido-brera-il-fiume-la-nave-di-teseo.html",
-     "autore": "Zap",
-     "estratto": "Domenica 13 dicembre a Milano era una giornata soleggiata e sonnolenta. Intorno alle undici, il traffico su Corso Buenos Aires era leggero e i negozi ancora semivuoti. Mentre mi affrettavo verso il Long Song Books & Café, dove ero stato invitato a un brunch con Guido Maria Brera per parlare del suo…"
-    },
-    {
-     "data": "2026-12-23T13:00:00Z",
-     "titolo": "Quando il dolore affiora: la prosa che si fa poesia in \"Contare le ossa\" di Katya Balen",
-     "link": "https://www.criticaletteraria.org/2026/12/katya-balen-contare-le-ossa-neri-pozza-2026.html",
-     "autore": "Valentina Botrugno",
-     "estratto": "Contare le ossadi Katya BalenNeri Pozza, 3 novembre 2026Traduzione di Simona Fefèpp. 208€ 19 (cartaceo)€ 9,99 (ebook)Vedi il libro su AmazonUn corpo adulto ha duecentosei ossa e contarle è piuttosto semplice finché ciascuna resta al proprio posto, ma come si fa a conteggiarle in una persona andata…"
-    },
-    {
-     "data": "2026-12-23T06:00:00Z",
-     "titolo": "Ciò che separa è ciò che ci unisce: \"Ossigeno\" di Andrew Miller",
-     "link": "https://www.criticaletteraria.org/2026/12/andrew-miller-ossigeno-nneditore.html",
-     "autore": "David Valentini",
-     "estratto": "Ossigenodi Andrew MillerNN Editore, novembre 2026 Traduzione di Alberto Pezzotta pp. 283€ 19 (cartaceo)€ 9,99 (ebook) Vedi il libro su Amazon Alice aprì gli occhi d’un tratto, come se non stesse dormendo.«Larry?» chiese.«No, mamma, sono io».«Ti stavo sognando» disse dopo una pausa. (p. 87) Dopo…"
-    },
-    {
-     "data": "2026-12-22T13:00:00Z",
-     "titolo": "\"La guerra di Winston\" di Max Hastings regala un approfondito viaggio nella mente e nel cuore di Churchill",
-     "link": "https://www.criticaletteraria.org/2026/12/max-hastings-la-guerra-di-winston.html",
-     "autore": "Fulvio Caporale",
-     "estratto": "La guerra di Winston. Churchill 1940 - 1945di Max HastingsNeri Pozza editore, novembre 2026Traduzione dall'inglese di Karel Plessinipp. 845€ 35,00 (cartaceo)€ 9,99 (ebook)Vedi il libro su AmazonSu Winston Churchill sono stati scritti molti libri e moltissimi articoli. La sua figura ha ispirato film…"
-    },
-    {
-     "data": "2026-12-22T06:00:00Z",
-     "titolo": "In fondo al corridoio, i mostri dell'infanzia: \"Killergarten\" di Nicola Brunialti",
-     "link": "https://www.criticaletteraria.org/2026/12/killergarten-nicola-brunialti.html",
-     "autore": "Carlotta Lini",
-     "estratto": "Killergartendi Nicola BrunialtiGallucci, settembre 2026pp. 448€ 17 (cartaceo)€ 8.99 (ebook)Vedi il libro su AmazonCosa accade quando uno scrittore per ragazzi decide di sottrarre ai propri cattivi la possibilità di redimersi? E se decidesse anche di trasformare gli oggetti più rassicuranti…"
-    },
-    {
-     "data": "2026-12-21T10:30:00Z",
-     "titolo": "#LibriSottoLAlbero – Lo spirito del Natale futuro – 21 dicembre",
-     "link": "https://www.criticaletteraria.org/2026/11/libri-sotto-lalbero-natale-futuro-21-dicembre-2026.html",
-     "autore": "Giulia Pretta",
-     "estratto": "Buongiorno a chi ci legge,ormai ci siamo. Con l'ultimo appuntamento dei nostri #LibrisottolAlbero vogliamo onorare lo spirito del Natale futuro. La Redazione si è quindi chiesta quali saranno i titoli che sopravvivranno alla prova del tempo e che, magari, negli anni a venire, potranno fregiarsi del…"
-    },
-    {
-     "data": "2026-12-21T06:00:00Z",
-     "titolo": "\"Le dieci leggi dell'oro\" per affrontare l'avventura di Luīze Pastore",
-     "link": "https://www.criticaletteraria.org/2026/12/le-dieci-leggi-dell-oro-luize-pastore-bompiani-2026.html",
-     "autore": "Camilla Elleboro",
-     "estratto": "Le dieci leggi dell'oro di Luīze Pastore Bompiani, ottobre 2026 Traduzione di Margherita Carbonaro pp. 256 € 17,50 (cartaceo)€ 14,99 (ebook)Vedi il libro su Amazon«I pensieri sono come sogni. Ogni mattina ti svegli dal mondo dei sogni. Allo stesso modo bisogna imparare a svegliarsi dai pensieri»…"
-    }
-   ],
-   "n90": 25,
-   "n90_min": true,
-   "segnali": {
-    "feed": "2026-12-24T13:00:00Z",
-    "sitemap": "2026-12-24T14:20:06Z"
-   },
-   "feed": "https://www.criticaletteraria.org/feeds/posts/default"
+   "ultimo_da_controllo_precedente": true,
+   "logo": {
+    "file": "assets/loghi/criticaletteraria.ico",
+    "lato": 16
+   }
   },
   "cronache-aldiqua": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "crunched": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/crunched.ico",
@@ -2069,12 +2006,12 @@
    "n90_min": true,
    "segnali": {
     "feed": "2026-12-24T08:09:21Z",
-    "homepage": "2026-12-23T08:27:03Z"
+    "homepage": "2026-12-24T08:09:21Z"
    },
    "feed": "https://www.crunched.it/?format=feed&type=rss"
   },
   "ctrl": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/ctrl.png",
@@ -2162,7 +2099,7 @@
    "feed": "https://www.ctrlmagazine.it/feed/"
   },
   "cucchiaio": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/cucchiaio.png",
@@ -2171,13 +2108,31 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T06:12:05Z",
+    "data": "2026-12-25T07:12:06Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "PILLOLE DI POVERE con descrizione di ruttini (le piccole esplosioni)",
-    "link": "https://www.ilcucchiaionellorecchio.it/2026/12/pillole-di-povere-con-descrizione-di-ruttini-le-piccole-esplosioni-8/"
+    "titolo": "COSA MI PIACQUE DI ITALO CALVINO",
+    "link": "https://www.ilcucchiaionellorecchio.it/2026/12/cosa-mi-piacque-di-italo-calvino/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T07:12:06Z",
+     "titolo": "COSA MI PIACQUE DI ITALO CALVINO",
+     "link": "https://www.ilcucchiaionellorecchio.it/2026/12/cosa-mi-piacque-di-italo-calvino/",
+     "estratto": "La sua bicicletta, lui sulla bicicletta, una 26 non una 28, che lui sembra penalizzato a pedalare per finta, che ci starebbe più comodo su una 28. Lo sterzo retto non lo fanno più, il campanello figuriamoci mister trombetta, la dinamo che ronza come una vespa, eppure, illumina il cammino. …"
+    },
+    {
+     "data": "2026-12-25T07:09:01Z",
+     "titolo": "BABBO NATALE RISPONDE",
+     "link": "https://www.ilcucchiaionellorecchio.it/2026/12/babbo-natale-risponde/",
+     "estratto": "Serena, quarta elementare, Teramo: “Non ti scrivo da un anno, ma sono sempre io. Quest’anno vorrei solo 2/3 cose: la SIM e un monopattino. La terza cosa è molto importante per me: il vinile originale autografato di Alfa.” Ciao, Serena. A parte il fatto che le espressioni “per favore” …"
+    },
+    {
+     "data": "2026-12-25T07:05:26Z",
+     "titolo": "ALTRI FRAMMENTI",
+     "link": "https://www.ilcucchiaionellorecchio.it/2026/12/altri-frammenti/",
+     "estratto": "Il suo vicino di casa abita in un edificio terminato di costruire a Palermo nel 1959. Tale anno figura, infatti, sul prospetto del palazzo. L’appartamento, acquistato dai genitori deceduti entrambi negli anni novanta, è abitato per intero dal vicino. Si sono conosciuti tra i banchi della scuola…"
+    },
     {
      "data": "2026-12-24T06:12:05Z",
      "titolo": "PILLOLE DI POVERE con descrizione di ruttini (le piccole esplosioni)",
@@ -2207,36 +2162,18 @@
      "titolo": "QUATTRO MURA NUOVE",
      "link": "https://www.ilcucchiaionellorecchio.it/2026/12/quattro-mura-nuove/",
      "estratto": "Vi presto qualcosa che non mi renderete e vi osservo maneggiarla da dentro il tempo, che finalmente si è rallentato, accoccolato sulla lancetta dei secondi. Alla fermata dell’autobus mi hanno confidato, controvoglia, che le abitudini si abituano a tutto. Con l’emocromo sballato e le transaminasi in…"
-    },
-    {
-     "data": "2026-12-23T06:11:18Z",
-     "titolo": "Un cumpagnu",
-     "link": "https://www.ilcucchiaionellorecchio.it/2026/12/un-cumpagnu-2/",
-     "estratto": "(a G.F.) Iò e u me’ cumpagnu nt’o stissu bancu ‘ttènti, iò puthruneddhu e stancu e iddhu simpaticu e vispu, scutaumu me’; pathri, u maesthru, parrari di Roma, d’u Papa, cu l&’esthru d’a Storia (e chi nni nni futtìa d’u Papa e d’a Capitali ddhà ffòra, pi nnui ddhà …"
-    },
-    {
-     "data": "2026-12-22T05:57:19Z",
-     "titolo": "IL LATO OSCURO",
-     "link": "https://www.ilcucchiaionellorecchio.it/2026/12/il-lato-oscuro/",
-     "estratto": "Si discute del lato oscuro, la testa in orbita con la Morte Nera, il maestro Yoda, i cavalieri Jedi. Un tuffo da un’altezza fuori scala grande all’incirca così: da una parte all’altra di una mano, senza contare le unghie. Qui si mette in atto la cosmogonia dei pensieri, e …"
-    },
-    {
-     "data": "2026-12-22T05:57:05Z",
-     "titolo": "il ponte si è risvegliato",
-     "link": "https://www.ilcucchiaionellorecchio.it/2026/12/il-ponte-si-e-risvegliato/",
-     "estratto": "nell’area per cibi, dove avevo appuntamento con la schiuma per mostrare a lei un catalogo di padelle. ha fatto un guizzo sul tappeto da dolore (che non ha mai avuto neonati) e poi, davanti alla mia padella, ha espresso una speranzosa obiezione di piume. goditi …"
     }
    ],
    "n90": 178,
    "segnali": {
-    "wordpress": "2026-12-24T06:12:05Z",
-    "feed": "2026-12-24T06:12:05Z",
-    "homepage": "2026-12-23T12:00:00Z"
+    "wordpress": "2026-12-25T07:12:06Z",
+    "feed": "2026-12-25T07:12:06Z",
+    "homepage": "2026-12-24T12:00:00Z"
    },
    "feed": "https://www.ilcucchiaionellorecchio.it/feed/"
   },
   "culturificio": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/culturificio.png",
@@ -2314,7 +2251,7 @@
    "feed": "https://culturificio.org/feed/"
   },
   "degrado": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/degrado.webp",
@@ -2398,7 +2335,7 @@
    "feed": "https://degradorivista.wordpress.com/feed/"
   },
   "distruttori": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/distruttori.png",
@@ -2418,11 +2355,11 @@
    }
   },
   "donne-difettose": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "doppiozero": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/doppiozero.png",
@@ -2432,13 +2369,41 @@
    },
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T02:10:00Z",
+    "data": "2026-12-25T02:10:00Z",
     "fonte": "feed",
     "certezza": "alta",
-    "titolo": "Bologna: P2 e neofascismo",
-    "link": "https://www.doppiozero.com/bologna-p2-e-neofascismo"
+    "titolo": "Annunciazione, Artemisia Gentileschi",
+    "link": "https://www.doppiozero.com/annunciazione-artemisia-gentileschi"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T02:10:00Z",
+     "titolo": "Annunciazione, Artemisia Gentileschi",
+     "link": "https://www.doppiozero.com/annunciazione-artemisia-gentileschi",
+     "autore": "Anita Romanello",
+     "estratto": "Luigi Grazioli Anita Romanello Ven, 25/12/2026 - 03:10 Quando arriva a Napoli, attorno al 1630, Artemisia Gentileschi è un’artista affermata e celebrata da colleghi e poeti. È ancora relativamente giovane, ha 37 anni, ma ha una lunga storia, anche artistica, alle spalle. Il processo per stupro di…"
+    },
+    {
+     "data": "2026-12-25T02:05:00Z",
+     "titolo": "F.S. Fitzgerald, tenero è il tacchino",
+     "link": "https://www.doppiozero.com/fs-fitzgerald-tenero-e-il-tacchino",
+     "autore": "Anita Romanello",
+     "estratto": "Claudio Castellacci Anita Romanello Ven, 25/12/2026 - 03:05 Natale 1939. Francis Scott Fitzgerald ha un problema: procurarsi un tacchino. Non è una questione frivolmente gastronomica, ma finanziaria e molto seria. L’autore del Grande Gatsby affoga nei debiti. Fatica a pagare perfino i duecento…"
+    },
+    {
+     "data": "2026-12-25T02:00:00Z",
+     "titolo": "Il furto delle storie di Natale",
+     "link": "https://www.doppiozero.com/il-furto-delle-storie-di-natale",
+     "autore": "Anita Romanello",
+     "estratto": "Riccardo Fedriga Anita Romanello Ven, 25/12/2026 - 03:00 Ci hanno rubato il Natale? Così pareva, qualche settimana fa, a giudicare dalle reazioni alla scelta di chiamare Albero del Dono l’abete natalizio di piazza del Duomo a Milano. Curioso destino quello di una festa che celebra il dono per…"
+    },
+    {
+     "data": "2026-12-25T01:55:00Z",
+     "titolo": "Coraggio…",
+     "link": "https://www.doppiozero.com/coraggio-3",
+     "autore": "Anita Romanello",
+     "estratto": "Laura Pigozzi Anita Romanello Ven, 25/12/2026 - 02:55 Treccani ha scelto «coraggio» come parola dell’anno 2026, dopo «rispetto» nel 2024 e «fiducia» nel 2025. Una successione interessante, quasi una grammatica del legame sociale. La scelta di quest’anno nasce anche dalla preoccupazione per le…"
+    },
     {
      "data": "2026-12-24T02:10:00Z",
      "titolo": "Bologna: P2 e neofascismo",
@@ -2466,47 +2431,19 @@
      "link": "https://www.doppiozero.com/naomi-klein-astra-taylor-no-no",
      "autore": "Anita Romanello",
      "estratto": "Riccardo Manzotti , Paolo Perulli Anita Romanello Mer, 23/12/2026 - 03:10 1 - Riccardo Manzotti, Una visione manichea e moralista È sempre pericoloso appiattire la complessità della realtà a un’unica dimensione che contrappone i giusti e gli ingiusti, i buoni e i cattivi, noi e gli altri. È un…"
-    },
-    {
-     "data": "2026-12-23T02:05:00Z",
-     "titolo": "Il bianco essenziale di Richard Avedon",
-     "link": "https://www.doppiozero.com/il-bianco-essenziale-di-richard-avedon",
-     "autore": "Anita Romanello",
-     "estratto": "Pino Musi Anita Romanello Mer, 23/12/2026 - 03:05 Il documentario di Ron Howard Avedon, da poco visibile su Netflix, ha offerto, in alcuni passaggi, l’occasione per tornare su questioni centrali della ricerca del grande fotografo americano. “It’s the existential white. The only thing you see is the…"
-    },
-    {
-     "data": "2026-12-23T02:00:00Z",
-     "titolo": "Otello, scene da un naufragio psichico",
-     "link": "https://www.doppiozero.com/otello-scene-da-un-naufragio-psichico",
-     "autore": "Anita Romanello",
-     "estratto": "Cesare Galla Anita Romanello Mer, 23/12/2026 - 03:00 Prima che l’orchestra attacchi e prenda vita il furente affresco sonoro di un uragano, Jago è già a proscenio. Non ha ancora cantato una nota ma prende il centro, controlla, sembra quasi dare il via al dramma. È il primo segno, già rivelatorio…"
-    },
-    {
-     "data": "2026-12-22T02:10:00Z",
-     "titolo": "Auerbach dalla Turchia",
-     "link": "https://www.doppiozero.com/auerbach-dalla-turchia",
-     "autore": "Anita Romanello",
-     "estratto": "Francesco Valagussa Anita Romanello Mar, 22/12/2026 - 03:10 La notizia è questa: ci sono undici nuovi testi di Auerbach! Scritti tra il 1938 e il 1947. Abbiamo l’occasione preziosissima di portare un po’ di luce in quello che potremmo chiamare “il decennio turco” del grande filologo romanzo. Si ha…"
-    },
-    {
-     "data": "2026-12-22T02:05:00Z",
-     "titolo": "Deborah Levy: Gertrude Stein genio a Parigi",
-     "link": "https://www.doppiozero.com/deborah-levy-gertrude-stein-genio-parigi",
-     "autore": "Anita Romanello",
-     "estratto": "Giorgia Antonelli Anita Romanello Mar, 22/12/2026 - 03:05 Gertrude Stein amava i romanzi gialli perché hanno il centro narrativo spostato: l’omicidio, che è il fulcro, avviene nelle prime pagine, tutto il resto è ricostruzione, per questo sono interessanti. Ed è proprio con un piccolo giallo che…"
     }
    ],
    "n90": 100,
    "n90_min": true,
    "segnali": {
-    "feed": "2026-12-24T02:10:00Z",
-    "sitemap": "2026-12-24T02:10:00Z",
-    "homepage": "2026-12-23T12:00:00Z"
+    "feed": "2026-12-25T02:10:00Z",
+    "sitemap": "2026-12-25T06:28:00Z",
+    "homepage": "2026-12-24T12:00:00Z"
    },
    "feed": "https://www.doppiozero.com/articoli-doppiozero/rss.xml"
   },
   "downtobaker": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/downtobaker.png",
@@ -2582,7 +2519,7 @@
    "feed": "https://downtobaker.com/feed/"
   },
   "dude-mag": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/dude-mag.png",
@@ -2666,7 +2603,7 @@
    "feed": "https://www.dudemag.it/feed/"
   },
   "eccetera": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/eccetera.png",
@@ -2749,7 +2686,7 @@
    "feed": "https://www.ecceteramagazine.it/feed/"
   },
   "eco-del-nulla": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/eco-del-nulla.png",
@@ -2816,16 +2753,16 @@
    "n90": 1,
    "segnali": {
     "feed": "2026-10-24T17:48:36Z",
-    "homepage": "2026-09-24T21:07:25Z"
+    "homepage": "2026-10-24T17:48:36Z"
    },
    "feed": "https://www.ecodelnulla.it/rss"
   },
   "eisordi": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "enne2": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/enne2.png",
@@ -2834,7 +2771,7 @@
    "esito": "senza-date"
   },
   "equivoco": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/equivoco.png",
@@ -2919,7 +2856,7 @@
    "feed": "https://lequivoco.it/feed/"
   },
   "erbacce": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/erbacce.jpg",
@@ -3000,7 +2937,7 @@
    "feed": "https://www.erbacce.org/feed/"
   },
   "esordi-letterari": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/esordi-letterari.png",
@@ -3011,13 +2948,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-21T00:00:42Z",
+    "data": "2026-12-25T00:00:53Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Febbre a 90°, Nick Hornby",
-    "link": "https://esordiletterari.it/febbre-a-90-nick-hornby/"
+    "titolo": "Buone feste!",
+    "link": "https://esordiletterari.it/buone-feste/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T00:00:53Z",
+     "titolo": "Buone feste!",
+     "link": "https://esordiletterari.it/buone-feste/",
+     "estratto": "Quando il Natale finalmente arriva, tutto sembra fermarsi all’improvviso. Forse è davvero arrivato il tempo di godersi quelle letture troppo rimandate e di scoprire – assieme agli autori del cuore, guai a chi li tocca – le voci che si sono appena affacciate nella narrativa italiana e straniera…",
+     "autore": "Barbara Ruiz"
+    },
     {
      "data": "2026-12-21T00:00:42Z",
      "titolo": "Febbre a 90°, Nick Hornby",
@@ -3066,26 +3010,19 @@
      "link": "https://esordiletterari.it/yesteryear-caro-claire-burke/",
      "estratto": "Yesteryear, esordio di Caro Claire Burke uscito ad aprile negli Usa (dove ha occupato per settimane la classifica dei libri più venduti) e portato in Italia da Neri Pozza, arriva nelle nostre librerie preceduto dalla fanfara di un dibattito piuttosto animato. Il romanzo entra a gamba tesa in alcune…",
      "autore": "Silvia Parodi"
-    },
-    {
-     "data": "2026-11-23T00:00:26Z",
-     "titolo": "Milano siamo noi, Domenico de Musso",
-     "link": "https://esordiletterari.it/milano-siamo-noi-domenico-de-musso/",
-     "estratto": "Ricondurre ad un unico genere letterario Milano siamo noi, l’esordio di Domenico de Musso, sarebbe esercizio ampiamente riduttivo. L’editore nottetempo lo include nella sua collana noir, ma è difficile incasellare un romanzo dove l’unica gabbia è quella in cui è finito Gioele, tifoso ultras e nel…",
-     "autore": "Filippo Bocci"
     }
    ],
-   "n90": 31,
+   "n90": 32,
    "segnali": {
-    "wordpress": "2026-12-21T00:00:42Z",
-    "feed": "2026-12-21T00:00:42Z",
-    "sitemap": "2026-12-21T00:00:42Z",
+    "wordpress": "2026-12-25T00:00:53Z",
+    "feed": "2026-12-25T00:00:53Z",
+    "sitemap": "2026-12-25T00:00:53Z",
     "homepage": "2024-09-30T08:18:42Z"
    },
    "feed": "https://esordiletterari.it/feed/"
   },
   "estroverso": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/estroverso.ico",
@@ -3094,13 +3031,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T06:00:45Z",
+    "data": "2026-12-25T04:04:33Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "LA NOVENA DEI POETI. Giorno nove. Ritorno alla stella",
-    "link": "https://www.lestroverso.it/la-novena-dei-poeti-giorno-nove-ritorno-alla-stella/"
+    "titolo": "LA NOVENA DEI POETI. Bonus track. Giorno 0, alba",
+    "link": "https://www.lestroverso.it/la-novena-dei-poeti-bonus-track-giorno-0-alba/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T04:04:33Z",
+     "titolo": "LA NOVENA DEI POETI. Bonus track. Giorno 0, alba",
+     "link": "https://www.lestroverso.it/la-novena-dei-poeti-bonus-track-giorno-0-alba/",
+     "estratto": "Sono decisamente gli attimi più bui, inutile negarlo. L’attesa è finita. Il seme riposa nella terra. Chi può dire cosa sarà adesso o la prossima primavera? Il nucleo del tempo si spacca, oscilla tra accadere e rimanere possibilità. La visione dei mistici, il digiuno degli anacoreti, le giravolte…",
+     "autore": "Pietro Russo"
+    },
     {
      "data": "2026-12-24T06:00:45Z",
      "titolo": "LA NOVENA DEI POETI. Giorno nove. Ritorno alla stella",
@@ -3148,26 +3092,19 @@
      "link": "https://www.lestroverso.it/aldo-meccariello-maestro-dimperfezione/",
      "estratto": "Il nuovo libro di Aldo Meccariello, Elogio dell’imperfezione (Roma, Fefè Editore, 2026), può spingere a riconsiderare l’imperfezione come un’occasione di scoperta interiore, a rivalutare le manchevolezze della condizione umana che, da apparenti ostacoli, possono diventare spunti di nuove…",
      "autore": "Andrea Giampietro"
-    },
-    {
-     "data": "2026-12-21T05:51:45Z",
-     "titolo": "LA NOVENA DEI POETI. Giorno sei. La strada della gioia",
-     "link": "https://www.lestroverso.it/la-novena-dei-poeti-giorno-sei-la-strada-della-gioia/",
-     "estratto": "Il mondo sono le strade che percorriamo, che decidiamo di seguire, che scartiamo, che ignoriamo, che temiamo. Chi mi ha portato qui dovrà anche ricondurmi a casa, scrive Rumi.[1] Ma qui dove? Mentre aspettiamo ci viene il dubbio di aver smarrito un elemento essenziale: la gioia. Nella lingua che…",
-     "autore": "Pietro Russo"
     }
    ],
-   "n90": 164,
+   "n90": 160,
    "segnali": {
-    "wordpress": "2026-12-24T06:00:45Z",
-    "feed": "2026-12-24T06:00:45Z",
-    "sitemap": "2026-12-24T06:00:45Z",
+    "wordpress": "2026-12-25T04:04:33Z",
+    "feed": "2026-12-25T04:04:33Z",
+    "sitemap": "2026-12-25T04:04:33Z",
     "homepage": "2026-12-21T12:00:00Z"
    },
    "feed": "https://www.lestroverso.it/feed/"
   },
   "exlibris20": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/exlibris20.jpg",
@@ -3242,12 +3179,12 @@
     "wordpress": "2026-12-24T06:54:00Z",
     "feed": "2026-12-24T06:54:00Z",
     "sitemap": "2026-12-24T06:54:00Z",
-    "homepage": "2026-12-23T12:00:00Z"
+    "homepage": "2026-12-24T12:00:00Z"
    },
    "feed": "https://www.exlibris20.it/feed/"
   },
   "fantastico": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 403,
    "esito": "irraggiungibile",
    "ko_dal": "2026-12-23T11:43:05Z",
@@ -3266,7 +3203,7 @@
    }
   },
   "fillide": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://fillide.it/",
    "logo": {
@@ -3342,7 +3279,7 @@
    "feed": "https://fillide.it/feed/"
   },
   "finzioni": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/finzioni.png",
@@ -3420,7 +3357,7 @@
    "feed": "https://finzioni.unibo.it/gateway/plugin/WebFeedGatewayPlugin/atom"
   },
   "fissando": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/fissando.png",
@@ -3495,7 +3432,7 @@
      "autore": "Gabriella Galzio"
     }
    ],
-   "n90": 12,
+   "n90": 11,
    "segnali": {
     "wordpress": "2026-12-19T09:29:38Z",
     "feed": "2026-12-19T09:29:38Z",
@@ -3505,7 +3442,7 @@
    "feed": "https://www.fissandoinvoltoilgelo.it/feed/"
   },
   "flaneri": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/flaneri.ico",
@@ -3588,7 +3525,7 @@
    "feed": "https://www.flaneri.com/feed/"
   },
   "fuori-asse": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://www.cooperativaletteraria.it/",
    "logo": {
@@ -3674,7 +3611,7 @@
    "feed": "https://www.cooperativaletteraria.it/feed/"
   },
   "fuoripunto": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/fuoripunto.png",
@@ -3759,11 +3696,11 @@
    "feed": "https://fuoripunto.it/feed/"
   },
   "galapagos": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "gammm": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/gammm.webp",
@@ -3842,7 +3779,7 @@
    "feed": "https://gammm.org/feed/"
   },
   "gazzetta-racconti": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/gazzetta-racconti.png",
@@ -3923,7 +3860,7 @@
    "feed": "https://www.lagazzettadeiracconti.it/index.php/feed/"
   },
   "gelo": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "esito": "ok",
@@ -3984,13 +3921,13 @@
    "feed": "https://www.rivistagelo.com/blog-feed.xml"
   },
   "giap": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 302,
    "esito": "irraggiungibile",
    "ko_dal": "2026-12-14T12:03:19Z"
   },
   "grado-zero": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/grado-zero.webp"
@@ -4071,7 +4008,7 @@
    "feed": "https://www.rivistagradozero.com/feed/"
   },
   "grande-kalma": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wordpress",
@@ -4150,13 +4087,13 @@
    "feed": "https://grandecalma.com/feed/"
   },
   "grendel": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-21T16:22:15Z",
    "esito": "senza-date"
   },
   "il-blast": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://www.ilblast.it/",
    "logo": {
@@ -4166,13 +4103,19 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-19T14:34:51Z",
+    "data": "2026-12-24T15:16:13Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "SOLO UN MEME CI PUÒ SALVARE",
-    "link": "https://www.ilblast.it/solo-un-meme-ci-puo-salvare/"
+    "titolo": "LE RELIGIONI NEL 2100",
+    "link": "https://www.ilblast.it/le-religioni-nel-2100/"
    },
    "recenti": [
+    {
+     "data": "2026-12-24T15:16:13Z",
+     "titolo": "LE RELIGIONI NEL 2100",
+     "link": "https://www.ilblast.it/le-religioni-nel-2100/",
+     "autore": "Pellegrino Astrale"
+    },
     {
      "data": "2026-12-19T14:34:51Z",
      "titolo": "SOLO UN MEME CI PUÒ SALVARE",
@@ -4219,25 +4162,19 @@
      "link": "https://www.ilblast.it/ibisco-verso-lepicentro-della-pianura-padana/",
      "estratto": "Ibisco presenta Fomoromanzo, il suo terzo disco, tra la Triennale di Milano e la Pianura Padana. Un’intervista tra FOMO, farmacie, meme, Bologna, Dio, alieni e paternità.",
      "autore": "Bardo di Piave"
-    },
-    {
-     "data": "2026-11-30T15:29:00Z",
-     "titolo": "Per una vera democrazia Italiana",
-     "link": "https://www.ilblast.it/per-una-vera-democrazia-italiana/",
-     "autore": "Matazìn"
     }
    ],
-   "n90": 30,
+   "n90": 31,
    "segnali": {
-    "wordpress": "2026-12-19T14:34:51Z",
-    "feed": "2026-12-19T14:34:51Z",
-    "sitemap": "2026-12-19T14:34:53Z",
+    "wordpress": "2026-12-24T15:16:13Z",
+    "feed": "2026-12-24T15:16:13Z",
+    "sitemap": "2026-12-24T15:16:15Z",
     "homepage": "2022-02-13T20:24:25Z"
    },
    "feed": "https://www.ilblast.it/feed/"
   },
   "il-fuco": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/il-fuco.webp",
@@ -4313,7 +4250,7 @@
    "feed": "https://ilfucorivista.wordpress.com/feed/"
   },
   "il-libraio": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/il-libraio.png",
@@ -4324,13 +4261,38 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T14:51:59Z",
+    "data": "2026-12-25T14:33:28Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Auguri di Natale letterari: tante idee per i vostri biglietti",
-    "link": "https://www.illibraio.it/news/storie/auguri-di-natale-letterari-1412933/"
+    "titolo": "Come approcciarsi alla nuova serie tv di Harry Potter firmata HBO “dopo tutto questo tempo”?",
+    "link": "https://www.illibraio.it/news/serie-tv/serie-tv-di-harry-potter-hbo-1515845/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T14:33:28Z",
+     "titolo": "Come approcciarsi alla nuova serie tv di Harry Potter firmata HBO “dopo tutto questo tempo”?",
+     "link": "https://www.illibraio.it/news/serie-tv/serie-tv-di-harry-potter-hbo-1515845/",
+     "estratto": "La celebre saga di “Harry Potter” è appena approdata sul piccolo schermo grazie a una nuova serie tv firmata HBO. Guardando ai primi due episodi di questo reboot, tra aspettative, sorprese e confronti (per lo più da evitare) con gli adattamenti precedenti, proviamo a capire quanto potrebbe…"
+    },
+    {
+     "data": "2026-12-25T10:58:48Z",
+     "titolo": "Libri per (ri)scoprire Papa Francesco",
+     "link": "https://www.illibraio.it/news/saggistica/libri-papa-francesco-1473422/",
+     "estratto": "Dalle biografie e autobiografie alle conversazioni di Jorge Mario Bergoglio (Buenos Aires, 17 dicembre 1936 – Città del Vaticano, 21 aprile 2025) con uomini di Chiesa, giornalisti e scrittori, fino ad arrivare ai testi per l’infanzia e alle riflessioni sulle questioni più importanti del nostro…"
+    },
+    {
+     "data": "2026-12-25T02:19:13Z",
+     "titolo": "“Cambiare l’acqua ai fiori”: ecco il film tratto dal libro-bestseller di Valérie Perrin",
+     "link": "https://www.illibraio.it/news/cinema/cambiare-lacqua-ai-fiori-film-1516931/",
+     "estratto": "Arriva al cinema, il 5 gennaio, l’atteso adattamento cinematografico del bestseller “Cambiare l’acqua ai fiori”, il libro della scrittrice francese Valérie Perrin, vincitore del Prix Maison de la Presse nel 2018. Diretto da Jean-Pierre Jeunet, regista del cult “Il favoloso mondo di Amélie”, il film…"
+    },
+    {
+     "data": "2026-12-24T14:53:08Z",
+     "titolo": "Frasi sulla neve, alcune tra le più belle tratte dalla letteratura",
+     "link": "https://www.illibraio.it/news/storie/frasi-sulla-neve-1463491/",
+     "estratto": "Da Louisa May Alcott a Lewis Carroll, passando per Vivian Lamarque e Gesualdo Bufalino, ecco alcune tra le più belle frasi sulla neve tratte dalla letteratura, in cui l’arte della parola si fonde con le suggestioni di un mondo temporaneamente imbiancato, sospeso tra il sogno e la realtà, nel quale…",
+     "autore": "Eva Luna Mascolino"
+    },
     {
      "data": "2026-12-24T14:51:59Z",
      "titolo": "Auguri di Natale letterari: tante idee per i vostri biglietti",
@@ -4358,46 +4320,18 @@
      "link": "https://www.illibraio.it/news/narrativa/commedie-romantiche-natalizie-1465226/",
      "estratto": "Tra film e libri, il Natale si trasforma in un rifugio di storie d’amore prevedibili, ma irresistibili. Errori che intrecciano destini, diari che uniscono cuori, incontri magici in caffetterie innevate o sugli sci: ogni racconto sembra volerci dire che, sotto le feste, tutto è possibile. E noi…",
      "autore": "Redazione Il Libraio"
-    },
-    {
-     "data": "2026-12-24T14:47:59Z",
-     "titolo": "25 poeti italiani del Novecento da leggere assolutamente",
-     "link": "https://www.illibraio.it/news/storie/poeti-italiani-novecento-1391025/",
-     "estratto": "Una selezione delle opere di 25 poetesse e poeti italiani del Novecento, appartenenti a diverse correnti artistiche: dal futurismo al simbolismo, passando per l’ermetismo e le neoavanguardie. Un viaggio tra i versi di Umberto Saba, Eugenio Montale, Pier Paolo Pasolini, Alda Merini, e ancora Dino…",
-     "autore": "Redazione Il Libraio"
-    },
-    {
-     "data": "2026-12-24T14:44:16Z",
-     "titolo": "Donato Carrisi: i libri del maestro del thriller italiano",
-     "link": "https://www.illibraio.it/news/narrativa/donato-carrisi-libri-thriller-1443417/",
-     "estratto": "Il maestro del thriller italiano Donato Carrisi è tornato con uno dei romanzi più attesi dell’anno: “La casa dei respiri”. Per l’occasione ricordiamo tutti i libri che lo hanno consacrato come l’autore italiano di thriller più apprezzato, partendo proprio dall’ultima uscita e passando a bestseller…",
-     "autore": "Redazione Il Libraio"
-    },
-    {
-     "data": "2026-12-24T02:00:42Z",
-     "titolo": "20 libri per chi è in cerca di buoni propositi per l’anno nuovo",
-     "link": "https://www.illibraio.it/news/narrativa/libri-buoni-propositi-anno-nuovo-1515654/",
-     "estratto": "Ora che un nuovo anno è alle porte, torna a farsi strada il desiderio di riconsiderare le nostre priorità e immaginare modi diversi per stare bene con noi stessi e con gli altri. E quale migliore alleato dei libri per individuare i buoni propositi che potremmo coltivare nei prossimi mesi? Dai testi…",
-     "autore": "Eva Luna Mascolino"
-    },
-    {
-     "data": "2026-12-22T02:25:01Z",
-     "titolo": "“Ossigeno” di Andrew Miller: in un momento storico di inazione, una storia di vite ordinarie in cerca di riscatto",
-     "link": "https://www.illibraio.it/news/dautore/ossigeno-andrew-miller-1511481/",
-     "estratto": "Quattro vite imperfette, composte da pezzi apparentemente slegati: al centro di “Ossigeno”, romanzo di Andrew Miller, ci sono le vicende di Alice, Alec, Larry e Lázár. Tra di loro interagiscono pochissimo, eppure sono indissolubilmente legati. Alice ha una malattia terminale, e osserva giorni e…",
-     "autore": "Francesca Coraglia"
     }
    ],
-   "n90": 345,
+   "n90": 346,
    "segnali": {
-    "wordpress": "2026-12-24T14:51:59Z",
-    "feed": "2026-12-24T14:51:59Z",
-    "sitemap": "2026-12-24T14:51:40Z"
+    "wordpress": "2026-12-25T14:33:28Z",
+    "feed": "2026-12-24T14:53:08Z",
+    "sitemap": "2026-12-24T14:55:14Z"
    },
    "feed": "https://www.illibraio.it/feed/"
   },
   "il-nemico": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "esito": "ok",
@@ -4474,7 +4408,7 @@
    "feed": "https://ilnemico.it/blogs/news.atom"
   },
   "il-randagio": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/il-randagio.webp",
@@ -4486,7 +4420,7 @@
    "esito": "ok",
    "ultimo": {
     "data": "2026-12-23T10:13:51Z",
-    "fonte": "feed",
+    "fonte": "wordpress",
     "certezza": "alta",
     "titolo": "Tore Renberg: “L’accusa” (Fazi, trad. Margherita Podestà Heir, 2026), di Cristiana Buccarelli",
     "link": "https://ilrandagiorivista.com/2026/12/23/tore-renberg-laccusa-fazi-trad-margherita-podesta-heir-2026-di-cristiana-buccarelli/"
@@ -4541,21 +4475,21 @@
      "estratto": "Omer Bartov ha dedicato gran parte della propria vita di studioso a una domanda terribile: come diventa possibile una guerra di annientamento? Oggi quella domanda la rivolge al paese nel quale è nato. È questo,… Altro"
     }
    ],
-   "n90": 72,
+   "n90": 70,
    "segnali": {
-    "wordpress": "2026-12-21T18:41:32Z",
+    "wordpress": "2026-12-23T10:13:51Z",
     "feed": "2026-12-23T10:13:51Z",
-    "sitemap": "2026-12-21T18:56:25Z",
+    "sitemap": "2026-12-24T08:18:53Z",
     "homepage": "2026-12-23T12:00:00Z"
    },
    "feed": "https://ilrandagiorivista.com/feed/"
   },
   "il-timoniere": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "imperfetta-ellisse": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "piattaforma": "wordpress",
    "esito": "ok",
@@ -4625,7 +4559,7 @@
    "feed": "https://imperfettaellisse.it/feed"
   },
   "in-allarmata-radura": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wordpress",
@@ -4700,7 +4634,7 @@
    "feed": "https://inallarmataradura.com/feed/"
   },
   "in-fuga-bocciofila": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/in-fuga-bocciofila.png",
@@ -4779,7 +4713,7 @@
    "feed": "https://www.infugadallabocciofila.it/feed/"
   },
   "indice": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/indice.png",
@@ -4798,7 +4732,7 @@
    }
   },
   "indiscreto": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/indiscreto.png",
@@ -4874,7 +4808,7 @@
    "feed": "https://www.indiscreto.org/feed/"
   },
   "inkroci": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://www.inkroci.it/racconti-brevi/",
    "logo": {
@@ -4886,13 +4820,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T00:14:07Z",
+    "data": "2026-12-25T00:49:06Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Heiko H. Caimi – Attesa sotto l’albero",
-    "link": "https://www.inkroci.it/racconti-brevi/featured/heiko-h-caimi-attesa-sotto-lalbero.html"
+    "titolo": "Georges Simenon – Un Natale di Maigret e altri racconti",
+    "link": "https://www.inkroci.it/racconti-brevi/featured/georges-simenon-un-natale-di-maigret-e-altri-racconti-recensione-libro.html"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T00:49:06Z",
+     "titolo": "Georges Simenon – Un Natale di Maigret e altri racconti",
+     "link": "https://www.inkroci.it/racconti-brevi/featured/georges-simenon-un-natale-di-maigret-e-altri-racconti-recensione-libro.html",
+     "estratto": "La mattina di Natale, nel tepore del suo appartamento di boulevard Richard-Lenoir, Maigret si prepara a trascorrere una giornata tranquilla in compagnia della moglie. A interrompere l’intimità domestica è la visita di due vicine di casa: una bambina, costretta a letto da una frattura, sostiene di…",
+     "autore": "Giordano Meraviglia"
+    },
     {
      "data": "2026-12-24T00:14:07Z",
      "titolo": "Heiko H. Caimi – Attesa sotto l’albero",
@@ -4940,25 +4881,18 @@
      "link": "https://www.inkroci.it/racconti-brevi/featured/kurt-vonnegut-un-uomo-senza-patria-recensione-libro.html",
      "estratto": "Ultimo libro pubblicato in vita dallo scrittore statunitense, Un uomo senza patria (2005) raccoglie brevi saggi, riflessioni autobiografiche, considerazioni politiche e divagazioni letterarie. Una sorta di testamento intellettuale in cui lo scrittore americano affida a un lucido umorismo le ragioni…",
      "autore": "Heiko H. Caimi"
-    },
-    {
-     "data": "2026-12-19T00:03:12Z",
-     "titolo": "Stephen Gunn – Il Professionista: Morte senza volto – Gangland Blues",
-     "link": "https://www.inkroci.it/racconti-brevi/featured/stephen-gunn-il-professionista-morte-senza-volto-gangland-blues.html",
-     "estratto": "In Morte senza volto, Chance Renard affronta un’antichissima setta di assassini tornata a seminare il terrore. Affiancato dalla letale Antonia Lake, il Professionista si lancia in una guerra senza quartiere che dall’Europa si estende fino alla penisola arabica. In Gangland Blues lo scenario è…",
-     "autore": "Giordano Meraviglia"
     }
    ],
    "n90": 100,
    "segnali": {
-    "wordpress": "2026-12-24T00:14:07Z",
-    "feed": "2026-12-24T00:14:07Z",
+    "wordpress": "2026-12-25T00:49:06Z",
+    "feed": "2026-12-25T00:49:06Z",
     "homepage": "2009-04-24T12:00:00Z"
    },
    "feed": "https://www.inkroci.it/racconti-brevi/feed"
   },
   "inquieto": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/inquieto.jpg",
@@ -5034,7 +4968,7 @@
    "feed": "https://www.linquieto.it/feed/"
   },
   "interno-poesia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/interno-poesia.png",
@@ -5110,7 +5044,7 @@
    "feed": "https://internopoesia.com/blog/feed/"
   },
   "inutile": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/inutile.png",
@@ -5184,7 +5118,7 @@
    }
   },
   "inverso": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/inverso.webp",
@@ -5196,7 +5130,7 @@
    "esito": "ok",
    "ultimo": {
     "data": "2026-12-22T10:34:21Z",
-    "fonte": "feed",
+    "fonte": "wordpress",
     "certezza": "alta",
     "titolo": "Federico Carrera | Tempera magra",
     "link": "https://poesiainverso.com/2026/12/22/federico-carrera-tempera-magra/"
@@ -5206,8 +5140,8 @@
      "data": "2026-12-22T10:34:21Z",
      "titolo": "Federico Carrera | Tempera magra",
      "link": "https://poesiainverso.com/2026/12/22/federico-carrera-tempera-magra/",
-     "autore": "accessoinverso",
-     "estratto": "A cura di Luigi Riccio da Tempera magra (Vallecchi, 2026) di Federico Carrera"
+     "estratto": "A cura di Luigi Riccio da Tempera magra (Vallecchi, 2026) di Federico Carrera",
+     "autore": "accessoinverso"
     },
     {
      "data": "2026-12-21T10:36:40Z",
@@ -5259,7 +5193,7 @@
    ],
    "n90": 48,
    "segnali": {
-    "wordpress": "2026-12-21T10:36:40Z",
+    "wordpress": "2026-12-22T10:34:21Z",
     "feed": "2026-12-22T10:34:21Z",
     "sitemap": "2026-04-23T08:47:07Z",
     "homepage": "2026-12-22T12:00:00Z"
@@ -5267,7 +5201,7 @@
    "feed": "https://poesiainverso.com/feed/"
   },
   "ircocervo": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/ircocervo.webp",
@@ -5350,7 +5284,7 @@
    "feed": "https://ilrifugiodellircocervo.com/feed/"
   },
   "irde": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/irde.jpg",
@@ -5432,14 +5366,14 @@
    "feed": "https://www.irdejournal.net/feed/"
   },
   "irrequieto": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 0,
    "esito": "irraggiungibile",
    "errore": "timed out",
    "ko_dal": "2026-12-14T12:03:19Z"
   },
   "italian-review": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/italian-review.png",
@@ -5522,7 +5456,7 @@
    "feed": "https://www.theitalianreview.com/feed/"
   },
   "italiansbookitbetter": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wordpress",
@@ -5593,7 +5527,7 @@
    "feed": "https://italiansbookitbetter.it/feed/"
   },
   "kairos": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/kairos.png",
@@ -5677,7 +5611,7 @@
    "feed": "https://www.kairosrivista.it/feed/"
   },
   "krill": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/krill.jpg",
@@ -5762,7 +5696,7 @@
    "feed": "https://krillbooks.com/feed/"
   },
   "la-seppia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/la-seppia.webp",
@@ -5844,11 +5778,11 @@
    "feed": "https://www.laseppia.it/feed/"
   },
   "la-testata": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "laboratori-poesia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/laboratori-poesia.jpg",
@@ -5920,24 +5854,24 @@
      "estratto": "C’è una verità che si manifesta nell’istante in cui lo sguardo si dispone ad accogliere il mondo, nella sua irriducibile compresenza di bellezza e contraddizione, di compiutezza e disfacimento. È proprio quanto sembrano suggerire i versi di Franco Fortini, dove la contemplazione della primavera…"
     }
    ],
-   "n90": 46,
+   "n90": 45,
    "segnali": {
     "wordpress": "2026-12-24T12:43:00Z",
     "feed": "2026-12-24T12:43:00Z",
     "sitemap": "2026-12-24T13:56:59Z",
-    "homepage": "2026-12-23T12:00:00Z"
+    "homepage": "2026-12-24T12:00:00Z"
    },
    "feed": "https://www.laboratoripoesia.it/feed/"
   },
   "lahar": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 0,
    "esito": "irraggiungibile",
    "errore": "timed out",
    "ko_dal": "2026-12-14T12:03:19Z"
   },
   "laltrove": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/laltrove.webp",
@@ -6014,7 +5948,7 @@
    "feed": "https://www.laltroveappuntidipoesia.com/feed/"
   },
   "lankenauta": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/lankenauta.png",
@@ -6095,7 +6029,7 @@
    "feed": "https://www.lankenauta.it/?feed=rss2"
   },
   "larosainpiu": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/larosainpiu.webp",
@@ -6179,7 +6113,7 @@
    "feed": "https://larosainpiu.org/feed/"
   },
   "lavoro-culturale": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/lavoro-culturale.png",
@@ -6269,7 +6203,7 @@
    "feed": "https://www.lavoroculturale.org/feed/"
   },
   "layout": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/layout.webp",
@@ -6357,7 +6291,7 @@
    "feed": "https://www.layoutmagazine.it/feed/"
   },
   "leggendaria": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/leggendaria.png",
@@ -6439,7 +6373,7 @@
    "feed": "https://leggendaria.it/feed/"
   },
   "letterate": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/letterate.png",
@@ -6524,7 +6458,7 @@
    "feed": "https://www.letteratemagazine.it/feed/"
   },
   "letteratura-e-noi": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://laletteraturaenoi.it/",
    "logo": {
@@ -6606,7 +6540,7 @@
    "feed": "https://laletteraturaenoi.it/feed/"
   },
   "lettore-di-fantasia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/lettore-di-fantasia.png",
@@ -6673,7 +6607,7 @@
    "feed": "https://www.illettoredifantasia.it/sitemap.rss"
   },
   "libri-degli-altri": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/libri-degli-altri.webp",
@@ -6740,7 +6674,7 @@
    "feed": "https://ilibrideglialtri.com/feed/"
   },
   "limina": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/limina.png",
@@ -6825,7 +6759,7 @@
    "feed": "https://www.liminarivista.it/feed/"
   },
   "linoleum": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/linoleum.png",
@@ -6908,11 +6842,11 @@
    "feed": "https://www.linoleum.blog/feed/atom/"
   },
   "lopsiconauta": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "lucialibri": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/lucialibri.webp",
@@ -6923,13 +6857,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T11:13:42Z",
+    "data": "2026-12-25T06:00:26Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Philip Roth, le due donne dello Svedese e una sola ferita",
-    "link": "https://www.lucialibri.it/2026/12/24/philip-roth-due-donne-svedese/"
+    "titolo": "Sette ceste di libri di… Giampaolo Spinato (Buon Natale a tutti)",
+    "link": "https://www.lucialibri.it/2026/12/25/sette-libri-giampaolo-spinato/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T06:00:26Z",
+     "titolo": "Sette ceste di libri di… Giampaolo Spinato (Buon Natale a tutti)",
+     "link": "https://www.lucialibri.it/2026/12/25/sette-libri-giampaolo-spinato/",
+     "estratto": "Un dono di Giampaolo Spinato, che condividiamo con tutti i nostri lettori come regalo di Natale. Giampaolo Spinato, autore fra gli altri de “Il cuore rovesciato” e del recente “Ferità. La ragazza della discarica” (ne abbiamo scritto qui) propone un percorso in sette ceste di letture: non una…",
+     "autore": "Giampaolo Spinato"
+    },
     {
      "data": "2026-12-24T11:13:42Z",
      "titolo": "Philip Roth, le due donne dello Svedese e una sola ferita",
@@ -6978,26 +6919,19 @@
      "link": "https://www.lucialibri.it/2026/12/21/lezione-scomoda-bernard-mandeville/",
      "estratto": "Un alveare prospero decide di riformarsi e precipita nel declino. Una satira in versi per smascherare l’ipocrisia morale del primo Settecento inglese. “La favola delle api” di Bernard Mandeville interroga anche oggi, svelando il suo paradosso, per cui i vizi privati diventano benefici pubblici…",
      "autore": "Irma Loredana Galgano"
-    },
-    {
-     "data": "2026-12-21T06:00:00Z",
-     "titolo": "I “sette libri per l’inverno” di… Alice Scalas Bianco",
-     "link": "https://www.lucialibri.it/2026/12/21/sette-libri-alice-scalas-bianco/",
-     "estratto": "Sono storie di donne rimaste nel cuore di Alice Scalas Bianco, autrice per Bompiani di “Le cose che non si dicono” (ne abbiamo scritto qui), i suoi sette consigli di lettura. Classici, anche moderni, esempi di una narrativa femminile diversa, meno conosciuta… Nuovo appuntamento con la nostra…",
-     "autore": "Alice Scalas Bianco"
     }
    ],
    "n90": 158,
    "segnali": {
-    "wordpress": "2026-12-24T11:13:42Z",
-    "feed": "2026-12-24T11:13:42Z",
-    "sitemap": "2026-12-24T11:13:42Z",
-    "homepage": "2026-12-24T12:00:00Z"
+    "wordpress": "2026-12-25T06:00:26Z",
+    "feed": "2026-12-25T06:00:26Z",
+    "sitemap": "2026-12-25T06:00:26Z",
+    "homepage": "2026-12-25T12:00:00Z"
    },
    "feed": "https://www.lucialibri.it/feed/"
   },
   "lucy": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/lucy.png",
@@ -7063,7 +6997,7 @@
      "estratto": "I regali di Natale che facciamo (o che non facciamo) dicono molto di noi, a volte pure troppo."
     }
    ],
-   "n90": 150,
+   "n90": 149,
    "segnali": {
     "wordpress": "2026-12-24T09:10:00Z",
     "sitemap": "2026-12-24T09:10:00Z",
@@ -7071,7 +7005,7 @@
    }
   },
   "lunario": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/lunario.png",
@@ -7093,7 +7027,7 @@
    }
   },
   "lupe": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wordpress",
@@ -7142,7 +7076,7 @@
    "feed": "https://luperivista.it/feed/"
   },
   "magma": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/magma.webp",
@@ -7227,7 +7161,7 @@
    "feed": "https://www.magmamag.it/feed/"
   },
   "malgrado-le-mosche": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://www.malgradolemosche.com/",
    "logo": {
@@ -7304,7 +7238,7 @@
    "feed": "https://www.malgradolemosche.com/feed/"
   },
   "mangialibri": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/mangialibri.png",
@@ -7386,7 +7320,7 @@
    "feed": "https://www.mangialibri.com/rss.xml"
   },
   "maremosso": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/maremosso.png",
@@ -7405,7 +7339,7 @@
    }
   },
   "margutte": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/margutte.png",
@@ -7416,13 +7350,19 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-23T06:43:59Z",
+    "data": "2026-12-25T06:56:42Z",
     "fonte": "feed",
     "certezza": "alta",
-    "titolo": "EFLATUN – LA SFERA DEL TEMPO (I)",
-    "link": "https://www.margutte.com/eflatun-la-sfera-del-tempo-i/"
+    "titolo": "Buone feste",
+    "link": "https://www.margutte.com/buone-feste/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T06:56:42Z",
+     "titolo": "Buone feste",
+     "link": "https://www.margutte.com/buone-feste/",
+     "estratto": "Margutte chiude per qualche giorno, augurando a tutti buone Feste. Margutte is closing for the holidays. Season’s greetings to all. Foto di Galina Chirikova."
+    },
     {
      "data": "2026-12-23T06:43:59Z",
      "titolo": "EFLATUN – LA SFERA DEL TEMPO (I)",
@@ -7464,24 +7404,18 @@
      "titolo": "Lo sguardo del veggente, Vedere al buio di Mauro Ferrari",
      "link": "https://www.margutte.com/recensione-vacchetta/",
      "estratto": "FLAVIO VACCHETTA VACHIS Il titolo del libro di Mauro Ferrari, Vedere al buio, sembra sottendere un’interpretazione metapoetica. La poesia è lo sguardo del veggente, o del cieco; e questo conduce a reminiscenze omeriche. Ma anche montaliane, se leggiamo l’esergo, sempre…"
-    },
-    {
-     "data": "2026-12-09T06:13:03Z",
-     "titolo": "Astronomia mitologica. Catasterismi – I",
-     "link": "https://www.margutte.com/astronomia-mitologica-catasterismi/",
-     "estratto": "ENNIO DESDERI Questo articolo è tratto da un intervento presentato nell’ambito del convegno della sezione Cuneese-monregalese dell’Associazione Italiana di Cultura Classica (AICC) tenutosi presso la sede del Politecnico a Mondovì, il 9 ottobre u.s. Il cuore di tale presentazione è…"
     }
    ],
    "n90": 10,
    "n90_min": true,
    "segnali": {
-    "feed": "2026-12-23T06:43:59Z",
+    "feed": "2026-12-25T06:56:42Z",
     "homepage": "2026-10-26T12:00:00Z"
    },
    "feed": "https://www.margutte.com/feed/"
   },
   "marvin": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/marvin.png",
@@ -7569,11 +7503,11 @@
    "feed": "https://marvinrivista.it/index.php/feed/"
   },
   "medusa": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "menabo": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/menabo.png",
@@ -7584,7 +7518,7 @@
    "esito": "senza-date"
   },
   "metamorphosis": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/metamorphosis.webp",
@@ -7659,7 +7593,7 @@
    "feed": "https://metamorphosisrivista.com/feed/"
   },
   "metatron": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/metatron.webp",
@@ -7741,7 +7675,7 @@
    "feed": "https://metatron7772.wordpress.com/feed/"
   },
   "micorrize": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/micorrize.jpg",
@@ -7825,7 +7759,7 @@
    "feed": "https://www.micorrizelitlab.it/feed/"
   },
   "minima-moralia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://minimaetmoralia.it/",
    "logo": {
@@ -7903,12 +7837,12 @@
     "wordpress": "2026-12-22T08:30:18Z",
     "feed": "2026-12-22T08:30:18Z",
     "sitemap": "2017-07-02T09:15:18Z",
-    "homepage": "2026-12-23T18:37:59Z"
+    "homepage": "2026-12-22T12:00:00Z"
    },
    "feed": "https://minimaetmoralia.it/feed/"
   },
   "mirino": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/mirino.webp",
@@ -7982,7 +7916,7 @@
    "feed": "https://mirinolitblog.wordpress.com/feed/"
   },
   "mondo-o-niente": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/mondo-o-niente.jpg",
@@ -8066,7 +8000,7 @@
    "feed": "https://www.ilmondooniente.it/feed/"
   },
   "morel": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/morel.png",
@@ -8151,7 +8085,7 @@
    "feed": "https://www.vocidallisola.it/feed/"
   },
   "morte-per-acqua": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/morte-per-acqua.webp",
@@ -8228,14 +8162,14 @@
    "feed": "https://lamorteperacqua.wordpress.com/feed/"
   },
   "mosse-di-seppia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 0,
    "esito": "dominio-inesistente",
    "errore": "[Errno -2] Name or service not known",
    "ko_dal": "2026-12-14T12:03:19Z"
   },
   "multiperso": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/multiperso.webp",
@@ -8318,7 +8252,7 @@
    "feed": "https://multiperso.wordpress.com/feed/"
   },
   "muse-inquiete": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-14T11:45:35Z",
    "piattaforma": "wordpress",
@@ -8398,7 +8332,7 @@
    "feed": "https://lemuseinquiete.it/feed/"
   },
   "nabu": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/nabu.webp",
@@ -8482,14 +8416,14 @@
    "feed": "https://nabustorie.art/feed/"
   },
   "nadja": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wix",
    "esito": "senza-date"
   },
   "narrandom": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/narrandom.png",
@@ -8498,13 +8432,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-18T07:56:00Z",
+    "data": "2026-12-25T08:04:00Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Carapace",
-    "link": "https://www.narrandom.it/2026/12/18/carapace/"
+    "titolo": "La Uaz",
+    "link": "https://www.narrandom.it/2026/12/25/la-uaz/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T08:04:00Z",
+     "titolo": "La Uaz",
+     "link": "https://www.narrandom.it/2026/12/25/la-uaz/",
+     "estratto": "Apro uno spicchio di portiera della UAZ e la puzza di muffa mi dà un calcio in petto: due passi indietro, un conato. È stata",
+     "autore": "NarratoreRandom"
+    },
     {
      "data": "2026-12-18T07:56:00Z",
      "titolo": "Carapace",
@@ -8553,26 +8494,19 @@
      "link": "https://www.narrandom.it/2026/11/13/coraggio-e-promesse/",
      "estratto": "Sgusciate dentro allo studio, chiudete la porta a chiave. La crestina bianca di Miss White è tutta storta; il diadema di Mrs. Scarlett rimanda bagliori",
      "autore": "NarratoreRandom"
-    },
-    {
-     "data": "2026-11-06T08:00:00Z",
-     "titolo": "La Menorah di Dresda",
-     "link": "https://www.narrandom.it/2026/11/06/la-menorah-di-dresda/",
-     "estratto": "Alle sei di un mattino di marzo, il custode piombò nell’ufficio del caporale delle SS in servizio.C’era un morto, aveva detto, riverso tra due scaffali",
-     "autore": "NarratoreRandom"
     }
    ],
-   "n90": 14,
+   "n90": 15,
    "segnali": {
-    "wordpress": "2026-12-18T07:56:00Z",
-    "feed": "2026-12-18T07:56:00Z",
-    "sitemap": "2026-11-29T22:01:39Z",
-    "homepage": "2026-12-18T12:00:00Z"
+    "wordpress": "2026-12-25T08:04:00Z",
+    "feed": "2026-12-25T08:04:00Z",
+    "sitemap": "2026-11-29T22:07:55Z",
+    "homepage": "2026-12-25T12:00:00Z"
    },
    "feed": "https://www.narrandom.it/feed/"
   },
   "nazione-indiana": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/nazione-indiana.png",
@@ -8581,13 +8515,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T06:00:46Z",
+    "data": "2026-12-25T06:00:37Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Il Natale di Ovllá e Cissat",
-    "link": "https://www.nazioneindiana.com/2026/12/24/il-natale-di-ovlla-e-cissat/"
+    "titolo": "Un Natale gentile",
+    "link": "https://www.nazioneindiana.com/2026/12/25/la-gentilezza/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T06:00:37Z",
+     "titolo": "Un Natale gentile",
+     "link": "https://www.nazioneindiana.com/2026/12/25/la-gentilezza/",
+     "estratto": "di Antonio Sparzani A Milano, quartiere Isola, c’è la via Volturno: quelli abbastanza anzianotti ricorderanno che, millenni fa, c’era la sede del P.C.I., do you remember P.C.I. ? Nebbioso è il passato. La mattina dello scorso sabato 31 ottobre, Halloween non c’entra niente per fortuna, arrivavo a…",
+     "autore": "antonio sparzani"
+    },
     {
      "data": "2026-12-24T06:00:46Z",
      "titolo": "Il Natale di Ovllá e Cissat",
@@ -8636,26 +8577,19 @@
      "link": "https://www.nazioneindiana.com/2026/12/19/fortini-barthes-scrittura-lettura-traduzione-allombra-di-unamicizia/",
      "estratto": "di Toni D’Angela Nella Prefazione del 1973 alla raccolta di saggi Dieci inverni pubblicata nel 1957, Franco Fortini osserva, analogamente a Roland Barthes, che la scrittura è sempre ambigua, comporta convenzioni e segni che non dipendono dal controllo del soggetto, nemmeno di quello che assume la…",
      "autore": "silvia contarini"
-    },
-    {
-     "data": "2026-12-18T06:00:07Z",
-     "titolo": "Scoprire o curare? Clarice Lispector giornalista d’eccezione",
-     "link": "https://www.nazioneindiana.com/2026/12/18/scoprire-o-curare-clarice-lispector-giornalista-deccezione/",
-     "estratto": "di Lisa Ginzburg Nonostante la curiosa scelta del titolo e una immagine di copertina quella anche di discutibile attinenza, Adelphi ritraduce le cronache giornalistiche di Clarice Lispector, già (secondo una selezione un poco diversa) pubblicate da La Tartaruga nel 2001.",
-     "autore": "lisa ginzburg"
     }
    ],
-   "n90": 107,
+   "n90": 106,
    "segnali": {
-    "wordpress": "2026-12-24T06:00:46Z",
-    "feed": "2026-12-24T06:00:46Z",
+    "wordpress": "2026-12-25T06:00:37Z",
+    "feed": "2026-12-25T06:00:37Z",
     "sitemap": "2008-12-08T11:45:53Z",
-    "homepage": "2026-12-24T12:00:00Z"
+    "homepage": "2026-12-25T12:00:00Z"
    },
    "feed": "https://www.nazioneindiana.com/feed/"
   },
   "neobar": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/neobar.webp",
@@ -8733,13 +8667,13 @@
    "n90_min": true,
    "segnali": {
     "feed": "2026-12-24T04:34:00Z",
-    "sitemap": "2026-12-24T07:37:50Z",
+    "sitemap": "2026-12-24T22:19:07Z",
     "homepage": "2026-12-24T12:00:00Z"
    },
    "feed": "https://neobar.org/feed/"
   },
   "neutopia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/neutopia.png",
@@ -8760,7 +8694,7 @@
    }
   },
   "nido-di-gazza": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/nido-di-gazza.png",
@@ -8781,7 +8715,7 @@
    }
   },
   "niederngasse": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/niederngasse.gif",
@@ -8858,7 +8792,7 @@
    "feed": "https://niederngasse.it/feed"
   },
   "not": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/not.png",
@@ -8933,7 +8867,7 @@
    "feed": "https://not.neroeditions.com/feed/"
   },
   "nuova-carne": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/nuova-carne.png",
@@ -9010,7 +8944,7 @@
    "feed": "https://www.lanuovacarne.it/feed/"
   },
   "nuovi-argomenti": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "http://www.nuoviargomenti.net/",
    "logo": {
@@ -9098,7 +9032,7 @@
    "feed": "http://www.nuoviargomenti.net/feed/"
   },
   "oblique": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/oblique.png",
@@ -9117,11 +9051,11 @@
    }
   },
   "offline": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "ombra-parole": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wordpress",
@@ -9204,7 +9138,7 @@
    "feed": "https://lombradelleparole.wordpress.com/feed/"
   },
   "ospite-ingrato": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/ospite-ingrato.jpg",
@@ -9288,13 +9222,13 @@
    "feed": "https://www.ospiteingrato.unisi.it/feed/"
   },
   "palin": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "esito": "senza-date"
   },
   "pane-scorpioni": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/pane-scorpioni.png",
@@ -9360,7 +9294,7 @@
    "feed": "https://www.panescorpioni.it/?format=feed&type=rss"
   },
   "pangea": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/pangea.png",
@@ -9437,7 +9371,7 @@
    "feed": "https://www.pangea.news/feed/"
   },
   "paradiso-orchi": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata",
    "logo": {
     "file": "assets/loghi/paradiso-orchi.png",
@@ -9445,7 +9379,7 @@
    }
   },
   "parole-e-cose": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/parole-e-cose.webp",
@@ -9520,7 +9454,7 @@
      "autore": "Francesco Lauria"
     }
    ],
-   "n90": 93,
+   "n90": 92,
    "segnali": {
     "wordpress": "2026-12-24T09:15:42Z",
     "feed": "2026-12-24T09:15:42Z",
@@ -9530,7 +9464,7 @@
    "feed": "https://www.leparoleelecose.it/feed/"
   },
   "pastrengo": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://www.pastrengolit.com/",
    "logo": {
@@ -9616,7 +9550,7 @@
    "feed": "https://www.pastrengolit.com/feed/"
   },
   "pelagos": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/pelagos.jpg",
@@ -9701,7 +9635,7 @@
    "feed": "https://www.pelagosletteratura.it/feed/"
   },
   "perigeion": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/perigeion.webp",
@@ -9784,7 +9718,7 @@
    "feed": "https://perigeion.wordpress.com/feed/"
   },
   "pickwick": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://www.ilpickwick.it/",
    "logo": {
@@ -9805,7 +9739,7 @@
    }
   },
   "piegami": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/piegami.png",
@@ -9890,7 +9824,7 @@
    "feed": "https://www.rivistapiegami.it/feed/"
   },
   "poesia-crocetti": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/poesia-crocetti.png",
@@ -9929,7 +9863,7 @@
    "feed": "https://www.crocettieditore.it/feed/"
   },
   "poesia-in-rete": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wordpress",
@@ -9987,7 +9921,7 @@
    "feed": "https://poesiainrete.com/feed/"
   },
   "poesia-nostro-tempo": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/poesia-nostro-tempo.png",
@@ -10065,12 +9999,12 @@
     "wordpress": "2026-12-24T08:37:55Z",
     "feed": "2026-12-24T08:37:55Z",
     "sitemap": "2026-05-15T08:30:15Z",
-    "homepage": "2026-12-23T08:26:32Z"
+    "homepage": "2026-12-24T08:37:55Z"
    },
    "feed": "https://www.poesiadelnostrotempo.it/feed/"
   },
   "poesia-ultracontemporanea": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/poesia-ultracontemporanea.webp",
@@ -10081,13 +10015,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T06:00:00Z",
+    "data": "2026-12-25T06:00:00Z",
     "fonte": "feed",
     "certezza": "alta",
-    "titolo": "Sebastiano Satta, Vespro di Natale",
-    "link": "https://poesiaultracontemporanea.wordpress.com/2026/12/24/sebastiano-satta-vespro-di-natale/"
+    "titolo": "Sonia Caporossi, Christmas trees",
+    "link": "https://poesiaultracontemporanea.wordpress.com/2026/12/25/sonia-caporossi-christmas-trees/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T06:00:00Z",
+     "titolo": "Sonia Caporossi, Christmas trees",
+     "link": "https://poesiaultracontemporanea.wordpress.com/2026/12/25/sonia-caporossi-christmas-trees/",
+     "autore": "Sonia Caporossi",
+     "estratto": "(Sonia Caporossi, Christmas trees , digital art, 2013)"
+    },
     {
      "data": "2026-12-24T06:00:00Z",
      "titolo": "Sebastiano Satta, Vespro di Natale",
@@ -10136,26 +10077,19 @@
      "link": "https://poesiaultracontemporanea.wordpress.com/2026/12/16/riccardo-mazzamuto-occulto-tribunale-del-supremo-potere/",
      "autore": "Sonia Caporossi",
      "estratto": "occulto tribunale / del supremo potere io sono da sempre dio anche prima della gran luceparlo dentro al riposo di tutto l’universonon ho un corpo / carne / un nome né tempoeppure reggo il mondo nella mia ruota eterna sono dio che cammina da solo nella melmache ho creato la terra e tutti i vostri …"
-    },
-    {
-     "data": "2026-12-15T06:00:00Z",
-     "titolo": "Giansalvo Pio Fortunato, Ed esiste una grazia sovrumana",
-     "link": "https://poesiaultracontemporanea.wordpress.com/2026/12/15/giansalvo-pio-fortunato-ed-esiste-una-grazia-sovrumana/",
-     "autore": "Sonia Caporossi",
-     "estratto": "Ed esiste una grazia sovrumanaad irrigidire il sorrisodi chi adatta la luce alla preghiera:la mia è questione di ombra nana,ma onnipresente. O rassegnazionead un involucro di camelie,ad un rudere che piazza gli scalinial contrario – sulla porta.L’entusiasmo rassegna un punto fermo:cerca e trova…"
     }
    ],
    "n90": 10,
    "n90_min": true,
    "segnali": {
-    "feed": "2026-12-24T06:00:00Z",
-    "sitemap": "2026-12-20T18:56:35Z",
-    "homepage": "2026-12-24T12:00:00Z"
+    "feed": "2026-12-25T06:00:00Z",
+    "sitemap": "2026-12-24T18:15:21Z",
+    "homepage": "2026-12-25T12:00:00Z"
    },
    "feed": "https://poesiaultracontemporanea.wordpress.com/feed/"
   },
   "poetarum-silva": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/poetarum-silva.webp",
@@ -10240,7 +10174,7 @@
    "feed": "https://poetarumsilva.com/feed/"
   },
   "poeti-vivi": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/poeti-vivi.jpg",
@@ -10322,7 +10256,7 @@
    "feed": "https://ipoetisonovivi.com/feed/"
   },
   "poiein": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wordpress",
@@ -10401,7 +10335,7 @@
    "feed": "https://www.poiein.it/wp/feed/"
   },
   "polisemie": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://polisemie.warwick.ac.uk/index.php/polisemie",
    "logo": {
@@ -10483,11 +10417,11 @@
    "feed": "https://polisemie.warwick.ac.uk/index.php/polisemie/gateway/plugin/WebFeedGatewayPlugin/atom"
   },
   "postfazioni": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "potlatch": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://potlatch.it/",
    "logo_tentato": "2026-12-24T14:51:43Z",
@@ -10566,7 +10500,7 @@
    "feed": "https://potlatch.it/feed/"
   },
   "primo-amore": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/primo-amore.png",
@@ -10646,12 +10580,12 @@
     "wordpress": "2026-12-24T11:54:43Z",
     "feed": "2026-12-24T11:54:43Z",
     "sitemap": "2021-09-20T09:02:21Z",
-    "homepage": "2026-12-13T12:00:00Z"
+    "homepage": "2026-12-24T12:00:00Z"
    },
    "feed": "https://www.ilprimoamore.com/feed/"
   },
   "proeliolab": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/proeliolab.png",
@@ -10736,7 +10670,7 @@
    "feed": "https://fmontonati.com/feed/"
   },
   "provocazione": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/provocazione.png",
@@ -10755,7 +10689,7 @@
    }
   },
   "pulp-libri": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/pulp-libri.png",
@@ -10766,13 +10700,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T14:19:32Z",
+    "data": "2026-12-25T05:00:27Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Thierry Van Hasselt / San Nicola non perdona",
-    "link": "https://www.pulplibri.it/thierry-van-hasselt-san-nicola-non-perdona/"
+    "titolo": "Natale & Natale / Rosie Dickins, Il pop-up perfetto / Emma Dodd, Un regalo anche per Babbo Natale",
+    "link": "https://www.pulplibri.it/rosie-dickins-il-pop-up-perfetto-per-natale/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T05:00:27Z",
+     "titolo": "Natale & Natale / Rosie Dickins, Il pop-up perfetto / Emma Dodd, Un regalo anche per Babbo Natale",
+     "link": "https://www.pulplibri.it/rosie-dickins-il-pop-up-perfetto-per-natale/",
+     "estratto": "Una festa, un regalo, un sogno. O forse no. La casa della piccola Clara si riempie di ospiti la sera della Vigilia di Natale ma un dono in particolare attira la sua attenzione. Pensando al periodo delle feste tra le fiabe che per prime vengono alla mente c’è Schiaccianoci e il re dei topi di",
+     "autore": "Valentina Marcoli"
+    },
     {
      "data": "2026-12-24T14:19:32Z",
      "titolo": "Thierry Van Hasselt / San Nicola non perdona",
@@ -10820,30 +10761,23 @@
      "link": "https://www.pulplibri.it/virginia-loveling-gotico-intimo/",
      "estratto": "Ci sono libri che, pur essendo stati scritti più di un secolo fa, riescono a parlare al presente con una forza sorprendente. Un dono fatale di Virginia Loveling è uno di questi. Al centro della storia ci sono le sorelle Santander: Marie, trent’anni, dedita alla cura dei malati e non particolarmente…",
      "autore": "Roberta Cospito"
-    },
-    {
-     "data": "2026-12-20T05:00:12Z",
-     "titolo": "Bartolo Cattafi / Attenzione, questo è un classico",
-     "link": "https://www.pulplibri.it/bartolo-cattafi-attenzione-questo-e-un-classico/",
-     "estratto": "Quest’uscita di fine anno nello Specchio Mondadori riporta alla natura specifica della poesia italiana (troppo spesso attenta a elementi anomali che richiamano lettori superficiali e “socialmente inutili”) l’intera produzione poetica di Bartolomeo Cattafi, detto Bartolo: opera che possiamo…",
-     "autore": "Elio Grasso"
     }
    ],
    "n90": 120,
    "segnali": {
-    "wordpress": "2026-12-24T14:19:32Z",
-    "feed": "2026-12-24T14:19:32Z",
-    "sitemap": "2026-12-24T12:00:13Z",
-    "homepage": "2026-12-23T12:00:00Z"
+    "wordpress": "2026-12-25T05:00:27Z",
+    "feed": "2026-12-25T05:00:27Z",
+    "sitemap": "2026-12-25T07:17:27Z",
+    "homepage": "2026-12-24T14:19:32Z"
    },
    "feed": "https://www.pulplibri.it/feed/"
   },
   "pulpette": {
-   "controllato": "2026-12-24T14:51:43Z",
-   "http": 200,
-   "logo_tentato": "2026-12-24T11:52:48Z",
-   "piattaforma": "blogger",
-   "esito": "ok",
+   "controllato": "2026-12-25T14:47:22Z",
+   "http": 399,
+   "esito": "redirect-esterno",
+   "redirect_verso": "https://www.google.com/sorry/index?continue=https://pulpetterivista.blogspot.com/&q=EgSGiirQGK2FutkGIi0dJIOc0k6n2VhR2SrcHI2xWQnP4ScoAtaxVl37GsW_DxiTVm8goEq_0974uDoyAnJSWgFDYKuU9cnd366ydQ",
+   "ko_dal": "2026-12-25T14:47:22Z",
    "ultimo": {
     "data": "2024-12-15T11:23:00Z",
     "fonte": "feed",
@@ -10851,74 +10785,10 @@
     "titolo": "Presentazione ultimo numero di Pulpette",
     "link": "https://pulpetterivista.blogspot.com/2024/12/presentazione-ultimo-numero-di-pulpette.html"
    },
-   "recenti": [
-    {
-     "data": "2024-12-15T11:23:00Z",
-     "titolo": "Presentazione ultimo numero di Pulpette",
-     "link": "https://pulpetterivista.blogspot.com/2024/12/presentazione-ultimo-numero-di-pulpette.html",
-     "autore": "Pulpette - Rivista di racconti pulp & altre frattaglie",
-     "estratto": "Prima o poi doveva succedere. Ed è successo. Giovedì 19 dicembre , in via Rivocati 63 , presso la sede di Coessenza , daremo addio a Pulpette - Rivista di racconti pulp & altre frattaglie . Dal numero 0 al numero 4 abbiamo concluso il nostro ciclo di pubblicazioni di cinque volumi, cinque raccolte…"
-    },
-    {
-     "data": "2024-08-05T08:22:00Z",
-     "titolo": "L'ultima pulpetta",
-     "link": "https://pulpetterivista.blogspot.com/2024/08/lultima-pulpetta.html",
-     "autore": "Pulpette - Rivista di racconti pulp & altre frattaglie",
-     "estratto": "Avremo tempo e modo per salutarci, ma intanto eccovi, con ufficialità, la notizia: Pulpette si conclude col prossimo numero in uscita, il volume 4. Avendo iniziato il conteggio dal numero 0, i volumi pubblicati sono nel complesso 5. Nel prossimo mese, la nuova e ultima uscita sarà disponibile sul…"
-    },
-    {
-     "data": "2024-03-18T09:30:00Z",
-     "titolo": "Abisso - Un racconto di Claudio Santoro",
-     "link": "https://pulpetterivista.blogspot.com/2024/03/abisso-un-racconto-di-claudio-santoro.html",
-     "autore": "Pulpette - Rivista di racconti pulp & altre frattaglie",
-     "estratto": "Un’aggressione. Qualcuno aveva staccato il gas. I termosifoni erano freddi e le lampadine spente. Forse per sempre. O finché qualcuno non sarebbe tornato ad abitare lì. Faceva molto freddo. Poi c’era quella parola incisa con un coltello sul tavolino di plastica nella veranda. Anche se in quel…"
-    },
-    {
-     "data": "2024-03-11T09:00:00Z",
-     "titolo": "I nani di Biancaneve - Un racconto di Savina Tamborini",
-     "link": "https://pulpetterivista.blogspot.com/2024/03/i-nani-di-biancaneve-un-racconto-di.html",
-     "autore": "Pulpette - Rivista di racconti pulp & altre frattaglie",
-     "estratto": "C’era una volta madame Duplan, una vecchia vedova che viveva poco fuori Bordeaux. La sua dimora era un rudere di pietra con un giardino disordinato e inselvatichito. Il marito l’aveva lasciata nel sonno e lei se ne era accorta soltanto al tardo mattino quando, appena sveglia, si era girata per…"
-    },
-    {
-     "data": "2023-09-18T08:30:00Z",
-     "titolo": "Amanda - Un racconto di Apolae",
-     "link": "https://pulpetterivista.blogspot.com/2023/09/amanda-un-racconto-di-apolae.html",
-     "autore": "Pulpette - Rivista di racconti pulp & altre frattaglie",
-     "estratto": "Avviso: il racconto, così come i toponimi indicati nella storia, appartengono al mondo creato dal videogioco Fallout * Eccone un altro. Svuoto il caricatore nello stomaco del predone che pensava di prendermi di sorpresa sulle scale, ora un colabudella crivellato che annaffia l'asfalto con deboli…"
-    },
-    {
-     "data": "2023-09-10T14:14:00Z",
-     "titolo": "Recensioni e segnalazioni",
-     "link": "https://pulpetterivista.blogspot.com/2023/09/recensioni-e-segnalazioni.html",
-     "autore": "Pulpette - Rivista di racconti pulp & altre frattaglie",
-     "estratto": "Pulpettomani e pulpettoidi, questo post prende vita per forza delle vostre (tante) richieste in merito alla questione recensioni. Ci chiedete, sin dal primo numero (cioè il numero 0) se potete inviarci i vostri libri da far recensire sulle nostre pagine maligne, nella cui cellulosa è racchiuso il…"
-    },
-    {
-     "data": "2023-08-28T09:52:00Z",
-     "titolo": "Pulpette di fine estate",
-     "link": "https://pulpetterivista.blogspot.com/2023/08/pulpette-di-fine-estate.html",
-     "autore": "Pulpette - Rivista di racconti pulp & altre frattaglie",
-     "estratto": "In questa estate calda, rovente e foriera di nuovi orrori a venire, Pulpette ha avuto il piacere d'essere stata invitata a parlare di sé (e lo sapete quanto ci piaccia parlare di noi, vecchie pulpette narcisiste!) in due belle occasioni di confronto. Il 23 agosto abbiamo parlato a Celico, ospiti…"
-    },
-    {
-     "data": "2023-07-31T08:00:00Z",
-     "titolo": "Nuova call per scrittori e disegnatori e relative Norme Redazionali",
-     "link": "https://pulpetterivista.blogspot.com/2023/07/nuova-call-per-scrittori-e-disegnatori.html",
-     "autore": "Pulpette - Rivista di racconti pulp & altre frattaglie",
-     "estratto": "Carissimi autori, aspiranti pulpescrittori, da oggi parte la call al nuovo numero di Pulpette, - la rivista che prediligete perché in lei avete riconosciuto le marce, inconsce affinità elettive che ci uniscono - e abbiamo deciso di fornirvi dei semplici punti relativi alle norme redazionali da…"
-    }
-   ],
-   "n90": 0,
-   "segnali": {
-    "feed": "2024-12-15T11:23:00Z",
-    "sitemap": "2024-12-15T11:23:25Z",
-    "homepage": "2024-08-05T08:22:00Z"
-   },
-   "feed": "https://pulpetterivista.blogspot.com/feeds/posts/default"
+   "ultimo_da_controllo_precedente": true
   },
   "quaerere": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/quaerere.webp",
@@ -11001,11 +10871,11 @@
    "feed": "https://quaerere.it/feed/"
   },
   "quarta-corda": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "racconticon": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/racconticon.png",
@@ -11078,17 +10948,17 @@
      "autore": "Henri Bergson (3)"
     }
    ],
-   "n90": 93,
+   "n90": 92,
    "segnali": {
     "wordpress": "2026-12-24T13:14:18Z",
     "feed": "2026-12-24T13:14:18Z",
     "sitemap": "2026-12-23T14:02:34Z",
-    "homepage": "2026-12-23T12:00:00Z"
+    "homepage": "2026-12-24T12:00:00Z"
    },
    "feed": "https://www.racconticon.it/feed/"
   },
   "radura-poetica": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/radura-poetica.webp",
@@ -11100,7 +10970,7 @@
    "esito": "ok",
    "ultimo": {
     "data": "2026-12-24T11:37:36Z",
-    "fonte": "feed",
+    "fonte": "wordpress",
     "certezza": "alta",
     "titolo": "Ci sono luci nella Radura… poesie per Natale",
     "link": "https://radurapoetica.com/2026/12/24/ci-sono-luci-nella-radura-poesie-per-natale/"
@@ -11157,15 +11027,15 @@
    ],
    "n90": 21,
    "segnali": {
-    "wordpress": "2026-12-16T11:00:00Z",
+    "wordpress": "2026-12-24T11:37:36Z",
     "feed": "2026-12-24T11:37:36Z",
-    "sitemap": "2026-12-14T17:38:13Z",
+    "sitemap": "2026-12-24T11:37:38Z",
     "homepage": "2026-12-24T12:00:00Z"
    },
    "feed": "https://radurapoetica.com/feed/"
   },
   "ratpark": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/ratpark.png",
@@ -11248,7 +11118,7 @@
    "feed": "https://www.ratparkmagazine.com/feed/"
   },
   "retabloid": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "esito": "ok",
@@ -11262,14 +11132,14 @@
    }
   },
   "risme": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wix",
    "esito": "senza-date"
   },
   "rossocorpolingua": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "url_finale": "https://rossocorpolingua.it/",
    "logo_tentato": "2026-12-24T14:51:43Z",
@@ -11301,7 +11171,7 @@
    "feed": "https://rossocorpolingua.it/rss.xml"
   },
   "salmace": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/salmace.png",
@@ -11382,7 +11252,7 @@
    "feed": "https://salmacerivista.wordpress.com/feed/"
   },
   "salmuria": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/salmuria.png",
@@ -11463,7 +11333,7 @@
    "feed": "https://salmuria.it/feed/"
   },
   "satisfiction": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/satisfiction.png",
@@ -11548,7 +11418,7 @@
    "feed": "https://www.satisfiction.eu/feed/"
   },
   "scomoda": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/scomoda.webp",
@@ -11637,7 +11507,7 @@
    "feed": "https://scomodarivista.com/feed/"
   },
   "senzaudio": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/senzaudio.ico",
@@ -11712,7 +11582,7 @@
    "feed": "https://senzaudio.it/feed/"
   },
   "smezziamo": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/smezziamo.png",
@@ -11789,7 +11659,7 @@
    "feed": "https://www.smezziamo.it/feed/"
   },
   "snaporaz": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/snaporaz.png",
@@ -11798,13 +11668,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-23T23:58:29Z",
+    "data": "2026-12-25T00:21:21Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Il dono come arte di esistere",
-    "link": "https://www.snaporaz.online/il-dono-come-arte-di-esistere/"
+    "titolo": "Due pose",
+    "link": "https://www.snaporaz.online/due-pose/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T00:21:21Z",
+     "titolo": "Due pose",
+     "link": "https://www.snaporaz.online/due-pose/",
+     "estratto": "A Roma la colazione all’aperto era piacevole anche a dicembre. Con ogni probabilità l’Immacolata, Natale e perfino Capodanno sarebbero stati assolati. – Non ti girare, – disse lei. Mi girai. – Quello col cappotto. Aveva il naso lungo, i capelli neri schiacciati da una parte. Sul grande schermo mi…",
+     "autore": "Luca Ricci"
+    },
     {
      "data": "2026-12-23T23:58:29Z",
      "titolo": "Il dono come arte di esistere",
@@ -11853,26 +11730,19 @@
      "link": "https://www.snaporaz.online/la-vita-quotidiana-allepoca-della-superficialita-di-campo/",
      "estratto": "Se nelle ultime settimane vi è capitato di guardare un film su una qualsiasi piattaforma streaming non sarete riusciti a sfuggire ai trailer – è impossibile – e saprete di cosa sto parlando: The Gilded Age, la serie dell’ideatore di Downton Abbey giunta alla sua quarta stagione. Spinto oltre che…",
      "autore": "Ernesto Aloia"
-    },
-    {
-     "data": "2026-12-15T23:17:24Z",
-     "titolo": "Letteratura vietata ai minori",
-     "link": "https://www.snaporaz.online/letteratura-vietata-ai-minori/",
-     "estratto": "C’erano una volta nella letteratura italiana del Novecento quelli che, con formula sbrigativa ma azzeccata, si chiamavano “i minori”: scrittori e scrittrici diversissimi, tutti prosatori (essendo la poesia una scrittura per antonomasia, da almeno trent’anni, “minore”), senza nulla in comune per…",
-     "autore": "Lorenzo Marchese"
     }
    ],
    "n90": 83,
    "segnali": {
-    "wordpress": "2026-12-23T23:58:29Z",
-    "feed": "2026-12-23T23:58:29Z",
-    "sitemap": "2026-12-23T23:59:34Z",
+    "wordpress": "2026-12-25T00:21:21Z",
+    "feed": "2026-12-25T00:21:21Z",
+    "sitemap": "2026-12-25T08:57:12Z",
     "homepage": "2022-07-04T12:00:00Z"
    },
    "feed": "https://www.snaporaz.online/feed/"
   },
   "sovrapposizioni": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/sovrapposizioni.webp",
@@ -11892,7 +11762,7 @@
    }
   },
   "spaghetti-writers": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/spaghetti-writers.png",
@@ -11967,7 +11837,7 @@
    }
   },
   "spazinclusi": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/spazinclusi.png",
@@ -12051,7 +11921,7 @@
    "feed": "http://www.spazinclusi.org/feed/"
   },
   "spazio-letterario": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/spazio-letterario.webp",
@@ -12128,7 +11998,7 @@
    "feed": "https://www.lospazioletterario.it/feed/"
   },
   "specularia": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/specularia.webp",
@@ -12186,7 +12056,7 @@
    "feed": "https://speculariarivista.com/feed/"
   },
   "split": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/split.webp",
@@ -12206,7 +12076,7 @@
    }
   },
   "spore": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/spore.webp",
@@ -12282,7 +12152,7 @@
    "feed": "https://sporerivista.wordpress.com/feed/"
   },
   "squadernauti": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/squadernauti.jpg",
@@ -12303,7 +12173,7 @@
      "titolo": "Lettori, amici",
      "link": "https://squadernauti.wordpress.com/2024/12/16/lettori-amici/",
      "autore": "giodiesis",
-     "estratto": ", oggi Squadernauti chiude. O meglio, da oggi non pubblicheremo più nuovi articoli. Termina un percorso iniziato il 31 maggio 2014: più di dieci anni in cui abbiamo provato a fare esercizio di passione e rigore, convinti come eravamo – e come siamo – che la letteratura possa, anzi debba, abitare … …"
+     "estratto": ", oggi Squadernauti chiude. O meglio, da oggi non pubblicheremo più nuovi articoli. Termina un percorso iniziato il 31 maggio 2014: più di dieci anni in cui abbiamo provato a fare esercizio di passione e rigore, convinti come eravamo – e come siamo – che la letteratura possa, anzi debba, abitare"
     },
     {
      "data": "2024-12-09T08:00:08Z",
@@ -12364,7 +12234,7 @@
    "feed": "https://squadernauti.wordpress.com/feed/"
   },
   "stanca": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/stanca.png",
@@ -12437,7 +12307,7 @@
      "estratto": "Ho un problema molto serio con la fotofobia. Da quando il mondo si è affidato massicciamente all’illuminazione a led, la notte è diventata una tortura, al pari di quella dei cervi e delle lepri che rimangono immobilizzati sulla strada quando vengono abbagliati. Vivo di immagini residue causate dal…"
     }
    ],
-   "n90": 30,
+   "n90": 29,
    "segnali": {
     "wordpress": "2026-12-18T10:23:21Z",
     "feed": "2026-12-18T10:23:21Z"
@@ -12445,7 +12315,7 @@
    "feed": "https://rivistastanca.com/feed/"
   },
   "stanza-251": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/stanza-251.webp",
@@ -12465,7 +12335,7 @@
    }
   },
   "studio": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/studio.png",
@@ -12476,13 +12346,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-23T14:40:03Z",
+    "data": "2026-12-25T08:42:20Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "I migliori libri del 2026",
-    "link": "https://www.rivistastudio.com/migliori-libri-2026/"
+    "titolo": "I migliori film e serie tv del 2026",
+    "link": "https://www.rivistastudio.com/migliori-film-serie-tv-2026/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T08:42:20Z",
+     "titolo": "I migliori film e serie tv del 2026",
+     "link": "https://www.rivistastudio.com/migliori-film-serie-tv-2026/",
+     "estratto": "Non abbiamo qui alcuna pretesa di esaustività n rappresentatività, nessuno che nel 2026 si mette a fare la lista delle migliori uscite dell’anno dovrebbe avercela, qualsiasi lista faccia, dalle arti alla cancelleria. Il rapporto con gli schermi si è fatto difficilissimo in questi anni, e ovviamente…",
+     "autore": "studioadmin"
+    },
     {
      "data": "2026-12-23T14:40:03Z",
      "titolo": "I migliori libri del 2026",
@@ -12531,26 +12408,19 @@
      "link": "https://www.rivistastudio.com/cappella-sistina-patina-bianca-affreschi-giudizio-universale/",
      "estratto": "Una sottile velatura biancastra, questa volta visibile a occhio nudo, è comparsa sulle pareti della Cappella Sistina, sul lato opposto al Giudizio universale di Michelangelo, come racconta ARTnews. A notarla, secondo quanto riportato da Il Messaggero e ripreso da Exibart, è stata prima una guida…",
      "autore": "studioadmin"
-    },
-    {
-     "data": "2026-12-22T09:08:58Z",
-     "titolo": "Un’iniziativa di cittadini chiede all’Unione europea di smettere di considerare gli ecosistemi come proprietà e di riconoscerli invece come soggetti giuridici, ",
-     "link": "https://www.rivistastudio.com/rights-for-nature-diritti-della-natura-iniziativa-cittadini-europei/",
-     "estratto": "Un fiume inquinato che porta in tribunale chi lo avvelena, una foresta che si difende da chi la taglia. È questa l’idea al centro di Rights for Nature, l’Iniziativa dei cittadini europei che chiede all’Unione di riconoscere gli ecosistemi come titolari di diritti e non più come semplici proprietà…",
-     "autore": "studioadmin"
     }
    ],
-   "n90": 537,
+   "n90": 533,
    "segnali": {
-    "wordpress": "2026-12-23T14:40:03Z",
-    "feed": "2026-12-23T14:40:03Z",
+    "wordpress": "2026-12-25T08:42:20Z",
+    "feed": "2026-12-25T08:42:20Z",
     "sitemap": "2015-06-18T15:32:33Z",
     "homepage": "2011-03-21T11:50:43Z"
    },
    "feed": "https://www.rivistastudio.com/feed/"
   },
   "sugarpulp": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/sugarpulp.png",
@@ -12561,73 +12431,79 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-24T12:30:00Z",
+    "data": "2026-12-25T12:30:00Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "David Fincher racconta come è nato CLIFF BOOTH",
-    "link": "https://sugarpulp.it/cliff-booth-david-fincher/"
+    "titolo": "Noseda dirige il Concerto di Capodanno della Fenice",
+    "link": "https://sugarpulp.it/noseda-concerto-di-capodanno-fenice/"
    },
    "recenti": [
+    {
+     "data": "2026-12-25T12:30:00Z",
+     "titolo": "Noseda dirige il Concerto di Capodanno della Fenice",
+     "link": "https://sugarpulp.it/noseda-concerto-di-capodanno-fenice/",
+     "estratto": "Quattro appuntamenti dal 29 dicembre con Asmik Grigorian e Martin Muehle. Il primo gennaio la diretta su Rai 1."
+    },
+    {
+     "data": "2026-12-25T11:30:00Z",
+     "titolo": "MAMMA, HO PERSO L’AEREO e LOVE ACTUALLY in Top 10 Italia",
+     "link": "https://sugarpulp.it/mamma-ho-perso-laereo-love-actually/",
+     "estratto": "I due classici natalizi sono al sesto e settimo posto nella graduatoria italiana di JustWatch del 23 dicembre."
+    },
+    {
+     "data": "2026-12-25T11:09:36Z",
+     "titolo": "Enamul Hoque, a Padova la fotografia incontra la pittura di Hammershøi e Vermeer",
+     "link": "https://sugarpulp.it/enamul-hoque-padova-because-of-hammershoi/",
+     "estratto": "Dal 15 al 29 gennaio 2027 Palazzo Savonarola a Padova rende omaggio al fotografo Enamul Hoque con BECAUSE OF HAMMERSHØI, una mostra dedicata ai suoi ritratti femminili ispirati alla pittura di Vilhelm Hammershøi e Jan Vermeer. Curano l’esposizione Francesca Bottacin e Gianluca Bigi.",
+     "autore": "Sugarpulp Crew"
+    },
+    {
+     "data": "2026-12-25T07:45:00Z",
+     "titolo": "Nei cinema italiani a Natale JUMANJI: OPEN WORLD",
+     "link": "https://sugarpulp.it/jumanji-open-world-cinema-italia/",
+     "estratto": "Jake Kasdan conclude la sua trilogia con un’avventura che riporta le creature del gioco nel mondo reale.",
+     "autore": "Sugarpulp Crew"
+    },
+    {
+     "data": "2026-12-24T16:45:00Z",
+     "titolo": "A Padova 150 artisti per i 15 anni dei BluBordò",
+     "link": "https://sugarpulp.it/padova-blubordo-concerto-natale/",
+     "estratto": "Al Gran Teatro Geox il coro festeggia il proprio anniversario con musicisti, altri cori e cinquanta ballerini.",
+     "autore": "Sugarpulp Crew"
+    },
     {
      "data": "2026-12-24T12:30:00Z",
      "titolo": "David Fincher racconta come è nato CLIFF BOOTH",
      "link": "https://sugarpulp.it/cliff-booth-david-fincher/",
-     "estratto": "Il regista spiega come ha trasformato il copione di Quentin Tarantino e redistribuito le scene destinate a Rick Dalton."
+     "estratto": "Il regista spiega come ha trasformato il copione di Quentin Tarantino e redistribuito le scene destinate a Rick Dalton.",
+     "autore": "Sugarpulp Crew"
     },
     {
      "data": "2026-12-24T12:00:00Z",
      "titolo": "Vicenza celebra Giandomenico Tiepolo con due itinerari",
      "link": "https://sugarpulp.it/vicenza-giandomenico-tiepolo-itinerari/",
-     "estratto": "Il 27 dicembre due visite guidate collegano Villa Valmarana ai Nani, Gallerie d’Italia, Palladio Museum e Palazzo Chiericati."
+     "estratto": "Il 27 dicembre due visite guidate collegano Villa Valmarana ai Nani, Gallerie d’Italia, Palladio Museum e Palazzo Chiericati.",
+     "autore": "Sugarpulp Crew"
     },
     {
      "data": "2026-12-24T11:30:00Z",
      "titolo": "Fondazione Prada esplora l’architettura vivente a Venezia",
      "link": "https://sugarpulp.it/fondazione-prada-architettura-autotectonics-venezia/",
-     "estratto": "John e Julia Frazer ripensano lo spazio costruito come sistema capace di evolversi. Due nuovi prototipi coinvolgeranno direttamente i visitatori."
-    },
-    {
-     "data": "2026-12-24T11:00:00Z",
-     "titolo": "A Padova PEPPERLAND porta YELLOW SUBMARINE in vetrina",
-     "link": "https://sugarpulp.it/padova-pepperland-mostra-samona/",
-     "estratto": "La prima personale di Riccardo Mazzotta dialoga con il mondo fantastico dei Beatles. Le opere si osservano da via Roma."
-    },
-    {
-     "data": "2026-12-24T08:45:00Z",
-     "titolo": "In Italia IL MINISTERO DELL’AMORE sale su JustWatch",
-     "link": "https://sugarpulp.it/il-ministero-dellamore-justwatch-italia/",
-     "estratto": "La commedia con Pif guadagna 838 posizioni nella graduatoria di JustWatch del 23 dicembre e raggiunge il quarto posto."
-    },
-    {
-     "data": "2026-12-24T08:15:00Z",
-     "titolo": "RAY GUNN sul podio italiano di JustWatch",
-     "link": "https://sugarpulp.it/ray-gunn-justwatch-italia/",
-     "estratto": "Il noir animato guadagna 211 posizioni il 23 dicembre. Brad Bird racconta i lunghi anni trascorsi a cercare di realizzarlo."
-    },
-    {
-     "data": "2026-12-24T07:45:00Z",
-     "titolo": "Su Netflix l’ultima stagione di EMILY IN PARIS",
-     "link": "https://sugarpulp.it/emily-in-paris-ultima-stagione/",
-     "estratto": "La sesta stagione porta Emily fra Grecia, Monaco e Parigi. Dieci episodi per chiudere la storia iniziata nel 2020."
-    },
-    {
-     "data": "2026-12-23T19:45:00Z",
-     "titolo": "In Italia AVENGERS: DOOMSDAY supera 2 milioni di presenze",
-     "link": "https://sugarpulp.it/avengers-doomsday-due-milioni-presenze-sette-giorni/",
-     "estratto": "Il film Marvel incassa 18,6 milioni di euro. Il confronto con Spider-Man, Dune, Odissea, Avatar ed Endgame al settimo giorno."
+     "estratto": "John e Julia Frazer ripensano lo spazio costruito come sistema capace di evolversi. Due nuovi prototipi coinvolgeranno direttamente i visitatori.",
+     "autore": "Sugarpulp Crew"
     }
    ],
-   "n90": 845,
+   "n90": 842,
    "segnali": {
-    "wordpress": "2026-12-24T12:30:00Z",
-    "feed": "2026-12-23T17:05:05Z",
+    "wordpress": "2026-12-25T12:30:00Z",
+    "feed": "2026-12-25T11:09:36Z",
     "sitemap": "2026-07-16T06:45:41Z",
-    "homepage": "2026-12-23T19:45:00Z"
+    "homepage": "2026-12-24T16:45:00Z"
    },
    "feed": "https://sugarpulp.it/feed/"
   },
   "suite-italiana": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/suite-italiana.webp",
@@ -12701,11 +12577,11 @@
    "feed": "https://suiteitaliana.wordpress.com/feed/"
   },
   "super-tramps": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "sussurri": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/sussurri.png",
@@ -12793,7 +12669,7 @@
    "feed": "https://www.lumien.it/feed/"
   },
   "tascabile": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/tascabile.png",
@@ -12876,7 +12752,7 @@
    "feed": "https://www.iltascabile.com/feed/"
   },
   "terranullius": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/terranullius.ico",
@@ -12941,11 +12817,11 @@
    "feed": "https://www.terranullius.it/index.php?format=feed&type=rss"
   },
   "threefaces": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "tigre-di-carta": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/tigre-di-carta.webp",
@@ -12956,13 +12832,20 @@
    "piattaforma": "wordpress",
    "esito": "ok",
    "ultimo": {
-    "data": "2026-12-22T09:00:00Z",
+    "data": "2026-12-24T17:43:37Z",
     "fonte": "wordpress",
     "certezza": "alta",
-    "titolo": "Quando Beethoven fu tastierista degli Inti-Illimani",
-    "link": "https://www.latigredicarta.it/2026/12/22/beethoven-inti-illimani/"
+    "titolo": "Clint Eastwood. Il cineasta con due espressioni: il solitario e il testimone",
+    "link": "https://www.latigredicarta.it/2026/12/24/clint-eastwood-morte/"
    },
    "recenti": [
+    {
+     "data": "2026-12-24T17:43:37Z",
+     "titolo": "Clint Eastwood. Il cineasta con due espressioni: il solitario e il testimone",
+     "link": "https://www.latigredicarta.it/2026/12/24/clint-eastwood-morte/",
+     "estratto": "Non sono felice, ma mi sento allegroho rinchiuso i raggi di sole, in una valigiasono inutile, ma non per molto ancorail mio futuro sta arrivandoSta arrivandoSta arrivandoSta arrivandoGorillaz “Clint Eastwood” In un mondo dominato dalla polarizzazione della comunicazione, dove per accaparrarsi un…",
+     "autore": "Amedeo Liberti"
+    },
     {
      "data": "2026-12-22T09:00:00Z",
      "titolo": "Quando Beethoven fu tastierista degli Inti-Illimani",
@@ -13011,26 +12894,19 @@
      "link": "https://www.latigredicarta.it/2026/12/03/contrapposizioni-nolan-cinema/",
      "estratto": "«Alfred Borden: …Non so come hai fatto. Ma non hai più paura di sporcarti le mani, vero?Robert Angier: No, ora non più. E ho vinto. Perché a nessuno interessa l’uomo che sparisce.The Prestige In Immagine Tempo Gilles Deleuze sostiene che i film siano una forma di pensiero trasposta in immagini; un…",
      "autore": "Simone Coletto"
-    },
-    {
-     "data": "2026-12-01T09:00:00Z",
-     "titolo": "«L’immagine desidera»",
-     "link": "https://www.latigredicarta.it/2026/12/01/fotografia-araki-eros/",
-     "estratto": "Eros, memoria e caducità nella fotografia di Nobuyoshi Araki Nella storia della fotografia l’eros è stato spesso relegato a una determinata iconografia, riducendolo a mera rappresentazione della sessualità, del corpo e dell’esibizione della nudità. Questa prospettiva rischia di trascurare un…",
-     "autore": "Mariapia Albanese"
     }
    ],
-   "n90": 31,
+   "n90": 32,
    "segnali": {
-    "wordpress": "2026-12-22T09:00:00Z",
-    "feed": "2026-12-22T09:00:00Z",
-    "sitemap": "2026-12-22T09:00:00Z",
-    "homepage": "2026-12-22T12:00:00Z"
+    "wordpress": "2026-12-24T17:43:37Z",
+    "feed": "2026-12-24T17:43:37Z",
+    "sitemap": "2026-12-25T01:08:39Z",
+    "homepage": "2026-12-24T12:00:00Z"
    },
    "feed": "https://www.latigredicarta.it/feed/"
   },
   "topsy-kretts": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/topsy-kretts.png",
@@ -13115,7 +12991,7 @@
    "feed": "https://topsykretts.it/feed/"
   },
   "tre-racconti": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-14T11:45:35Z",
    "piattaforma": "wordpress",
@@ -13199,7 +13075,7 @@
    "feed": "https://treracconti.it/feed/"
   },
   "tremila-battute": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wordpress",
@@ -13279,11 +13155,11 @@
    "feed": "https://tremilabattute.art.blog/feed/"
   },
   "tropico-cancro": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "esito": "non-monitorata"
   },
   "ttivillus": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "piattaforma": "wix",
@@ -13352,7 +13228,7 @@
    "feed": "https://ttivilluss.wixsite.com/ttivillus/blog-feed.xml"
   },
   "utsanga": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/utsanga.png",
@@ -13428,7 +13304,7 @@
    "feed": "https://www.utsanga.it/feed/"
   },
   "verde": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/verde.webp",
@@ -13512,7 +13388,7 @@
    "feed": "https://verderivista.wordpress.com/feed/"
   },
   "versante-ripido": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/versante-ripido.png",
@@ -13546,7 +13422,7 @@
    "feed": "https://www.versanteripido.it/feed/"
   },
   "voce-del-verbo": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/voce-del-verbo.webp",
@@ -13630,7 +13506,7 @@
    "feed": "https://vocedelverbohome.wordpress.com/feed/"
   },
   "waste": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/waste.jpg",
@@ -13676,7 +13552,7 @@
    "feed": "https://www.rivistawaste.com/feed/"
   },
   "weltlit": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/weltlit.png",
@@ -13760,15 +13636,15 @@
    "feed": "https://weltlit.com/feed/"
   },
   "wertheimer": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
-   "sospetto": "la sitemap contiene 9 pagine commerciali estranee: dominio forse compromesso",
+   "sospetto": "la sitemap contiene 8 pagine commerciali estranee: dominio forse compromesso",
    "piattaforma": "wordpress",
    "esito": "senza-date"
   },
   "white": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/white.png",
@@ -13851,7 +13727,7 @@
    "feed": "https://www.whiterivista.com/blog-feed.xml"
   },
   "yanez": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/yanez.jpg",
@@ -13905,7 +13781,7 @@
    "feed": "https://www.yanezmagazine.com/feed/"
   },
   "yawp": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 403,
    "esito": "irraggiungibile",
    "ko_dal": "2026-12-23T11:43:05Z",
@@ -13925,10 +13801,10 @@
    }
   },
   "yume": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 399,
    "esito": "redirect-esterno",
-   "redirect_verso": "https://www.google.com/sorry/index?continue=https://yumerivista.blogspot.com/&q=EgRE3J3NGNrktNkGIi1liMi2bGd5wvyUaoFFM8glq7XRGiX2PRta42ZDhaJKrSMhvwHoybdRlFh8b1oyAnJSWgFDYKmB-JuI07q-Tw",
+   "redirect_verso": "https://www.google.com/sorry/index?continue=https://yumerivista.blogspot.com/&q=EgSGiirQGOKFutkGIi1A3lXp2lsEkaF6O-k--xAIkag5-b1uWxJpgB8--PF1Me3NxJiOfHmcFtjYVJEyAnJSWgFDYMzSiJfvyJTjwgE",
    "ko_dal": "2026-12-24T14:51:43Z",
    "ultimo": {
     "data": "2025-09-01T11:25:00Z",
@@ -13940,7 +13816,7 @@
    "ultimo_da_controllo_precedente": true
   },
   "zest": {
-   "controllato": "2026-12-24T14:51:43Z",
+   "controllato": "2026-12-25T14:47:22Z",
    "http": 200,
    "logo": {
     "file": "assets/loghi/zest.png",
