@@ -1,9 +1,173 @@
 {
- "aggiornato": "2027-01-02T09:10:00Z",
+ "aggiornato": "2027-01-02T12:30:38Z",
  "riviste": {
   "a4": {
    "controllato": "2027-01-02T09:10:00Z",
    "esito": "non-monitorata"
+  },
+  "accoppiamenti-giudiziosi": {
+   "controllato": "2027-01-02T12:28:51Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/accoppiamenti-giudiziosi.png",
+    "w": 144,
+    "h": 143,
+    "lato": 143
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-11-25T13:54:47Z",
+    "fonte": "feed",
+    "certezza": "alta",
+    "titolo": "L’allarme bomba",
+    "link": "https://accoppiamentigiudiziosi.com/2026/11/25/lallarme-bomba/"
+   },
+   "recenti": [
+    {
+     "data": "2026-11-25T13:54:47Z",
+     "titolo": "L’allarme bomba",
+     "link": "https://accoppiamentigiudiziosi.com/2026/11/25/lallarme-bomba/",
+     "autore": "sarahmajocchi",
+     "estratto": "di Lorenzo Galuppi A Umberto, per i giorni di pioggia M’ero scordato di fare la revisione al mezzo, ma a quell’ora di notte chi avrebbe potuto fermarmi. Ero stato chiamato dal capo per un allarme bomba all’hotel Mirage e mi ero mosso subito. Per prendere in carico quel compito avevo abbandonato una…"
+    },
+    {
+     "data": "2026-09-18T14:44:41Z",
+     "titolo": "Segnale assente",
+     "link": "https://accoppiamentigiudiziosi.com/2026/09/18/segnale-assente/",
+     "autore": "sarahmajocchi",
+     "estratto": "di Nicola Cirillo Questo racconto è risultato il migliore fra quelli inviati in risposta all’appello del luglio scorso, “Un racconto sulla televisione“. Il vento, passando con un sibilo metallico tra i giganteschi tralicci d’acciaio del ripetitore, spazzava la cima della montagna. Corrado strinse…"
+    },
+    {
+     "data": "2026-06-24T11:06:44Z",
+     "titolo": "Lo sconosciuto – Andrea Scagliarini",
+     "link": "https://accoppiamentigiudiziosi.com/2026/06/24/lo-sconosciuto/",
+     "autore": "sarahmajocchi",
+     "estratto": "Il vero omicidio regala certezze nuove e incontrollabili Kamel Daoud Dopo aver chiuso la porta dell’automobile, sa di avere preso tutto. Ha ucciso un uomo, lo ha eviscerato e nel refrigeratore ha conservato solo il cuore. Così riferisce il giornalista esperto di cronaca nera. I particolari falsi…"
+    },
+    {
+     "data": "2026-04-12T18:43:44Z",
+     "titolo": "Appello: un racconto sulla televisione",
+     "link": "https://accoppiamentigiudiziosi.com/2026/04/12/bozza-automatica/",
+     "autore": "sarahmajocchi",
+     "estratto": "“L’ho visto alla televisione”- “È andato perfino in televisione!” “Io non guardo la televisione, leggo i giornali!” Ecco tre luoghi comuni davvero novecenteschi; l’ultimo, poi, trova associati due media oggi obsoleti. Sì, perché la televisione già da un pezzo, come il giornale quotidiano, è un…"
+    },
+    {
+     "data": "2026-04-01T11:44:21Z",
+     "titolo": "SUDOKU – Mara Melon",
+     "link": "https://accoppiamentigiudiziosi.com/2026/04/01/sudoku-mara-melon/",
+     "autore": "sarahmajocchi",
+     "estratto": "La prima volta è successo dopo una cena coi colleghi di mio marito. È stato così bello che non sono più riuscita a smettere. Certo non ne vado fiera. È un’azione talmente lontana dal mio essere, che mai l’avrei creduta possibile. Se qualcuno all’improvviso mi chiedesse «Sei tu la responsabile?»…"
+    },
+    {
+     "data": "2026-03-18T10:25:53Z",
+     "titolo": "Strip out – Franco Santucci",
+     "link": "https://accoppiamentigiudiziosi.com/2026/03/18/strip-out/",
+     "autore": "sarahmajocchi",
+     "estratto": "I cavi fiorivano da ogni lato, esplodevano in un paradiso di fili pendenti, guaine corrugate, canaline argento curve, tubazioni dalla pelle nera ricoperta di polvere. I canali metallizzati sorridevano a bocca cava con labbra quadrate e verdi di polietilene, i frammenti bianchi di cartongesso…"
+    },
+    {
+     "data": "2026-03-11T11:04:15Z",
+     "titolo": "Totò Mezzasalma – Lucia Corsale",
+     "link": "https://accoppiamentigiudiziosi.com/2026/03/11/toto-mezzasalma/",
+     "autore": "sarahmajocchi",
+     "estratto": "Nel paesino di quel gruppo montuoso, le liti erano all’ordine del giorno, un quadro disdicevole e, a tratti, scandaloso. Tremila teste, oh, che discutevano per ogni fesseria: “Che bedda me’ figghia, a la to nun ci assimigghia”; “Il mio cortile è soleggiato, nto to ‘a luci nun trasi mancu di latu”…"
+    },
+    {
+     "data": "2026-03-02T10:22:38Z",
+     "titolo": "Link",
+     "link": "https://accoppiamentigiudiziosi.com/2026/03/02/il-blog-jazz-nel-pomeriggio/",
+     "autore": "sarahmajocchi",
+     "estratto": "JAZZ NEL POMERIGGIO Ogni giorno un pezzo di jazz commentato. https://pomeriggio-jazz.blogspot.com/"
+    }
+   ],
+   "n90": 1,
+   "segnali": {
+    "feed": "2026-11-25T13:54:47Z",
+    "sitemap": "2026-11-25T13:55:55Z",
+    "homepage": "2026-11-25T12:00:00Z"
+   },
+   "feed": "https://accoppiamentigiudiziosi.com/feed/"
+  },
+  "albori": {
+   "controllato": "2027-01-02T12:30:38Z",
+   "http": 200,
+   "logo_tentato": "2027-01-02T12:28:51Z",
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-30T09:00:00Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "Benito",
+    "link": "https://alboriletterari.com/2026/12/30/benito/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-30T09:00:00Z",
+     "titolo": "Benito",
+     "link": "https://alboriletterari.com/2026/12/30/benito/",
+     "estratto": "Ben era un ossessivo-compulsivo. Il suo nome per intero era Benito, ma aveva deciso di rinunciarvi molto presto, con dispiacere mai superato di sua madre. Essere un ossessivo-compulsivo voleva dire arrivare sempre puntuale al lavoro, e questo era un bene. Lo svantaggio era essere in orario anche su…",
+     "autore": "Alessandra Brancolini"
+    },
+    {
+     "data": "2026-12-23T09:39:48Z",
+     "titolo": "Turbolenze",
+     "link": "https://alboriletterari.com/2026/12/23/turbolenze/",
+     "estratto": "Lo stendino con le ali spalancate supplicava il cielo di darci un taglio. Dopo tutte quelle ricerche non potevo essermi sbagliata. Samuel controllò l’ora sul suo iPhone. Le 23:11. Sfilai il burrocacao dalla tasca: il freddo mi aveva screpolato le labbra. «Ancora dieci minuti» dissi. Non aggiunsi la…",
+     "autore": "Isabella Cudazzo"
+    },
+    {
+     "data": "2026-12-19T10:39:54Z",
+     "titolo": "Alla giusta distanza",
+     "link": "https://alboriletterari.com/2026/12/19/alla-giusta-distanza/",
+     "estratto": "Avevo memorizzato la posizione esatta per ogni oggetto spostato e avevo imparato a misurare le distanze: tra la poltrona e il divano, tra il quadro e il centro della parete, tra la tazza e il bordo del tavolo. Erano regole.",
+     "autore": "Laura Giordano"
+    },
+    {
+     "data": "2026-12-16T10:49:35Z",
+     "titolo": "La civetta bianca",
+     "link": "https://alboriletterari.com/2026/12/16/la-civetta-bianca/",
+     "estratto": "«Svegliati, è arrivata Gioia con Alice.» Dopo pranzo, durante la controra, mi lascio prendere dal sonno mentre leggo. Il libro rimane aperto su una gamba. Gli occhiali, appoggiati sulla testa come una ghirlanda, tengono capelli che non ci sono più. Il tempo di aprire gli occhi e un metro di bambina…",
+     "autore": "Pino Pigna"
+    },
+    {
+     "data": "2026-12-12T09:00:00Z",
+     "titolo": "Una forma di ostinata resistenza",
+     "link": "https://alboriletterari.com/2026/12/12/una-forma-di-ostinata-resistenza/",
+     "estratto": "Se avesse creduto anche allora nell’istinto primario che la portava a scansare gli opportunisti, gli ipocriti e i leccapiedi, non si sarebbe mai avvicinata a Peppe Giardina, funzionario della Camera del Lavoro di Roma.",
+     "autore": "Giulia Mammana"
+    },
+    {
+     "data": "2026-11-21T09:00:00Z",
+     "titolo": "Cento chilometri all’ora",
+     "link": "https://alboriletterari.com/2026/11/21/cento-chilometri-allora/",
+     "estratto": "Alberi sradicati, terra smossa che cede spazio a ferro e cemento, ruspe e gru che scavano, scaricano, spostano. Osservando il grande cantiere dell’alta velocità, parallelo ai binari, i miei pensieri mi riportano al primo viaggio in treno che si è impresso nella memoria come una pagina della mia…",
+     "autore": "Raffaella Farina"
+    },
+    {
+     "data": "2026-10-31T09:51:43Z",
+     "titolo": "Chui",
+     "link": "https://alboriletterari.com/2026/10/31/chui/",
+     "estratto": "«Chui.» Quel suono mi fece voltare di scatto verso Naivas e Wafula. Fino a quel momento la giornata di lavoro sul campo era trascorsa liscia, ma bastò sentire quella parola perché i muscoli del mio corpo si tendessero, pronti a scattare. Non era la mia prima volta nelle foreste del Kenya centrale e…",
+     "autore": "Tommaso Sandri"
+    },
+    {
+     "data": "2026-10-23T09:27:19Z",
+     "titolo": "Cartella senza nome",
+     "link": "https://alboriletterari.com/2026/10/23/cartella-senza-nome/",
+     "estratto": "Lei allunga il braccio per prendere il libro dalla borsa di tela e la bretellina le scivola sulla spalla. Sposta i capelli da un lato e sistema la canotta verde giada. L’aveva acquistata a metà prezzo perché aveva un difetto di fabbrica. Diceva che non le importava, che la rendeva unica. Inizia a…",
+     "autore": "Alessia Sparaco"
+    }
+   ],
+   "n90": 10,
+   "segnali": {
+    "wordpress": "2026-12-30T09:00:00Z",
+    "feed": "2026-12-30T09:00:00Z",
+    "sitemap": "2026-12-29T11:36:42Z",
+    "homepage": "2026-12-30T12:00:00Z"
+   },
+   "feed": "https://alboriletterari.com/feed/"
   },
   "alkalina": {
    "controllato": "2027-01-02T09:10:00Z",
@@ -287,24 +451,86 @@
    "feed": "https://antinomie.it/index.php/feed/"
   },
   "apolide": {
-   "controllato": "2027-01-02T09:10:00Z",
-   "http": 403,
-   "esito": "irraggiungibile",
-   "ko_dal": "2027-01-02T09:10:00Z",
-   "ultimo": {
-    "data": "2026-12-19T07:30:45Z",
-    "fonte": "feed",
-    "certezza": "alta",
-    "titolo": "Bestia di mamma",
-    "link": "https://rivistapolide.substack.com/p/bestia-di-mamma"
-   },
-   "ultimo_da_controllo_precedente": true,
+   "controllato": "2027-01-02T12:30:38Z",
+   "http": 200,
    "logo": {
     "file": "assets/loghi/apolide.png",
     "w": 180,
     "h": 180,
     "lato": 180
-   }
+   },
+   "piattaforma": "substack",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2027-01-01T00:00:00Z",
+    "fonte": "sitemap",
+    "certezza": "stima",
+    "link": "https://rivistapolide.substack.com/p/viaggio-intorno-al-mio-quartiere"
+   },
+   "ultimo_certo": {
+    "data": "2026-12-19T07:30:45Z",
+    "fonte": "substack",
+    "titolo": "Bestia di mamma",
+    "link": "https://rivistapolide.substack.com/p/bestia-di-mamma"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-19T07:30:45Z",
+     "titolo": "Bestia di mamma",
+     "link": "https://rivistapolide.substack.com/p/bestia-di-mamma",
+     "estratto": "Francesco Spiedo dialoga con David Goudreault, autore di Bestia di mamma, edito Marcos y Marcos"
+    },
+    {
+     "data": "2026-12-12T07:07:27Z",
+     "titolo": "Giù il gettone",
+     "link": "https://rivistapolide.substack.com/p/giu-il-gettone",
+     "estratto": "Il dritto, lingua giostraia in movimento"
+    },
+    {
+     "data": "2026-12-07T09:00:30Z",
+     "titolo": "Ode To The Mets",
+     "link": "https://rivistapolide.substack.com/p/ode-to-the-mets",
+     "estratto": "Benvenute e benvenuti su Consigli Apolidi : la rubrica in cui troverete i consigli letterari, cinematografici o musicali della nostra redazione. In questa quindicesima uscita, la parola a Pietro Cesaro . Julian degli Strokes butta giù melodia e testo di questa canzone circa dieci anni fa. Il 5…"
+    },
+    {
+     "data": "2026-11-28T07:35:31Z",
+     "titolo": "All inclusive",
+     "link": "https://rivistapolide.substack.com/p/all-inclusive",
+     "estratto": "di Catherine Hannequart Giuseppe si svegliò su una scialuppa in mezzo al mare. Non ricordava come ci fosse arrivato. L’ultima immagine che gli restava della serata precedente era quella di una piccola perdita nell’impianto idraulico della sala macchine della Royal Caribbean , che stava riparando…"
+    },
+    {
+     "data": "2026-11-21T07:31:15Z",
+     "titolo": "Buba",
+     "link": "https://rivistapolide.substack.com/p/buba",
+     "estratto": "Abbiamo lasciato la Punto scassata da quattrocentoventi euro più passaggio di proprietà allo svincolo, nei dintorni della statale dove si susseguono le ville a schiera con le luminarie. Qualche sera d’estate ospitano feste di neolaureati bianchi che fanno contenti mamma e papà e lasciano l’isola…"
+    },
+    {
+     "data": "2026-11-14T10:43:25Z",
+     "titolo": "La lingua che non doveva esistere",
+     "link": "https://rivistapolide.substack.com/p/la-lingua-che-non-doveva-esistere",
+     "estratto": "Alla scoperta del Rohingya nel più grande campo profughi del mondo"
+    },
+    {
+     "data": "2026-11-07T09:21:27Z",
+     "titolo": "L’esilio della lingua secondo l’assioma dell’appartenenza.",
+     "link": "https://rivistapolide.substack.com/p/lesilio-della-lingua-secondo-lassioma",
+     "estratto": "Koinè d’obbligo e di desiderio da Agota Kristof a Jhumpa Lahiri"
+    },
+    {
+     "data": "2026-10-31T07:07:37Z",
+     "titolo": "5AM in Paris",
+     "link": "https://rivistapolide.substack.com/p/5am-in-paris",
+     "estratto": "Benvenute e benvenuti su Consigli Apolidi : la rubrica in cui troverete i consigli letterari, cinematografici o musicali della nostra redazione. In questa quattordicesima uscita, la parola a Federico Mascolo . Siamo in macchina da qualche parte in Marocco . Il dove, onestamente, non sono in grado…"
+    }
+   ],
+   "n90": 12,
+   "n90_min": true,
+   "segnali": {
+    "substack": "2026-12-19T07:30:45Z",
+    "feed": "2026-12-19T07:30:45Z",
+    "sitemap": "2027-01-01T00:00:00Z"
+   },
+   "feed": "https://rivistapolide.substack.com/feed"
   },
   "appeso": {
    "controllato": "2027-01-02T09:10:00Z",
@@ -5772,6 +5998,80 @@
    },
    "feed": "https://krillbooks.com/feed/"
   },
+  "la-fuga": {
+   "controllato": "2027-01-02T12:28:51Z",
+   "http": 200,
+   "logo_tentato": "2027-01-02T12:28:51Z",
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-23T14:00:00Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "Titoli di coda",
+    "link": "https://lafugarivista.it/2026/12/23/titoli-di-coda/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-23T14:00:00Z",
+     "titolo": "Titoli di coda",
+     "link": "https://lafugarivista.it/2026/12/23/titoli-di-coda/",
+     "estratto": "La lingua è una miniera, la scrittura è insieme arnese e fucina, strumento con cui e luogo dove si modellano immagini e significati. Ringraziando tutti coloro che sono intervenuti, con un saggio, un racconto, una poesia, e hanno perciò arricchito le nostre pagine; ringraziando i lettori che ci…"
+    },
+    {
+     "data": "2026-12-21T12:47:57Z",
+     "titolo": "Stagionale — Inverno 2026",
+     "link": "https://lafugarivista.it/2026/12/21/stagionale-inverno-2026/",
+     "estratto": "Per ogni stagione, una playlist. A cura di Alessandro Grippa Per oltre dieci anni ho attraversato ogni stagione preparando la successiva. Cercando suoni, atmosfere, parole. Tracce capaci di restituire qualcosa del tempo che passava: gli odori, gli abiti, le abitudini. Ne nascevano playlist. Lettere…"
+    },
+    {
+     "data": "2026-12-19T09:36:06Z",
+     "titolo": "La crisi dello stile e il ritorno a Benjamin.",
+     "link": "https://lafugarivista.it/2026/12/19/la-crisi-dello-stile-e-il-ritorno-a-benjamin/",
+     "estratto": "L’arte nell’epoca dell’intelligenza artificiale A cura di Toni D’AngelaIllustrazione di Paolo Drigo I. All’inizio del suo piccolo Returning to Benjamin. Art in the Age of AI (MACK, 2025), Victor Burgin – artista concettuale britannico, teorico delle arti e docente presso la Santa Cruz University …"
+    },
+    {
+     "data": "2026-12-17T08:17:00Z",
+     "titolo": "Luminarie",
+     "link": "https://lafugarivista.it/2026/12/17/luminarie/",
+     "estratto": "La morte è promessa al soleE. Jabès, Uno straniero con, sotto il braccio, un libro di piccolo formato. Pamela credeva fermamente nei messaggi celesti. Suo padre era venuto a mancare e raccontava di trovarselo ovunque; un’amica in comune era partita per New York, passeggiava in una strada gremita e…"
+    },
+    {
+     "data": "2026-12-16T13:00:00Z",
+     "titolo": "Segnali di vita #4: Gennaro Napolitano",
+     "link": "https://lafugarivista.it/2026/12/16/segnali-di-vita-4-gennaro-napolitano/",
+     "estratto": "Oggi, su Segnali di vita, ospitiamo un giovanissimo poeta che coglie gli sfregi della realtà. Non c’è posto per il lirismo nei tre testi di Gennaro Napolitano: esiste, nella scelta delle parole e delle immagini, un allineamento tra l’oggetto osservato e il linguaggio poetico dell’autore. In questa…"
+    },
+    {
+     "data": "2026-12-15T07:29:22Z",
+     "titolo": "Storie di donne, mistero e che attraversano confini: Edizioni Le Assassine",
+     "link": "https://lafugarivista.it/2026/12/15/storie-di-donne-mistero-e-che-attraversano-confini-edizioni-le-assassine/",
+     "estratto": "Il delitto, in letteratura, è spesso una porta d’accesso a ciò che resta nascosto: contraddizioni sociali, disuguaglianze, rapporti di potere. È da questa prospettiva che si muove Edizioni Le Assassine, casa editrice indipendente che attraversa geografie ed epoche per portare alla luce autrici…",
+     "autore": "Claudia Putzu"
+    },
+    {
+     "data": "2026-12-13T15:00:11Z",
+     "titolo": "Chiediamo ai nostri libri di fare tabula rasa: Prehistorica editore",
+     "link": "https://lafugarivista.it/2026/12/13/chiediamo-ai-nostri-libri-di-fare-tabula-rasa-prehistorica-editore/",
+     "estratto": "Pubblicare poco e, quel poco, selezionarlo con attenzione; Prehistorica Editore scommette sulla lettura come esperienza di scoperta, sulla cura minuziosa del testo quanto dell’oggetto. A Più libri più liberi 2026 abbiamo incontrato Gianmaria Finardi (editore e traduttore) e con lui, tra titoli che…",
+     "autore": "Claudia Putzu"
+    },
+    {
+     "data": "2026-12-12T08:28:00Z",
+     "titolo": "E così via",
+     "link": "https://lafugarivista.it/2026/12/12/e-cosi-via/",
+     "estratto": "A cura di Toni D’AngelaIllustrato da Paolo Drigo L’incipit del più famoso romanzo di Salinger conferma lo stato di impasse del modernismo, in fondo, annunciato anche Frye a fine anni Sessanta. Salinger non mette in moto alcuna macchina voyeuristica. È interessante notare che anche uno scrittore…"
+    }
+   ],
+   "n90": 41,
+   "segnali": {
+    "wordpress": "2026-12-23T14:00:00Z",
+    "feed": "2026-12-23T14:00:00Z",
+    "sitemap": "2026-12-22T19:30:56Z",
+    "homepage": "2026-12-23T14:00:00Z"
+   },
+   "feed": "https://lafugarivista.it/feed/"
+  },
   "la-seppia": {
    "controllato": "2027-01-02T09:10:00Z",
    "http": 200,
@@ -7350,6 +7650,68 @@
     "sitemap": "2024-06-12T08:58:45Z",
     "homepage": "2024-06-01T12:00:00Z"
    }
+  },
+  "margine": {
+   "controllato": "2027-01-02T12:30:38Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/margine.png",
+    "w": 144,
+    "h": 144,
+    "lato": 144
+   },
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-27T00:00:00Z",
+    "fonte": "feed",
+    "certezza": "alta",
+    "titolo": "La frollatura",
+    "link": "https://marginerivista.it/posts/2026-12-27-la-frollatura/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-27T00:00:00Z",
+     "titolo": "La frollatura",
+     "link": "https://marginerivista.it/posts/2026-12-27-la-frollatura/",
+     "autore": "Heiko H. Caimi",
+     "estratto": "Trigger Warning Il testo contiene temi di cannibalismo, profanazione di un cadavere e contenuti potenzialmente disturbanti. La neve aveva smesso di cadere durante la notte, ma il vento continuava ad accumularla contro il muro settentrionale, dove raggiungeva quasi un metro d’altezza. Mario uscì…"
+    },
+    {
+     "data": "2026-12-24T00:00:00Z",
+     "titolo": "La Vigilia di Natale",
+     "link": "https://marginerivista.it/posts/2026-12-24-la-vigilia-di-natale/",
+     "autore": "Matteo Luperto",
+     "estratto": "È la vigilia di Natale. Laggiù, La signora dalle guance di vento È irretita dal selciato sconnesso E dall’intonaco screziato. La signora ruvida È un mattone a vista. La angoscia il ritmo Del suo respiro, Che diventa rantolo, Che diventa succo di limone, Giallo, come tutto ciò che è elettrico…"
+    },
+    {
+     "data": "2026-12-22T00:00:00Z",
+     "titolo": "Aeropoesie",
+     "link": "https://marginerivista.it/posts/2026-12-22-aeropoesie/",
+     "autore": "Filippo Tommaso Marinetti",
+     "estratto": "Pubblicate il 24 febbraio 1932 sul supplemento Diorama Letterario (sezione della Gazzetta del Popolo), le Aeropoesie di Filippo Tommaso Marinetti si rifanno alla celebrazione futurista dell’aviazione. Nel settembre 1929 Marinetti aveva firmato insieme a Balla, Depero, Prampolini, Dottori e altri…"
+    },
+    {
+     "data": "2026-12-20T00:00:00Z",
+     "titolo": "Undici minuti",
+     "link": "https://marginerivista.it/posts/2026-12-20-undici-minuti/",
+     "autore": "Roberta Siciliano",
+     "estratto": "Trigger Warning Il testo contiene temi di violenza domestica e di genere. La lettura potrebbe risultare disturbante per alcune persone. Da qualche settimana le piastrelle del pavimento della cucina si erano sollevate, inclinate una contro l’altra. Sarebbe bastato poco per farle esplodere. Mia…"
+    },
+    {
+     "data": "2026-12-13T00:00:00Z",
+     "titolo": "L'incantesimo",
+     "link": "https://marginerivista.it/posts/2026-12-13-l-incantesimo/",
+     "autore": "Francesca Mazzanti",
+     "estratto": "A Ilaria e Andrea, superstiti dell’incantesimo Lavorare in un ambiente che non ti appartiene ha due effetti collaterali: la malattia del corpo e della mente, ma anche la possibilità di vedere il mondo da una prospettiva che altrimenti non avresti neanche immaginato potesse esistere. Questo è…"
+    }
+   ],
+   "n90": 5,
+   "segnali": {
+    "feed": "2026-12-27T00:00:00Z",
+    "sitemap": "2027-01-01T00:00:00Z",
+    "homepage": "2026-12-27T12:00:00Z"
+   },
+   "feed": "https://marginerivista.it/feed.xml"
   },
   "margutte": {
    "controllato": "2027-01-02T09:10:00Z",
@@ -9064,6 +9426,90 @@
     "homepage": "2026-12-02T12:00:00Z"
    }
   },
+  "officina-1885": {
+   "controllato": "2027-01-02T12:30:38Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/officina-1885.png",
+    "w": 144,
+    "h": 144,
+    "lato": 144
+   },
+   "piattaforma": "substack",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-22T13:48:23Z",
+    "fonte": "substack",
+    "certezza": "alta",
+    "titolo": "Cominciamo bene — 9. C’era una volta il Natale",
+    "link": "https://mattioli1885.substack.com/p/cominciamo-bene-9-cera-una-volta"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-22T13:48:23Z",
+     "titolo": "Cominciamo bene — 9. C’era una volta il Natale",
+     "link": "https://mattioli1885.substack.com/p/cominciamo-bene-9-cera-una-volta",
+     "autore": "Paolo Cioni",
+     "estratto": "Le feste si avvicinano, le luci si accendono, e anche “Cominciamo bene” si adegua: da Dickens a Primo Levi, gli incipit dei racconti di Natale."
+    },
+    {
+     "data": "2026-11-10T10:38:23Z",
+     "titolo": "Il mestiere del libro — 4. Una libraia, un tipografo e il romanzo del secolo",
+     "link": "https://mattioli1885.substack.com/p/il-mestiere-del-libro-4-una-libraia",
+     "autore": "Paolo Cioni",
+     "estratto": "Come una libraia di Parigi, senza alcuna esperienza editoriale, pubblicò l’Ulisse di James Joyce, e un tipografo di Digione, senza capirne una riga, lo stampò."
+    },
+    {
+     "data": "2026-09-24T08:22:29Z",
+     "titolo": "Cominciamo bene — 8. Incipit, buonsenso e colpi di genio.",
+     "link": "https://mattioli1885.substack.com/p/cominciamo-bene-8-incipit-buonsenso",
+     "autore": "Paolo Cioni",
+     "estratto": "Incipit che spiazzano, intrigano e fanno ridere: tutti tentativi di dare un senso e una prospettiva all’insensatezza della vita."
+    },
+    {
+     "data": "2026-08-25T09:02:01Z",
+     "titolo": "Il mestiere del libro — 3. Nessun diritto riservato, tutti i diritti riservati.",
+     "link": "https://mattioli1885.substack.com/p/il-mestiere-del-libro-3-nessun-diritto",
+     "autore": "Paolo Cioni",
+     "estratto": "Tolstoj, la censura zarista e la storia di un editore che centovent’anni fa provò a liberare i libri dal copyright."
+    },
+    {
+     "data": "2026-07-14T08:39:50Z",
+     "titolo": "Rick Bass e la terra sotto di noi: un atto di resistenza culturale.",
+     "link": "https://mattioli1885.substack.com/p/rick-bass-e-la-terra-sotto-di-noi",
+     "autore": "Paolo Cioni",
+     "estratto": "Tra il rigore di Cormac McCarthy e lo spirito di Jim Harrison: alla scoperta di Rick Bass, l'anello mancante della grande letteratura della wilderness."
+    },
+    {
+     "data": "2026-06-22T08:06:40Z",
+     "titolo": "Ridare vita a un classico: \"Angelo, guarda il passato\" di Thomas Wolfe",
+     "link": "https://mattioli1885.substack.com/p/angelo-guarda-il-passato-thomas-wolfe",
+     "autore": "Paolo Cioni",
+     "estratto": "Cosa vuol dire recuperare una copertina culto del 1929 e 800 pagine che hanno cambiato la storia della letteratura americana"
+    },
+    {
+     "data": "2026-06-10T10:45:23Z",
+     "titolo": "Cominciamo bene — 7. Cadaveri e incipit",
+     "link": "https://mattioli1885.substack.com/p/cominciamo-bene-7-cadaveri-e-incipit",
+     "autore": "Paolo Cioni",
+     "estratto": "Da Agatha Christie a Michael Connelly, passando per l'hard boiled. Un cadavere nelle prime righe e altri inizi che non lasciano scampo al lettore."
+    },
+    {
+     "data": "2026-05-29T14:29:42Z",
+     "titolo": "Il genio di Chaplin: farci ridere non è una questione da poco.",
+     "link": "https://mattioli1885.substack.com/p/il-genio-di-chaplin-farci-ridere",
+     "autore": "Paolo Cioni",
+     "estratto": "Nel silenzio del suo cinema le parole non servivano. Leggere oggi la sua autobiografia significa scoprire la voce di un genio, tra miseria, anarchia e una risata che ha cambiato il mondo."
+    }
+   ],
+   "n90": 2,
+   "segnali": {
+    "substack": "2026-12-22T13:48:23Z",
+    "feed": "2026-12-22T13:48:23Z",
+    "sitemap": "2026-12-22T00:00:00Z"
+   },
+   "feed": "https://mattioli1885.substack.com/feed"
+  },
   "offline": {
    "controllato": "2027-01-02T09:10:00Z",
    "esito": "non-monitorata"
@@ -9240,6 +9686,91 @@
    "http": 200,
    "logo_tentato": "2026-12-24T14:51:43Z",
    "esito": "senza-date"
+  },
+  "palotino": {
+   "controllato": "2027-01-02T12:28:51Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/palotino.png",
+    "w": 144,
+    "h": 144,
+    "lato": 144
+   },
+   "piattaforma": "wordpress",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-11T12:02:39Z",
+    "fonte": "wordpress",
+    "certezza": "alta",
+    "titolo": "Peter Weiss – Estetica della resistenza",
+    "link": "https://www.palotino.it/peter-weiss-estetica-della-resistenza/"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-11T12:02:39Z",
+     "titolo": "Peter Weiss – Estetica della resistenza",
+     "link": "https://www.palotino.it/peter-weiss-estetica-della-resistenza/",
+     "estratto": "Tutt’intorno a noi i corpi si levavano dalla pietra, serrati in gruppi, aggrovigliati l’uno nell’altro o esplosi in frammenti, accennando la propria figura con un torso, un braccio puntellato, un’anca schiantata, un blocco crostoso",
+     "autore": "wp_19524369"
+    },
+    {
+     "data": "2026-12-02T13:23:42Z",
+     "titolo": "Umberto Camerini – E qui; e ora; e adesso; e mai",
+     "link": "https://www.palotino.it/umberto-camerini-e-qui-e-ora-e-adesso-e-mai/",
+     "estratto": "Serpeggiavo in quell’atmosfera di zolfo e oro, chiedendomi se finalmente avrei potuto dedicarmi questo tempo, senza che riuscissi a discolparmi con l’ennesima scusa d’una singolarità",
+     "autore": "wp_19524369"
+    },
+    {
+     "data": "2026-11-23T08:25:36Z",
+     "titolo": "François Rabelais – E vi si sfondi il fondamento",
+     "link": "https://www.palotino.it/rabelais-vi_si_sfondi_il_fondamento/",
+     "estratto": "il sale si raggruppa in costellazione d’uccelli sul tumore d’ovatta nei suoi polmoni le asterie e le cimici si dondolano i microbi si cristallizzano in palme di muscoli altalene…",
+     "autore": "wp_19524369"
+    },
+    {
+     "data": "2026-11-12T14:07:36Z",
+     "titolo": "[EDITORIALE #2 – Non ce ne fotte]",
+     "link": "https://www.palotino.it/editoriale-2-non-ce-ne-fotte/",
+     "estratto": "Che vi bastino queste tre parole, che poi sono cinque o sei o quante sono: NON CE NE FOTTE. [Inizio della Seconda stagione di «Palotino»]",
+     "autore": "wp_19524369"
+    },
+    {
+     "data": "2026-07-17T09:13:00Z",
+     "titolo": "[CALL #1 – Esercizi di stile]",
+     "link": "https://www.palotino.it/call-1-esercizi-di-stile/",
+     "estratto": "Prima call della rivista. Scadenza 30 novembre. Reinterpretare un breve testo scegliendo uno degli «Esercizi di stile» di Raymond Queneau.",
+     "autore": "wp_19524369"
+    },
+    {
+     "data": "2026-07-15T15:54:12Z",
+     "titolo": "[EDITORIALE #1 – Noi palotini]",
+     "link": "https://www.palotino.it/editoriale-1-noi-palotini/",
+     "estratto": "Noi palotini siamo fatti così: quando non siamo impegnati a giustiziare la tradizione, dispensandone le cervella ammuffite a un pubblico di beoti inebetiti come ostie del signore (quale? quel signore, è ovvio, quello che ascende e discende a suo piacimento come poi han fatto grandi popstar mondiali…",
+     "autore": "wp_19524369"
+    },
+    {
+     "data": "2026-07-12T12:56:56Z",
+     "titolo": "Pierre Guyotat – Eden Eden Eden",
+     "link": "https://www.palotino.it/pierre-guyotat-eden-eden-eden/",
+     "estratto": "/ I soldati, elmetti, gambe divaricate, calpestano, muscoli trattenuti, i neonati fasciati negli scialli scarlatti, violetti: i bebè rotolano fuori dalle braccia delle donne accovacciate sulle lamiere mitragliate dei G.M.C.",
+     "autore": "wp_19524369"
+    },
+    {
+     "data": "2026-07-12T12:51:37Z",
+     "titolo": "Maddalena Crepet – La ridondanza delle onde",
+     "link": "https://www.palotino.it/maddalena-crepet-la-ridondanza-delle-onde/",
+     "estratto": "Togliersi un dente è come non essere in grado di guidare la macchina. L’incidente è inevitabile. Pi apre la bocca che sa di naftalina. O sta morendo, o ci sta andando molto vicino.",
+     "autore": "wp_19524369"
+    }
+   ],
+   "n90": 4,
+   "segnali": {
+    "wordpress": "2026-12-11T12:02:39Z",
+    "feed": "2026-12-11T12:02:39Z",
+    "sitemap": "2026-12-11T12:02:39Z",
+    "homepage": "2026-12-11T12:02:39Z"
+   },
+   "feed": "https://www.palotino.it/feed/"
   },
   "pane-scorpioni": {
    "controllato": "2027-01-02T09:10:00Z",
@@ -13808,24 +14339,86 @@
    "feed": "https://www.yanezmagazine.com/feed/"
   },
   "yawp": {
-   "controllato": "2027-01-02T09:10:00Z",
-   "http": 403,
-   "esito": "irraggiungibile",
-   "ko_dal": "2027-01-02T09:10:00Z",
-   "ultimo": {
-    "data": "2026-12-28T12:09:06Z",
-    "fonte": "feed",
-    "certezza": "alta",
-    "titolo": "La fine della cortesia",
-    "link": "https://lasettadeipoetiestinti.substack.com/p/la-fine-della-cortesia"
-   },
-   "ultimo_da_controllo_precedente": true,
+   "controllato": "2027-01-02T12:30:38Z",
+   "http": 200,
    "logo": {
     "file": "assets/loghi/yawp.png",
     "w": 144,
     "h": 144,
     "lato": 144
-   }
+   },
+   "piattaforma": "substack",
+   "esito": "ok",
+   "ultimo": {
+    "data": "2026-12-28T12:09:06Z",
+    "fonte": "substack",
+    "certezza": "alta",
+    "titolo": "La fine della cortesia",
+    "link": "https://lasettadeipoetiestinti.substack.com/p/la-fine-della-cortesia"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-28T12:09:06Z",
+     "titolo": "La fine della cortesia",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/la-fine-della-cortesia",
+     "autore": "La Setta dei Poeti estinti, Emilio Fabio Torsello",
+     "estratto": "Tra i mali del nostro tempo c’è la fine della cortesia. Per quanto sembri un vocabolo antiquato e simbolo ormai di tempi andati, fino a qualche decennio fa la cortesia era uno dei valori portanti di questa società. Certo bisogna chiarire cosa si intenda oggi per cortesia, vocabolo che nasce"
+    },
+    {
+     "data": "2026-12-24T15:02:15Z",
+     "titolo": "«Sono triste, infinitamente triste»: la lettera che cambia il senso del \"Natale\" di Ungaretti",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/sono-triste-infinitamente-triste",
+     "estratto": "Lo stato d’animo e le parole del poeta nelle lettere che scrisse a Giovanni Papini nel 1916"
+    },
+    {
+     "data": "2026-12-16T15:22:25Z",
+     "titolo": "“Lasciarsi tardi”, incontro con Donatella DiPietrantonio",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/lasciarsi-tardi-incontro-con-donatella",
+     "autore": "La Setta dei Poeti estinti, Emilio Fabio Torsello",
+     "estratto": "Lasciarsi tardi, di Donatella DiPietrantonio, in libreria per i tipi Einaudi, è un romanzo breve, denso e davvero ben scritto che racconta un intreccio di abbandoni e tentativi di riscatto, di ossessioni e speranze legate all’assenza della persona amata quando, dopo trent’anni, la protagonista del…"
+    },
+    {
+     "data": "2026-12-14T16:16:57Z",
+     "titolo": "Tre idee regalo per chi ama viaggi e letteratura",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/tre-idee-regalo-per-chi-ama-viaggi",
+     "estratto": "Libri per andare alla scoperta di luoghi, poeti, scrittori e nuove mete"
+    },
+    {
+     "data": "2026-12-14T12:53:18Z",
+     "titolo": "La guerra comincia quando accendi lo schermo",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/la-guerra-comincia-quando-accendi",
+     "autore": "Terza Fila",
+     "estratto": "Una storia di cinema, videogiochi e droni militari: come le immagini hanno cambiato il nostro rapporto con la guerra, fino a rendere sempre più sottile il confine tra guardare, giocare e uccidere"
+    },
+    {
+     "data": "2026-12-10T12:36:24Z",
+     "titolo": "Come si diventa poeti? Ecco la risposta che ci diede Alda Merini",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/come-si-diventa-poeti-ecco-la-risposta",
+     "autore": "La Setta dei Poeti estinti, Emilio Fabio Torsello",
+     "estratto": "Vi racconto un ricordo indelebile dei tempi dell’università, che dà una risposta alla fatidica domanda “Come si diventa poeti?” - l’interrogativo più banale, profondo e difficile che ci sia."
+    },
+    {
+     "data": "2026-11-26T18:53:25Z",
+     "titolo": "Fenomenologia dello zombie contemporaneo",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/fenomenologia-dello-zombie-contemporaneo",
+     "estratto": "Viaggiare non è più ciò che una volta veniva definito un tempo buono, in cui aprire un libro e leggere guardando fuori dal finestrino."
+    },
+    {
+     "data": "2026-11-15T17:06:37Z",
+     "titolo": "Bonus track letteraria - A Comiso nella vera dimora di Gesualdo Bufalino: la sua biblioteca",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/bonus-track-letteraria-a-comiso-nella",
+     "autore": "La Setta dei Poeti estinti, Mara Sabia",
+     "estratto": "Un capitolo aggiuntivo dal libro di Emilio Fabio Torsello e Mara Sabia “Andare per dimore di scrittori” (il Mulino)"
+    }
+   ],
+   "n90": 13,
+   "n90_min": true,
+   "segnali": {
+    "substack": "2026-12-28T12:09:06Z",
+    "feed": "2026-12-28T12:09:06Z",
+    "sitemap": "2027-01-01T00:00:00Z"
+   },
+   "feed": "https://lasettadeipoetiestinti.substack.com/feed"
   },
   "yume": {
    "controllato": "2027-01-02T09:10:00Z",

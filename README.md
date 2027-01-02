@@ -74,12 +74,7 @@ Quando non trova un logo, la pagina mostra le iniziali.
 {"id": "finzioni", "nome": "Finzioni", "url": "https://finzioni.unibo.it/", "tipo": "critica", "funzioni": ["critica"], "formato": ["web", "numeri"], "nata": null, "desc": "…"}
 ```
 
-| Campo | Valori |
-|---|---|
-| `tipo` | il genere, cioè la forma: `racconti`, `poesia`, `critica`, `mista` |
-| `funzioni` | che cosa pubblica: `racconti`, `poesia`, `critica`, `recensioni`, `interviste`, `traduzioni`, `reportage`, `genere`, `immagini`, `cultura`, `audio` |
-| `formato` | `web`, `numeri`, `cartaceo`, `newsletter`, `social` |
-| facoltativi | `stato` (`chiusa`, `pausa`, `offline`) con `dal`; `tag`; `ultimo_manuale` (anche solo `2026-07` o `2021`) e `nota_manuale` per le uscite controllate a mano; `verificata` con la data di una verifica a mano; `monitor: false` per escluderla dal controllo automatico |
+Campi, valori ammessi, indirizzi che lo script legge meglio e prova di una rivista nuova: [CATALOGO.md](CATALOGO.md).
 
 ## Struttura
 
@@ -90,6 +85,7 @@ Quando non trova un logo, la pagina mostra le iniziali.
 | `assets/style.css`, `assets/app.js` | stile e logica della pagina |
 | `assets/loghi/` | i loghi scaricati, in PNG |
 | `data/riviste.json` | il catalogo |
+| `CATALOGO.md` | come compilare il catalogo |
 | `data/stato.json` | lo stato generato dall'Action |
 | `data/indice.json` | versione leggera dello stato, senza estratti: la pagina la carica per prima e mostra subito le riviste |
 | `scripts/aggiorna.py` | lo script di aggiornamento |

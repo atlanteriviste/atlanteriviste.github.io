@@ -298,9 +298,11 @@ def from_substack(base):
         posts = json.loads(txt)
     except Exception:
         return None
+    if isinstance(posts, dict):  # dal dicembre 2026: {"posts": [...], "nextCursor": ...}
+        posts = posts.get("posts")
     if not isinstance(posts, list) or not posts:
         return None
-    ds = [(parse_date(p.get("post_date")), p) for p in posts]
+    ds = [(parse_date(p.get("post_date")), p) for p in posts if isinstance(p, dict)]
     ds = [x for x in ds if x[0]]
     if not ds:
         return None
@@ -872,12 +874,20 @@ def analizza(r, prev=None):
         return out
     if final and final != url:
         out["url_finale"] = final
+    substack = None
     if st == 0 or st >= 400 or not page:
         # un secondo tentativo dopo una pausa: molti piccoli hosting sono lenti
         time.sleep(3)
         st, final, page, hdr = fetch(url, "text/html,application/xhtml+xml")
         out["http"] = st
-        if st == 0 or st >= 400 or not page:
+        if (st == 0 or st >= 400 or not page) and (st in (403, 429) or _host(url).endswith("substack.com")):
+            # Substack a volte rifiuta la homepage ai server (come quelli di GitHub) ma lascia
+            # leggere API e feed: se l'API risponde, la rivista c'è e si prosegue senza homepage.
+            u = urllib.parse.urlparse(url)
+            substack = from_substack(f"{u.scheme}://{u.netloc}")
+            if substack:
+                final, page = url, ""
+        if (st == 0 or st >= 400 or not page) and not substack:
             e = hdr.get("errore", "")
             # il dominio non esiste più, o la pagina è stata tolta: non è un guasto passeggero
             out["esito"] = ("dominio-inesistente" if "Name or service not known" in e
@@ -910,9 +920,9 @@ def analizza(r, prev=None):
             if s:
                 segnali.append(s)
                 break
-    if "substack" in page[:20000] or "substack.com" in host:
+    if substack or "substack" in page[:20000] or "substack.com" in host:
         piattaforma = piattaforma or "substack"
-        s = from_substack(origin)
+        s = substack or from_substack(origin)
         if s:
             segnali.append(s)
     if "blogger.com" in page[:20000] or host.endswith("blogspot.com"):
