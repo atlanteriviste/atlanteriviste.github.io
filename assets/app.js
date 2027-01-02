@@ -25,6 +25,7 @@
     "dominio-scaduto": "All'indirizzo della rivista c'è una pagina di dominio scaduto o sospeso.",
     "redirect-esterno": "L'indirizzo della rivista ora rimanda a un altro sito.",
     "irraggiungibile": "Il sito non ha risposto all'ultimo controllo.",
+    "bloccata": "Il sito non si lascia leggere dal controllo automatico: data e articoli risalgono all'ultima lettura riuscita.",
   };
   const GIORNI_USCITE = 45;
   const NON_AUTORI = new Set(["admin", "administrator", "amministratore", "editor", "redazione", "staff",

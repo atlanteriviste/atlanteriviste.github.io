@@ -74,7 +74,7 @@ Lo script riconosce da solo la piattaforma a partire dall'indirizzo. Alcune si l
 | Sito | Che cosa legge lo script | Risultato |
 |---|---|---|
 | WordPress, anche `*.wordpress.com` | API: date, titoli, autori, estratti, numero di uscite | Ottimo |
-| Substack, `*.substack.com` o dominio proprio | API: date, titoli, autori, sottotitoli | Ottimo |
+| Substack, `*.substack.com` o dominio proprio | API: date, titoli, autori, sottotitoli | Ottimo dal proprio computer; dai server di GitHub Substack spesso rifiuta la lettura e la rivista risulta `bloccata` |
 | Siti con feed RSS o Atom (Blogger, Ghost, blog Wix…) | Il feed: date, titoli, spesso autori ed estratti | Buono |
 | Siti senza feed (molti Wix e Squarespace, siti fatti a mano) | Sitemap e date scritte nella homepage | Solo una data, segnata come stima; a volte *Da verificare* |
 | Instagram, Facebook, Issuu, Spotify | Niente | Non controllata: usare `verificata` |
@@ -106,6 +106,7 @@ Come scriverlo:
    | `social`, `non-monitorata` | Non controllata di proposito | `verificata` se serve |
    | `redirect-esterno` | Il sito porta a un altro dominio | Aprirlo a mano e, se è la rivista, mettere il nuovo indirizzo |
    | `irraggiungibile` | Il sito non risponde | Riprovare più tardi |
+   | `bloccata` | Substack rifiuta il controllo automatico (succede dai server di GitHub); restano data e articoli dell'ultima lettura riuscita | Niente: una prova dal proprio computer li aggiorna |
    | `non-trovata`, `dominio-inesistente`, `dominio-scaduto` | La rivista a quell'indirizzo non c'è più | Cercare il nuovo indirizzo, oppure `stato: offline` e `monitor: false` |
 
 4. Fare commit di `data/riviste.json`. Se si è fatta la prova, aggiungere anche `data/stato.json`, `data/indice.json`, `index.html` e il logo in `assets/loghi/`: così gli articoli già usciti non arrivano su Telegram come novità.

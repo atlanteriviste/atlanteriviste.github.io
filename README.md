@@ -45,7 +45,7 @@ ogni mattina
                 GitHub Pages ripubblica il sito
 ```
 
-Per ogni rivista lo script interroga prima le fonti strutturate: le API di WordPress e di Substack, poi i feed RSS e Atom. Se non ci sono, ripiega su indizi più deboli, come le sitemap e le date nella homepage; in quel caso la scheda segnala che la data è una stima.
+Per ogni rivista lo script interroga prima le fonti strutturate: le API di WordPress e di Substack, poi i feed RSS e Atom. Se non ci sono, ripiega su indizi più deboli, come le sitemap e le date nella homepage; in quel caso la scheda segnala che la data è una stima. Substack spesso rifiuta la lettura dai server di GitHub: allora la rivista tiene la data e gli articoli dell'ultima lettura riuscita.
 
 Da ogni fonte ricava la data dell'ultima uscita e gli ultimi otto articoli, con titolo, autore e un estratto ripulito fino a 300 caratteri. Se non cambia nulla, l'Action non fa commit.
 

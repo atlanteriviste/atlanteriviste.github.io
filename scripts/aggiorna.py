@@ -854,7 +854,8 @@ PARCHEGGIO = re.compile(r"suspendedpage\.cgi|account (has been )?suspended|this 
                         r"|domain (is )?(for sale|parked|expired)|questo dominio è in vendita|dominio scaduto"
                         r"|sedoparking|parkingcrew|bodis\.com|dan\.com/buy-domain|afternic|hugedomains"
                         r"|godaddy\.com/domainsearch|domain has expired", re.I)
-OK_ESITI = {"ok", "non-monitorata", "social", "senza-date"}   # il sito risponde
+# il sito c'è: risponde, oppure (bloccata) rifiuta solo il controllo automatico
+OK_ESITI = {"ok", "non-monitorata", "social", "senza-date", "bloccata"}
 
 def analizza(r, prev=None):
     prev = prev or {}
@@ -880,13 +881,20 @@ def analizza(r, prev=None):
         time.sleep(3)
         st, final, page, hdr = fetch(url, "text/html,application/xhtml+xml")
         out["http"] = st
-        if (st == 0 or st >= 400 or not page) and (st in (403, 429) or _host(url).endswith("substack.com")):
-            # Substack a volte rifiuta la homepage ai server (come quelli di GitHub) ma lascia
-            # leggere API e feed: se l'API risponde, la rivista c'è e si prosegue senza homepage.
+        su_substack = _host(url).endswith("substack.com") or prev.get("piattaforma") == "substack"
+        if (st == 0 or st >= 400 or not page) and (st in (403, 429) or su_substack):
+            # Substack rifiuta la homepage ai server (come quelli di GitHub): si provano API e feed.
+            # Se uno dei due risponde, la rivista c'è e si prosegue senza homepage.
             u = urllib.parse.urlparse(url)
-            substack = from_substack(f"{u.scheme}://{u.netloc}")
+            radice = f"{u.scheme}://{u.netloc}"
+            substack = from_substack(radice) or (from_feeds([radice + "/feed"]) if su_substack else None)
             if substack:
                 final, page = url, ""
+            elif su_substack and st in (401, 403, 429):
+                # Rifiuta tutto: non è un sito sparito. Si conservano data e articoli già noti (vedi main).
+                out["esito"] = "bloccata"
+                out["piattaforma"] = "substack"
+                return out
         if (st == 0 or st >= 400 or not page) and not substack:
             e = hdr.get("errore", "")
             # il dominio non esiste più, o la pagina è stata tolta: non è un guasto passeggero
@@ -948,7 +956,7 @@ def analizza(r, prev=None):
     feeds = [f for f in feeds if "comments" not in f]
     feeds += [base + s for s in ("/feed/", "/feed", "/rss", "/rss.xml", "/atom.xml",
                                  "/index.xml", "/feeds/posts/default", "/blog-feed.xml")]
-    s = from_feeds(list(dict.fromkeys(feeds))[:9])
+    s = None if any(x["fonte"] == "feed" for x in segnali) else from_feeds(list(dict.fromkeys(feeds))[:9])
     if s:
         segnali.append(s)
 
@@ -1057,6 +1065,11 @@ def main():
             if o.get("esito") != "ok" and prev.get("ultimo"):
                 o["ultimo"] = prev["ultimo"]
                 o["ultimo_da_controllo_precedente"] = True
+            if o.get("esito") == "bloccata":
+                # la rivista c'è ma oggi non si lascia leggere: restano anche articoli e ritmo già noti
+                for k in ("recenti", "n90", "n90_min", "feed", "ultimo_certo"):
+                    if k in prev and k not in o:
+                        o[k] = prev[k]
             # il logo già scaricato resta anche se oggi il sito non risponde
             f_logo = ROOT / (prev.get("logo") or {}).get("file", "-")
             if "logo" not in o and f_logo.is_file():

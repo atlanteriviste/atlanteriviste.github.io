@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T12:37:21Z",
+ "aggiornato": "2027-01-02T12:47:57Z",
  "riviste": {
   "a4": {
    "controllato": "2027-01-02T12:37:21Z",
@@ -451,23 +451,86 @@
    "feed": "https://antinomie.it/index.php/feed/"
   },
   "apolide": {
-   "controllato": "2027-01-02T12:37:21Z",
-   "http": 403,
-   "esito": "irraggiungibile",
-   "ko_dal": "2027-01-02T12:37:21Z",
+   "controllato": "2027-01-02T12:47:57Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/apolide.png",
+    "w": 180,
+    "h": 180,
+    "lato": 180
+   },
+   "piattaforma": "substack",
+   "esito": "ok",
    "ultimo": {
     "data": "2027-01-01T00:00:00Z",
     "fonte": "sitemap",
     "certezza": "stima",
     "link": "https://rivistapolide.substack.com/p/viaggio-intorno-al-mio-quartiere"
    },
-   "ultimo_da_controllo_precedente": true,
-   "logo": {
-    "file": "assets/loghi/apolide.png",
-    "w": 180,
-    "h": 180,
-    "lato": 180
-   }
+   "ultimo_certo": {
+    "data": "2026-12-19T07:30:45Z",
+    "fonte": "substack",
+    "titolo": "Bestia di mamma",
+    "link": "https://rivistapolide.substack.com/p/bestia-di-mamma"
+   },
+   "recenti": [
+    {
+     "data": "2026-12-19T07:30:45Z",
+     "titolo": "Bestia di mamma",
+     "link": "https://rivistapolide.substack.com/p/bestia-di-mamma",
+     "estratto": "Francesco Spiedo dialoga con David Goudreault, autore di Bestia di mamma, edito Marcos y Marcos"
+    },
+    {
+     "data": "2026-12-12T07:07:27Z",
+     "titolo": "Giù il gettone",
+     "link": "https://rivistapolide.substack.com/p/giu-il-gettone",
+     "estratto": "Il dritto, lingua giostraia in movimento"
+    },
+    {
+     "data": "2026-12-07T09:00:30Z",
+     "titolo": "Ode To The Mets",
+     "link": "https://rivistapolide.substack.com/p/ode-to-the-mets",
+     "estratto": "Benvenute e benvenuti su Consigli Apolidi : la rubrica in cui troverete i consigli letterari, cinematografici o musicali della nostra redazione. In questa quindicesima uscita, la parola a Pietro Cesaro . Julian degli Strokes butta giù melodia e testo di questa canzone circa dieci anni fa. Il 5…"
+    },
+    {
+     "data": "2026-11-28T07:35:31Z",
+     "titolo": "All inclusive",
+     "link": "https://rivistapolide.substack.com/p/all-inclusive",
+     "estratto": "di Catherine Hannequart Giuseppe si svegliò su una scialuppa in mezzo al mare. Non ricordava come ci fosse arrivato. L’ultima immagine che gli restava della serata precedente era quella di una piccola perdita nell’impianto idraulico della sala macchine della Royal Caribbean , che stava riparando…"
+    },
+    {
+     "data": "2026-11-21T07:31:15Z",
+     "titolo": "Buba",
+     "link": "https://rivistapolide.substack.com/p/buba",
+     "estratto": "Abbiamo lasciato la Punto scassata da quattrocentoventi euro più passaggio di proprietà allo svincolo, nei dintorni della statale dove si susseguono le ville a schiera con le luminarie. Qualche sera d’estate ospitano feste di neolaureati bianchi che fanno contenti mamma e papà e lasciano l’isola…"
+    },
+    {
+     "data": "2026-11-14T10:43:25Z",
+     "titolo": "La lingua che non doveva esistere",
+     "link": "https://rivistapolide.substack.com/p/la-lingua-che-non-doveva-esistere",
+     "estratto": "Alla scoperta del Rohingya nel più grande campo profughi del mondo"
+    },
+    {
+     "data": "2026-11-07T09:21:27Z",
+     "titolo": "L’esilio della lingua secondo l’assioma dell’appartenenza.",
+     "link": "https://rivistapolide.substack.com/p/lesilio-della-lingua-secondo-lassioma",
+     "estratto": "Koinè d’obbligo e di desiderio da Agota Kristof a Jhumpa Lahiri"
+    },
+    {
+     "data": "2026-10-31T07:07:37Z",
+     "titolo": "5AM in Paris",
+     "link": "https://rivistapolide.substack.com/p/5am-in-paris",
+     "estratto": "Benvenute e benvenuti su Consigli Apolidi : la rubrica in cui troverete i consigli letterari, cinematografici o musicali della nostra redazione. In questa quattordicesima uscita, la parola a Federico Mascolo . Siamo in macchina da qualche parte in Marocco . Il dove, onestamente, non sono in grado…"
+    }
+   ],
+   "n90": 12,
+   "n90_min": true,
+   "segnali": {
+    "substack": "2026-12-19T07:30:45Z",
+    "feed": "2026-12-19T07:30:45Z",
+    "sitemap": "2027-01-01T00:00:00Z"
+   },
+   "feed": "https://rivistapolide.substack.com/feed"
   },
   "appeso": {
    "controllato": "2027-01-02T12:37:21Z",
@@ -3357,23 +3420,94 @@
    "feed": "https://www.exlibris20.it/feed/"
   },
   "fantastico": {
-   "controllato": "2027-01-02T12:37:21Z",
-   "http": 403,
-   "esito": "irraggiungibile",
-   "ko_dal": "2027-01-02T09:10:00Z",
+   "controllato": "2027-01-02T12:47:57Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/fantastico.png",
+    "w": 65,
+    "h": 144,
+    "lato": 65
+   },
+   "piattaforma": "substack",
+   "esito": "ok",
    "ultimo": {
     "data": "2023-02-13T00:00:00Z",
     "fonte": "sitemap",
     "certezza": "stima",
     "link": "https://fantastico.substack.com/p/questo-e-un-arrivederci"
    },
-   "ultimo_da_controllo_precedente": true,
-   "logo": {
-    "file": "assets/loghi/fantastico.png",
-    "w": 65,
-    "h": 144,
-    "lato": 65
-   }
+   "ultimo_certo": {
+    "data": "2022-09-18T08:12:03Z",
+    "fonte": "substack",
+    "titolo": "Questo è un arrivederci",
+    "link": "https://fantastico.substack.com/p/questo-e-un-arrivederci"
+   },
+   "recenti": [
+    {
+     "data": "2022-09-18T08:12:03Z",
+     "titolo": "Questo è un arrivederci",
+     "link": "https://fantastico.substack.com/p/questo-e-un-arrivederci",
+     "autore": "Alberto bebo Guidetti",
+     "estratto": "Benvenutə all’ultimo appuntamento di Fantastico! Noi siamo Bebo, Ilenia, Sara, Elisa, Gabriele e Johnny. Vorremmo salutarvi così, senza grandi smancerie. F! è iniziato nel 2019 da un momento di solitudine ed è diventato uno spazio vivo di sperimentazione dove costruire socialità, pubblicare…"
+    },
+    {
+     "data": "2022-07-09T10:15:01Z",
+     "titolo": "Fantastico! Extra #8",
+     "link": "https://fantastico.substack.com/p/fantastico-extra-8",
+     "autore": "Gabriele Palumbo",
+     "estratto": "Benvenutə a questo numero extra di Fantastico! Varietà estivo per adulti. Qui Gabriele, ormai più presente nelle vostre caselle mail di Federico Leva . Era da un po’ che non facevamo un numero del genere, vero? Mi sento arrugginito, lo ammetto, quindi vado subito con una vignetta per mettere le…"
+    },
+    {
+     "data": "2022-06-25T09:24:14Z",
+     "titolo": "Fantastico! #129",
+     "link": "https://fantastico.substack.com/p/fantastico-129",
+     "autore": "Gabriele Palumbo",
+     "estratto": "Benvenutə al centoventinovesimo appuntamento di Fantastico! Io sono Gabriele e, come tuttə voi, vivo nel migliore dei mondi possibili, il mondo in cui la più grande democrazia, in soli due giorni, prima boccia una legge che vieta di andarsene in giro armati e poi cancella il diritto all’aborto…"
+    },
+    {
+     "data": "2022-06-20T15:52:31Z",
+     "titolo": "VIVA #27",
+     "link": "https://fantastico.substack.com/p/viva-27",
+     "autore": "Alberto bebo Guidetti",
+     "estratto": "Ciao! Questa è VIVA, una rubrica di approfondimento curata da Tonia Peluso e Arianna Capulli che ogni 15 giorni finisce nelle vostre email."
+    },
+    {
+     "data": "2022-05-23T12:27:40Z",
+     "titolo": "VIVA #26",
+     "link": "https://fantastico.substack.com/p/viva-26",
+     "autore": "Alberto bebo Guidetti",
+     "estratto": "Ciao! Questa è VIVA, una rubrica di approfondimento curata da Tonia Peluso e Arianna Capulli che ogni 15 giorni finisce nelle vostre email."
+    },
+    {
+     "data": "2022-05-22T09:42:21Z",
+     "titolo": "Fantastico! #128",
+     "link": "https://fantastico.substack.com/p/fantastico-128",
+     "autore": "Gabriele Palumbo",
+     "estratto": "Benvenutə al centoventottesimo appuntamento di Fantastico! Io sono Gabriele, qui per dirvi che non siamo spariti/e, ma, avendo scelto la pace invece dei condizionatori, causa caldo riusciamo a malapena ad alzarci dal letto. Nel frattempo le cose non son cambiate molto, uno studente durante…"
+    },
+    {
+     "data": "2022-05-08T14:48:57Z",
+     "titolo": "VIVA #25",
+     "link": "https://fantastico.substack.com/p/viva-25",
+     "autore": "Alberto bebo Guidetti",
+     "estratto": "Ciao! Questa è VIVA, una rubrica di approfondimento curata da Tonia Peluso e Arianna Capulli che ogni 15 giorni finisce nelle vostre email. TW: Si parla di mamme e di Elisabetta Franchi, con un po’ di sofisticazione."
+    },
+    {
+     "data": "2022-04-25T10:09:36Z",
+     "titolo": "Un 25 aprile Fantastico!",
+     "link": "https://fantastico.substack.com/p/un-25-aprile-fantastico",
+     "autore": "Sara Pilastro",
+     "estratto": "Sul 25 aprile, la necessità di parlarne, e di renderlo una faccenda di tutti i giorni"
+    }
+   ],
+   "n90": 0,
+   "n90_min": true,
+   "segnali": {
+    "substack": "2022-09-18T08:12:03Z",
+    "feed": "2022-09-18T08:12:03Z",
+    "sitemap": "2023-02-13T00:00:00Z"
+   },
+   "feed": "https://fantastico.substack.com/feed"
   },
   "fillide": {
    "controllato": "2027-01-02T12:37:21Z",
@@ -9370,10 +9504,16 @@
    }
   },
   "officina-1885": {
-   "controllato": "2027-01-02T12:37:21Z",
-   "http": 403,
-   "esito": "irraggiungibile",
-   "ko_dal": "2027-01-02T12:37:21Z",
+   "controllato": "2027-01-02T12:47:57Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/officina-1885.png",
+    "w": 144,
+    "h": 144,
+    "lato": 144
+   },
+   "piattaforma": "substack",
+   "esito": "ok",
    "ultimo": {
     "data": "2026-12-22T13:48:23Z",
     "fonte": "substack",
@@ -9381,13 +9521,71 @@
     "titolo": "Cominciamo bene — 9. C’era una volta il Natale",
     "link": "https://mattioli1885.substack.com/p/cominciamo-bene-9-cera-una-volta"
    },
-   "ultimo_da_controllo_precedente": true,
-   "logo": {
-    "file": "assets/loghi/officina-1885.png",
-    "w": 144,
-    "h": 144,
-    "lato": 144
-   }
+   "recenti": [
+    {
+     "data": "2026-12-22T13:48:23Z",
+     "titolo": "Cominciamo bene — 9. C’era una volta il Natale",
+     "link": "https://mattioli1885.substack.com/p/cominciamo-bene-9-cera-una-volta",
+     "autore": "Paolo Cioni",
+     "estratto": "Le feste si avvicinano, le luci si accendono, e anche “Cominciamo bene” si adegua: da Dickens a Primo Levi, gli incipit dei racconti di Natale."
+    },
+    {
+     "data": "2026-11-10T10:38:23Z",
+     "titolo": "Il mestiere del libro — 4. Una libraia, un tipografo e il romanzo del secolo",
+     "link": "https://mattioli1885.substack.com/p/il-mestiere-del-libro-4-una-libraia",
+     "autore": "Paolo Cioni",
+     "estratto": "Come una libraia di Parigi, senza alcuna esperienza editoriale, pubblicò l’Ulisse di James Joyce, e un tipografo di Digione, senza capirne una riga, lo stampò."
+    },
+    {
+     "data": "2026-09-24T08:22:29Z",
+     "titolo": "Cominciamo bene — 8. Incipit, buonsenso e colpi di genio.",
+     "link": "https://mattioli1885.substack.com/p/cominciamo-bene-8-incipit-buonsenso",
+     "autore": "Paolo Cioni",
+     "estratto": "Incipit che spiazzano, intrigano e fanno ridere: tutti tentativi di dare un senso e una prospettiva all’insensatezza della vita."
+    },
+    {
+     "data": "2026-08-25T09:02:01Z",
+     "titolo": "Il mestiere del libro — 3. Nessun diritto riservato, tutti i diritti riservati.",
+     "link": "https://mattioli1885.substack.com/p/il-mestiere-del-libro-3-nessun-diritto",
+     "autore": "Paolo Cioni",
+     "estratto": "Tolstoj, la censura zarista e la storia di un editore che centovent’anni fa provò a liberare i libri dal copyright."
+    },
+    {
+     "data": "2026-07-14T08:39:50Z",
+     "titolo": "Rick Bass e la terra sotto di noi: un atto di resistenza culturale.",
+     "link": "https://mattioli1885.substack.com/p/rick-bass-e-la-terra-sotto-di-noi",
+     "autore": "Paolo Cioni",
+     "estratto": "Tra il rigore di Cormac McCarthy e lo spirito di Jim Harrison: alla scoperta di Rick Bass, l'anello mancante della grande letteratura della wilderness."
+    },
+    {
+     "data": "2026-06-22T08:06:40Z",
+     "titolo": "Ridare vita a un classico: \"Angelo, guarda il passato\" di Thomas Wolfe",
+     "link": "https://mattioli1885.substack.com/p/angelo-guarda-il-passato-thomas-wolfe",
+     "autore": "Paolo Cioni",
+     "estratto": "Cosa vuol dire recuperare una copertina culto del 1929 e 800 pagine che hanno cambiato la storia della letteratura americana"
+    },
+    {
+     "data": "2026-06-10T10:45:23Z",
+     "titolo": "Cominciamo bene — 7. Cadaveri e incipit",
+     "link": "https://mattioli1885.substack.com/p/cominciamo-bene-7-cadaveri-e-incipit",
+     "autore": "Paolo Cioni",
+     "estratto": "Da Agatha Christie a Michael Connelly, passando per l'hard boiled. Un cadavere nelle prime righe e altri inizi che non lasciano scampo al lettore."
+    },
+    {
+     "data": "2026-05-29T14:29:42Z",
+     "titolo": "Il genio di Chaplin: farci ridere non è una questione da poco.",
+     "link": "https://mattioli1885.substack.com/p/il-genio-di-chaplin-farci-ridere",
+     "autore": "Paolo Cioni",
+     "estratto": "Nel silenzio del suo cinema le parole non servivano. Leggere oggi la sua autobiografia significa scoprire la voce di un genio, tra miseria, anarchia e una risata che ha cambiato il mondo."
+    }
+   ],
+   "n90": 2,
+   "segnali": {
+    "substack": "2026-12-22T13:48:23Z",
+    "feed": "2026-12-22T13:48:23Z",
+    "sitemap": "2026-12-22T00:00:00Z"
+   },
+   "feed": "https://mattioli1885.substack.com/feed"
   },
   "offline": {
    "controllato": "2027-01-02T12:37:21Z",
@@ -14252,10 +14450,16 @@
    "feed": "https://www.yanezmagazine.com/feed/"
   },
   "yawp": {
-   "controllato": "2027-01-02T12:37:21Z",
-   "http": 403,
-   "esito": "irraggiungibile",
-   "ko_dal": "2027-01-02T12:37:21Z",
+   "controllato": "2027-01-02T12:47:57Z",
+   "http": 200,
+   "logo": {
+    "file": "assets/loghi/yawp.png",
+    "w": 144,
+    "h": 144,
+    "lato": 144
+   },
+   "piattaforma": "substack",
+   "esito": "ok",
    "ultimo": {
     "data": "2026-12-28T12:09:06Z",
     "fonte": "substack",
@@ -14263,13 +14467,69 @@
     "titolo": "La fine della cortesia",
     "link": "https://lasettadeipoetiestinti.substack.com/p/la-fine-della-cortesia"
    },
-   "ultimo_da_controllo_precedente": true,
-   "logo": {
-    "file": "assets/loghi/yawp.png",
-    "w": 144,
-    "h": 144,
-    "lato": 144
-   }
+   "recenti": [
+    {
+     "data": "2026-12-28T12:09:06Z",
+     "titolo": "La fine della cortesia",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/la-fine-della-cortesia",
+     "autore": "La Setta dei Poeti estinti, Emilio Fabio Torsello",
+     "estratto": "Tra i mali del nostro tempo c’è la fine della cortesia. Per quanto sembri un vocabolo antiquato e simbolo ormai di tempi andati, fino a qualche decennio fa la cortesia era uno dei valori portanti di questa società. Certo bisogna chiarire cosa si intenda oggi per cortesia, vocabolo che nasce"
+    },
+    {
+     "data": "2026-12-24T15:02:15Z",
+     "titolo": "«Sono triste, infinitamente triste»: la lettera che cambia il senso del \"Natale\" di Ungaretti",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/sono-triste-infinitamente-triste",
+     "estratto": "Lo stato d’animo e le parole del poeta nelle lettere che scrisse a Giovanni Papini nel 1916"
+    },
+    {
+     "data": "2026-12-16T15:22:25Z",
+     "titolo": "“Lasciarsi tardi”, incontro con Donatella DiPietrantonio",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/lasciarsi-tardi-incontro-con-donatella",
+     "autore": "La Setta dei Poeti estinti, Emilio Fabio Torsello",
+     "estratto": "Lasciarsi tardi, di Donatella DiPietrantonio, in libreria per i tipi Einaudi, è un romanzo breve, denso e davvero ben scritto che racconta un intreccio di abbandoni e tentativi di riscatto, di ossessioni e speranze legate all’assenza della persona amata quando, dopo trent’anni, la protagonista del…"
+    },
+    {
+     "data": "2026-12-14T16:16:57Z",
+     "titolo": "Tre idee regalo per chi ama viaggi e letteratura",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/tre-idee-regalo-per-chi-ama-viaggi",
+     "estratto": "Libri per andare alla scoperta di luoghi, poeti, scrittori e nuove mete"
+    },
+    {
+     "data": "2026-12-14T12:53:18Z",
+     "titolo": "La guerra comincia quando accendi lo schermo",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/la-guerra-comincia-quando-accendi",
+     "autore": "Terza Fila",
+     "estratto": "Una storia di cinema, videogiochi e droni militari: come le immagini hanno cambiato il nostro rapporto con la guerra, fino a rendere sempre più sottile il confine tra guardare, giocare e uccidere"
+    },
+    {
+     "data": "2026-12-10T12:36:24Z",
+     "titolo": "Come si diventa poeti? Ecco la risposta che ci diede Alda Merini",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/come-si-diventa-poeti-ecco-la-risposta",
+     "autore": "La Setta dei Poeti estinti, Emilio Fabio Torsello",
+     "estratto": "Vi racconto un ricordo indelebile dei tempi dell’università, che dà una risposta alla fatidica domanda “Come si diventa poeti?” - l’interrogativo più banale, profondo e difficile che ci sia."
+    },
+    {
+     "data": "2026-11-26T18:53:25Z",
+     "titolo": "Fenomenologia dello zombie contemporaneo",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/fenomenologia-dello-zombie-contemporaneo",
+     "estratto": "Viaggiare non è più ciò che una volta veniva definito un tempo buono, in cui aprire un libro e leggere guardando fuori dal finestrino."
+    },
+    {
+     "data": "2026-11-15T17:06:37Z",
+     "titolo": "Bonus track letteraria - A Comiso nella vera dimora di Gesualdo Bufalino: la sua biblioteca",
+     "link": "https://lasettadeipoetiestinti.substack.com/p/bonus-track-letteraria-a-comiso-nella",
+     "autore": "La Setta dei Poeti estinti, Mara Sabia",
+     "estratto": "Un capitolo aggiuntivo dal libro di Emilio Fabio Torsello e Mara Sabia “Andare per dimore di scrittori” (il Mulino)"
+    }
+   ],
+   "n90": 13,
+   "n90_min": true,
+   "segnali": {
+    "substack": "2026-12-28T12:09:06Z",
+    "feed": "2026-12-28T12:09:06Z",
+    "sitemap": "2027-01-01T00:00:00Z"
+   },
+   "feed": "https://lasettadeipoetiestinti.substack.com/feed"
   },
   "yume": {
    "controllato": "2027-01-02T12:37:21Z",

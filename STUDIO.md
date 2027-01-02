@@ -34,7 +34,7 @@ Molte riviste attive hanno feed rotti o fermi, e alcune pubblicano solo numeri i
 | Segnale | Affidabilità | Note |
 |---|---|---|
 | API WordPress (`/wp-json`), compresi i tipi di contenuto personalizzati | alta | data, titolo, link, numero di articoli in 90 giorni |
-| API Substack | alta | |
+| API Substack | alta | dai server di GitHub Substack spesso rifiuta la lettura: la rivista risulta *bloccata* e tiene data e articoli dell'ultima lettura riuscita, senza finire tra quelle non più online |
 | Feed RSS/Atom | alta | spesso fermo o rotto |
 | Sitemap XML | stima | `lastmod` indica le modifiche, quindi si preferisce la data nell'URL |
 | Date nella homepage (meta, `<time>`, URL, date scritte in italiano) | stima | ultimo appiglio |
